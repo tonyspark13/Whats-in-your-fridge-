@@ -1,0 +1,39 @@
+{
+  "source_file": "backend/raw_recipes_200.json",
+  "timestamp": "2026-08-18T13:21:17.662390+00:00",
+  "total_recipes": 200,
+  "success": 2,
+  "failed": 198,
+  "ontology_coverage": {
+    "total_ingredients": 212,
+    "mapped_ingredients": 207,
+    "unmapped_ingredients": [
+      "木耳",
+      "胡萝卜",
+      "葱姜蒜",
+      "葱花",
+      "醋"
+    ],
+    "rate": 0.9764
+  },
+  "imported_recipe_ontology_coverage": {
+    "total_ingredients": 14,
+    "mapped_ingredients": 9,
+    "unmapped_ingredients": [
+      "木耳",
+      "胡萝卜",
+      "葱姜蒜",
+      "葱花",
+      "醋"
+    ],
+    "rate": 0.6429
+  },
+  "missing_ingredient_count": 5,
+  "missing_ingredients": [
+    "木耳",
+    "胡萝卜",
+    "葱姜蒜",
+    "葱花",
+    "醋"
+  ]
+}

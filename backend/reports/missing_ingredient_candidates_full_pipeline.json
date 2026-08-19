@@ -1,0 +1,290 @@
+{
+  "source_file": "backend/recipes_200_production_cleaned.json",
+  "timestamp": "2026-08-18T14:52:34.868233+00:00",
+  "candidates": [
+    {
+      "name": "香菇",
+      "count": 8
+    },
+    {
+      "name": "虾仁",
+      "count": 7
+    },
+    {
+      "name": "辣椒",
+      "count": 7
+    },
+    {
+      "name": "木耳",
+      "count": 6
+    },
+    {
+      "name": "米饭",
+      "count": 6
+    },
+    {
+      "name": "冬瓜",
+      "count": 5
+    },
+    {
+      "name": "大虾",
+      "count": 5
+    },
+    {
+      "name": "萝卜",
+      "count": 5
+    },
+    {
+      "name": "鸭肉",
+      "count": 5
+    },
+    {
+      "name": "粉丝",
+      "count": 4
+    },
+    {
+      "name": "鱼片",
+      "count": 4
+    },
+    {
+      "name": "丝瓜",
+      "count": 3
+    },
+    {
+      "name": "咖喱块",
+      "count": 3
+    },
+    {
+      "name": "四季豆",
+      "count": 3
+    },
+    {
+      "name": "孜然粉",
+      "count": 3
+    },
+    {
+      "name": "生菜",
+      "count": 3
+    },
+    {
+      "name": "紫菜",
+      "count": 3
+    },
+    {
+      "name": "青菜",
+      "count": 3
+    },
+    {
+      "name": "韭菜",
+      "count": 3
+    },
+    {
+      "name": "鱼",
+      "count": 3
+    },
+    {
+      "name": "鲫鱼",
+      "count": 3
+    },
+    {
+      "name": "黄瓜",
+      "count": 3
+    },
+    {
+      "name": "扇贝",
+      "count": 2
+    },
+    {
+      "name": "板栗",
+      "count": 2
+    },
+    {
+      "name": "油麦菜",
+      "count": 2
+    },
+    {
+      "name": "海带",
+      "count": 2
+    },
+    {
+      "name": "牛肉末",
+      "count": 2
+    },
+    {
+      "name": "玉米",
+      "count": 2
+    },
+    {
+      "name": "白胡椒",
+      "count": 2
+    },
+    {
+      "name": "芹菜",
+      "count": 2
+    },
+    {
+      "name": "菠萝",
+      "count": 2
+    },
+    {
+      "name": "蒜苔",
+      "count": 2
+    },
+    {
+      "name": "蘑菇",
+      "count": 2
+    },
+    {
+      "name": "虾皮",
+      "count": 2
+    },
+    {
+      "name": "豆角",
+      "count": 2
+    },
+    {
+      "name": "鱿鱼",
+      "count": 2
+    },
+    {
+      "name": "剁椒",
+      "count": 1
+    },
+    {
+      "name": "可乐",
+      "count": 1
+    },
+    {
+      "name": "小米椒",
+      "count": 1
+    },
+    {
+      "name": "山药",
+      "count": 1
+    },
+    {
+      "name": "整鸡",
+      "count": 1
+    },
+    {
+      "name": "杂蔬",
+      "count": 1
+    },
+    {
+      "name": "梅干菜",
+      "count": 1
+    },
+    {
+      "name": "椒盐",
+      "count": 1
+    },
+    {
+      "name": "榨菜",
+      "count": 1
+    },
+    {
+      "name": "火腿",
+      "count": 1
+    },
+    {
+      "name": "牛里脊",
+      "count": 1
+    },
+    {
+      "name": "猪肉馅",
+      "count": 1
+    },
+    {
+      "name": "玉米粒",
+      "count": 1
+    },
+    {
+      "name": "甜面酱",
+      "count": 1
+    },
+    {
+      "name": "皮蛋",
+      "count": 1
+    },
+    {
+      "name": "胡萝卜",
+      "count": 1
+    },
+    {
+      "name": "腊肠",
+      "count": 1
+    },
+    {
+      "name": "腐乳",
+      "count": 1
+    },
+    {
+      "name": "腐竹",
+      "count": 1
+    },
+    {
+      "name": "腰果",
+      "count": 1
+    },
+    {
+      "name": "花生米",
+      "count": 1
+    },
+    {
+      "name": "苦瓜",
+      "count": 1
+    },
+    {
+      "name": "草鱼片",
+      "count": 1
+    },
+    {
+      "name": "莲藕",
+      "count": 1
+    },
+    {
+      "name": "薏米",
+      "count": 1
+    },
+    {
+      "name": "蜂蜜",
+      "count": 1
+    },
+    {
+      "name": "豆芽",
+      "count": 1
+    },
+    {
+      "name": "酸菜",
+      "count": 1
+    },
+    {
+      "name": "酸萝卜",
+      "count": 1
+    },
+    {
+      "name": "青蒜",
+      "count": 1
+    },
+    {
+      "name": "香椿",
+      "count": 1
+    },
+    {
+      "name": "鱼头",
+      "count": 1
+    },
+    {
+      "name": "鲳鱼",
+      "count": 1
+    },
+    {
+      "name": "鸡蛋清",
+      "count": 1
+    },
+    {
+      "name": "黄牛肉",
+      "count": 1
+    }
+  ]
+}

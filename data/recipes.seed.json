@@ -1,0 +1,340 @@
+{
+  "schema_version": "2026-08-17.1",
+  "source": "kitchen-toolbox-mvp",
+  "recipes": [
+    {
+      "name": "番茄炒鸡蛋",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "炒"],
+      "ingredients": {
+        "core": ["番茄", "鸡蛋"],
+        "important": ["葱"],
+        "substitutable": {
+          "葱": ["洋葱", "韭菜", "蒜苗"]
+        },
+        "seasoning": ["盐", "糖"],
+        "oil": ["食用油"]
+      },
+      "methods": ["炒"],
+      "actions": [
+        {"name": "备料", "time_seconds": 120, "heat": "离火"},
+        {"name": "炒蛋", "time_seconds": 90, "heat": "中火"},
+        {"name": "炒番茄", "time_seconds": 180, "heat": "中火"},
+        {"name": "混合", "time_seconds": 60, "heat": "中火"},
+        {"name": "调味", "time_seconds": 60, "heat": "中火"},
+        {"name": "出锅", "time_seconds": 30, "heat": "离火"}
+      ],
+      "flow": ["备料", "炒蛋", "炒番茄", "混合", "调味", "出锅"],
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "flavor_profile": ["酸甜", "鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "红烧排骨",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "红烧"],
+      "ingredients": {
+        "core": ["排骨"],
+        "important": ["姜", "葱", "八角", "冰糖"],
+        "substitutable": {
+          "冰糖": ["白糖"],
+          "八角": ["五香粉"]
+        },
+        "seasoning": ["生抽", "老抽", "料酒", "盐"],
+        "oil": ["食用油"]
+      },
+      "methods": ["红烧"],
+      "actions": [
+        {"name": "焯水", "time_seconds": 300, "heat": "大火"},
+        {"name": "炒糖色", "time_seconds": 180, "heat": "小火"},
+        {"name": "煸炒排骨", "time_seconds": 240, "heat": "中火"},
+        {"name": "加入香料", "time_seconds": 60, "heat": "中火"},
+        {"name": "炖煮", "time_seconds": 3000, "heat": "小火"},
+        {"name": "收汁", "time_seconds": 300, "heat": "大火"}
+      ],
+      "flow": ["焯水", "炒糖色", "煸炒排骨", "加入香料", "炖煮", "收汁"],
+      "time_minutes": 65,
+      "difficulty": "medium",
+      "flavor_profile": ["咸鲜", "酱香"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "家烧黄鱼",
+      "cuisines": ["江浙菜"],
+      "categories": ["江浙菜", "海鲜", "红烧"],
+      "ingredients": {
+        "core": ["黄鱼"],
+        "important": ["葱", "姜", "蒜"],
+        "substitutable": {
+          "黄鱼": ["鲈鱼", "带鱼"]
+        },
+        "seasoning": ["生抽", "料酒", "糖", "盐"],
+        "oil": ["食用油"]
+      },
+      "methods": ["煎", "红烧"],
+      "actions": [
+        {"name": "处理鱼", "time_seconds": 300, "heat": "离火"},
+        {"name": "擦干", "time_seconds": 60, "heat": "离火"},
+        {"name": "煎鱼", "time_seconds": 360, "heat": "中火"},
+        {"name": "葱姜爆香", "time_seconds": 40, "heat": "中火"},
+        {"name": "加汤烧制", "time_seconds": 840, "heat": "中小火"},
+        {"name": "收汁", "time_seconds": 300, "heat": "大火"}
+      ],
+      "flow": ["处理鱼", "擦干", "煎鱼", "葱姜爆香", "加汤烧制", "收汁"],
+      "time_minutes": 22,
+      "difficulty": "medium",
+      "flavor_profile": ["鲜", "咸鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "青椒炒肉",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "炒"],
+      "ingredients": {
+        "core": ["青椒", "猪肉"],
+        "important": ["蒜", "生抽"],
+        "substitutable": {
+          "猪肉": ["里脊", "肉末", "牛肉片"]
+        },
+        "seasoning": ["盐", "生抽", "料酒"],
+        "oil": ["食用油"]
+      },
+      "methods": ["炒"],
+      "actions": [
+        {"name": "切肉", "time_seconds": 180, "heat": "离火"},
+        {"name": "滑炒肉", "time_seconds": 120, "heat": "中高火"},
+        {"name": "炒青椒", "time_seconds": 120, "heat": "大火"},
+        {"name": "混合", "time_seconds": 60, "heat": "大火"},
+        {"name": "调味", "time_seconds": 45, "heat": "中火"},
+        {"name": "出锅", "time_seconds": 30, "heat": "离火"}
+      ],
+      "flow": ["切肉", "滑炒肉", "炒青椒", "混合", "调味", "出锅"],
+      "time_minutes": 12,
+      "difficulty": "easy",
+      "flavor_profile": ["咸鲜", "清香"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "家常豆腐",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "煎", "烧"],
+      "ingredients": {
+        "core": ["豆腐"],
+        "important": ["青椒", "豆瓣酱", "蒜"],
+        "substitutable": {
+          "青椒": ["小米椒"],
+          "豆瓣酱": ["生抽"]
+        },
+        "seasoning": ["生抽", "盐", "糖"],
+        "oil": ["食用油"]
+      },
+      "methods": ["煎", "红烧"],
+      "actions": [
+        {"name": "切豆腐", "time_seconds": 120, "heat": "离火"},
+        {"name": "煎豆腐", "time_seconds": 360, "heat": "中火"},
+        {"name": "炒料", "time_seconds": 90, "heat": "中火"},
+        {"name": "烧入味", "time_seconds": 480, "heat": "中小火"},
+        {"name": "收汁", "time_seconds": 180, "heat": "大火"}
+      ],
+      "flow": ["切豆腐", "煎豆腐", "炒料", "烧入味", "收汁"],
+      "time_minutes": 18,
+      "difficulty": "easy",
+      "flavor_profile": ["咸鲜", "微辣"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "麻婆豆腐",
+      "cuisines": ["川菜"],
+      "categories": ["川菜", "烧"],
+      "ingredients": {
+        "core": ["豆腐", "肉末"],
+        "important": ["豆瓣酱", "花椒", "蒜"],
+        "substitutable": {
+          "肉末": ["猪肉"],
+          "花椒": ["花椒粉"]
+        },
+        "seasoning": ["生抽", "盐", "辣椒油"],
+        "oil": ["菜籽油"]
+      },
+      "methods": ["红烧"],
+      "actions": [
+        {"name": "焯豆腐", "time_seconds": 180, "heat": "大火"},
+        {"name": "炒肉末", "time_seconds": 120, "heat": "中火"},
+        {"name": "炒豆瓣", "time_seconds": 90, "heat": "中火"},
+        {"name": "烧豆腐", "time_seconds": 420, "heat": "中小火"},
+        {"name": "勾芡", "time_seconds": 45, "heat": "中火"},
+        {"name": "撒花椒", "time_seconds": 20, "heat": "离火"}
+      ],
+      "flow": ["焯豆腐", "炒肉末", "炒豆瓣", "烧豆腐", "勾芡", "撒花椒"],
+      "time_minutes": 18,
+      "difficulty": "medium",
+      "flavor_profile": ["麻辣", "咸鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "紫菜蛋汤",
+      "cuisines": ["家常菜"],
+      "categories": ["汤羹", "煮"],
+      "ingredients": {
+        "core": ["鸡蛋"],
+        "important": ["小葱"],
+        "substitutable": {
+          "小葱": ["葱", "香菜"]
+        },
+        "seasoning": ["盐", "鸡精", "芝麻油"],
+        "oil": ["芝麻油"]
+      },
+      "methods": ["煮"],
+      "actions": [
+        {"name": "烧水", "time_seconds": 180, "heat": "大火"},
+        {"name": "调味", "time_seconds": 45, "heat": "中火"},
+        {"name": "淋蛋液", "time_seconds": 30, "heat": "小火"},
+        {"name": "关火", "time_seconds": 10, "heat": "离火"},
+        {"name": "点香油", "time_seconds": 10, "heat": "离火"}
+      ],
+      "flow": ["烧水", "调味", "淋蛋液", "关火", "点香油"],
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "flavor_profile": ["清鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "肉末蒸蛋",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "蒸"],
+      "ingredients": {
+        "core": ["鸡蛋", "肉末"],
+        "important": ["小葱"],
+        "substitutable": {
+          "肉末": ["猪肉"]
+        },
+        "seasoning": ["盐", "生抽", "芝麻油"],
+        "oil": ["芝麻油"]
+      },
+      "methods": ["蒸"],
+      "actions": [
+        {"name": "打蛋", "time_seconds": 120, "heat": "离火"},
+        {"name": "过滤", "time_seconds": 60, "heat": "离火"},
+        {"name": "蒸蛋", "time_seconds": 600, "heat": "中火"},
+        {"name": "炒肉末", "time_seconds": 120, "heat": "中火"},
+        {"name": "浇汁", "time_seconds": 30, "heat": "离火"}
+      ],
+      "flow": ["打蛋", "过滤", "蒸蛋", "炒肉末", "浇汁"],
+      "time_minutes": 16,
+      "difficulty": "easy",
+      "flavor_profile": ["嫩滑", "咸鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "cuisines": ["粤菜"],
+      "categories": ["粤菜", "海鲜", "蒸"],
+      "ingredients": {
+        "core": ["鲈鱼"],
+        "important": ["葱", "姜"],
+        "substitutable": {
+          "鲈鱼": ["黄鱼"]
+        },
+        "seasoning": ["生抽", "料酒"],
+        "oil": ["食用油"]
+      },
+      "methods": ["蒸"],
+      "actions": [
+        {"name": "处理鱼", "time_seconds": 300, "heat": "离火"},
+        {"name": "腌底味", "time_seconds": 300, "heat": "离火"},
+        {"name": "蒸鱼", "time_seconds": 720, "heat": "大火"},
+        {"name": "倒汁", "time_seconds": 20, "heat": "离火"},
+        {"name": "铺葱姜", "time_seconds": 40, "heat": "离火"},
+        {"name": "淋热油", "time_seconds": 20, "heat": "热油"}
+      ],
+      "flow": ["处理鱼", "腌底味", "蒸鱼", "倒汁", "铺葱姜", "淋热油"],
+      "time_minutes": 15,
+      "difficulty": "medium",
+      "flavor_profile": ["鲜", "清淡"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "番茄豆腐煲",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "炖"],
+      "ingredients": {
+        "core": ["番茄", "豆腐"],
+        "important": ["葱", "蒜"],
+        "substitutable": {
+          "葱": ["洋葱"]
+        },
+        "seasoning": ["盐", "生抽", "糖"],
+        "oil": ["食用油"]
+      },
+      "methods": ["炖"],
+      "actions": [
+        {"name": "炒番茄", "time_seconds": 180, "heat": "中火"},
+        {"name": "加汤", "time_seconds": 30, "heat": "大火"},
+        {"name": "下豆腐", "time_seconds": 60, "heat": "中火"},
+        {"name": "小炖", "time_seconds": 600, "heat": "小火"},
+        {"name": "调味", "time_seconds": 45, "heat": "中火"}
+      ],
+      "flow": ["炒番茄", "加汤", "下豆腐", "小炖", "调味"],
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "flavor_profile": ["酸甜", "清鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "黑椒牛肉意面",
+      "cuisines": ["西餐"],
+      "categories": ["Pasta", "西餐"],
+      "ingredients": {
+        "core": ["牛肉片"],
+        "important": ["洋葱", "黑胡椒"],
+        "substitutable": {
+          "牛肉片": ["牛肉"],
+          "黑胡椒": ["黑胡椒酱"]
+        },
+        "seasoning": ["盐", "黑胡椒酱", "黄油"],
+        "oil": ["橄榄油", "黄油"]
+      },
+      "methods": ["炒", "煮"],
+      "actions": [
+        {"name": "煮面", "time_seconds": 600, "heat": "大火"},
+        {"name": "炒牛肉", "time_seconds": 180, "heat": "中高火"},
+        {"name": "炒洋葱", "time_seconds": 120, "heat": "中火"},
+        {"name": "混合", "time_seconds": 90, "heat": "中火"},
+        {"name": "调味", "time_seconds": 45, "heat": "小火"}
+      ],
+      "flow": ["煮面", "炒牛肉", "炒洋葱", "混合", "调味"],
+      "time_minutes": 25,
+      "difficulty": "medium",
+      "flavor_profile": ["黑椒", "奶香"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    },
+    {
+      "name": "蒜香西兰花",
+      "cuisines": ["家常菜"],
+      "categories": ["家常菜", "炒"],
+      "ingredients": {
+        "core": ["西兰花"],
+        "important": ["蒜"],
+        "substitutable": {
+          "西兰花": ["菠菜", "白菜"]
+        },
+        "seasoning": ["盐", "蚝油"],
+        "oil": ["食用油"]
+      },
+      "methods": ["炒"],
+      "actions": [
+        {"name": "焯水", "time_seconds": 120, "heat": "大火"},
+        {"name": "爆香蒜", "time_seconds": 30, "heat": "中火"},
+        {"name": "翻炒", "time_seconds": 120, "heat": "大火"},
+        {"name": "调味", "time_seconds": 45, "heat": "中火"},
+        {"name": "出锅", "time_seconds": 30, "heat": "离火"}
+      ],
+      "flow": ["焯水", "爆香蒜", "翻炒", "调味", "出锅"],
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "flavor_profile": ["清香", "咸鲜"],
+      "source": {"type": "manual_seed", "confidence": 1.0}
+    }
+  ]
+}

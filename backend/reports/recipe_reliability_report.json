@@ -1,0 +1,5473 @@
+{
+  "generated_at": "2026-08-18T15:58:03.807686+00:00",
+  "source_file": "backend/recipes_200_production_cleaned.json",
+  "database": "backend/kitchen.db",
+  "model_version": "2026-08-18.recipe-reliability.v1",
+  "weights": {
+    "external_provenance": 0.3,
+    "schema_completeness": 0.15,
+    "ingredient_ontology": 0.15,
+    "action_mapping": 0.15,
+    "method_specificity": 0.15,
+    "internal_consistency": 0.1
+  },
+  "research_references": {
+    "w3c_prov": {
+      "url": "https://www.w3.org/TR/prov-o/",
+      "role": "Provenance model: retain source entity, generation activity, and assessment trace."
+    },
+    "schema_recipe": {
+      "url": "https://schema.org/Recipe",
+      "role": "Recipe structure reference for ingredients, instructions, time, category, and cuisine."
+    },
+    "foodon": {
+      "url": "https://www.nature.com/articles/s41538-018-0032-6",
+      "role": "Food ontology reference for ingredient hierarchy, processing, and traceability."
+    },
+    "recipedb": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7687679/",
+      "role": "Structured recipe research covering ingredients, processes, cuisine, and known extraction limits."
+    },
+    "china_cuisine_standards": {
+      "url": "https://www.ccas.com.cn/site/content/203981.html",
+      "role": "Chinese Cuisine Association guidance separating ingredient, process, and dish standards."
+    }
+  },
+  "total_recipes": 200,
+  "imported": 198,
+  "failed": 2,
+  "failed_records": [
+    {
+      "name": "鹌鹑蛋红烧肉",
+      "errors": [
+        "duplicate ingredient names in ingredients.core: 猪肉"
+      ]
+    },
+    {
+      "name": "宫保鸡丁",
+      "errors": [
+        "duplicate ingredient names in ingredients.important: 葱"
+      ]
+    }
+  ],
+  "grade_distribution": {
+    "high": 1,
+    "limited": 174,
+    "medium": 25
+  },
+  "stored_confidence": {
+    "count": 198,
+    "minimum": 0.625,
+    "maximum": 0.925,
+    "average": 0.6512
+  },
+  "assessments": [
+    {
+      "name": "番茄炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.925,
+      "grade": "high",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.75,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 1.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.75,
+        "match": "name_alias_and_core_ingredients",
+        "sources": [
+          "https://www.nhc.gov.cn/cms-search/downFiles/41e91bcfecd8419d89d1f7ee805fb84a.pdf"
+        ],
+        "note": "National Health Commission dietary material lists 西红柿炒鸡蛋 with tomato and egg quantities."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'",
+        "normalized heat '中火' to 'medium'",
+        "corrected time_minutes from 20 to 15"
+      ]
+    },
+    {
+      "name": "青椒炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "黄瓜炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "韭菜炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "洋葱炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "木耳炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "虾仁炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "香椿炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "苦瓜炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "丝瓜炒蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒸水蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "肉末蒸蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "蛤蜊蒸蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "虎皮鸡蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "卤鸡蛋",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.775,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 1.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "荷包蛋焖面",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 45 to 43"
+      ]
+    },
+    {
+      "name": "鸡蛋炒米粉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蛋炒饭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7197,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6313,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "番茄蛋花汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "青椒肉丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "鱼香肉丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "京酱肉丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "木须肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒜苔炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "芹菜炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "洋葱炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "土豆片炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "四季豆炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "豆角炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "回锅肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "盐煎肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7322,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.7147,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'",
+        "corrected time_minutes from 25 to 23"
+      ]
+    },
+    {
+      "name": "农家小炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "辣椒炒肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "红烧肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 60 to 58"
+      ]
+    },
+    {
+      "name": "土豆烧肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "鹌鹑蛋红烧肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.5671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 0.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [
+        "duplicate ingredient names in ingredients.core: 猪肉"
+      ],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 60 to 58"
+      ]
+    },
+    {
+      "name": "梅干菜烧肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "腐乳烧肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "板栗烧肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "糖醋里脊",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 35 to 27"
+      ]
+    },
+    {
+      "name": "锅包肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 35 to 27"
+      ]
+    },
+    {
+      "name": "咕咾肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 35 to 27"
+      ]
+    },
+    {
+      "name": "菠萝咕咾肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 35 to 27"
+      ]
+    },
+    {
+      "name": "蒜香排骨",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "红烧排骨",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 60 to 58"
+      ]
+    },
+    {
+      "name": "糖醋排骨",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "豆豉蒸排骨",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "粉蒸排骨",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "冬瓜烧排骨",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 60 to 58"
+      ]
+    },
+    {
+      "name": "排骨炖豆角",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 75 to 73"
+      ]
+    },
+    {
+      "name": "莲藕排骨汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "玉米排骨汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "海带排骨汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "萝卜排骨汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "肉末茄子",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "肉末豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "肉末粉丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蚂蚁上树",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "榨菜肉丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "宫保鸡丁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.705,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.85,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 0.0
+      },
+      "external_evidence": {
+        "strength": 0.85,
+        "match": "name_and_core_ingredients_multiple_official_sources",
+        "sources": [
+          "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/s6211/s6329/s6365/201404/t20140418_167458.html",
+          "https://wjw.xinjiang.gov.cn/hfpc/spaq/202510/1b0e4aca73b345ef9ddb473899c23b1b/files/7.15-17%E5%B2%81%EF%BC%88%E9%AB%98%E4%B8%AD%EF%BC%89%E7%A7%8B%E5%86%AC%E5%AD%A3%E5%B8%A6%E9%87%8F%E9%A3%9F%E8%B0%B1%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89.pdf"
+        ],
+        "note": "Official education and health materials identify chicken and peanuts, with one source also listing cucumber and carrot."
+      },
+      "validation_errors": [
+        "duplicate ingredient names in ingredients.important: 葱"
+      ],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "辣子鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "口水鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "白切鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 45 to 40"
+      ]
+    },
+    {
+      "name": "葱油鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "香菇蒸鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "土豆烧鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "板栗烧鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "三杯鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "黄焖鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 45 to 43"
+      ]
+    },
+    {
+      "name": "可乐鸡翅",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "红烧鸡翅",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "蒜香鸡翅",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "盐焗鸡翅",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "蜜汁鸡翅",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "咖喱鸡",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "孜然鸡丁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "黑椒鸡丁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "青椒鸡丁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "腰果鸡丁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "小鸡炖蘑菇",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 45 to 43"
+      ]
+    },
+    {
+      "name": "鸡肉炖土豆",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 45 to 43"
+      ]
+    },
+    {
+      "name": "香菇鸡汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "山药鸡汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "冬瓜鸡汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "啤酒鸭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "土豆焖鸭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 75 to 73"
+      ]
+    },
+    {
+      "name": "子姜鸭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "酸萝卜老鸭汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "冬瓜薏米鸭汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "小炒黄牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "青椒牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "芹菜牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "洋葱牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "黑椒牛柳",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "番茄炖牛腩",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 75 to 73"
+      ]
+    },
+    {
+      "name": "土豆炖牛腩",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 75 to 73"
+      ]
+    },
+    {
+      "name": "萝卜炖牛腩",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 75 to 73"
+      ]
+    },
+    {
+      "name": "红烧牛腩",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 60 to 58"
+      ]
+    },
+    {
+      "name": "咖喱牛腩",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "水煮牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "孜然牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "葱爆牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "蒜薹炒牛肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "牛肉炒河粉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "葱爆羊肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "孜然羊肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "红烧羊肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 60 to 58"
+      ]
+    },
+    {
+      "name": "萝卜炖羊肉",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 75 to 73"
+      ]
+    },
+    {
+      "name": "羊肉白菜汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 20 to 22"
+      ]
+    },
+    {
+      "name": "红烧鲫鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "红烧带鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "糖醋带鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "香煎带鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7322,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.7147,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'",
+        "corrected time_minutes from 25 to 23"
+      ]
+    },
+    {
+      "name": "家常烧黄鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "清蒸黄鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 20 to 22"
+      ]
+    },
+    {
+      "name": "葱油黄鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "豆瓣鲫鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "鲫鱼豆腐汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "酸菜鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "水煮鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "剁椒鱼头",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "豆豉蒸鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 20 to 22"
+      ]
+    },
+    {
+      "name": "啤酒鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "干烧鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "番茄鱼片",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "滑炒鱼片",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "鱼香鱼片",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "香煎鲳鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7322,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.7147,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'",
+        "corrected time_minutes from 25 to 23"
+      ]
+    },
+    {
+      "name": "油焖大虾",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 45 to 43"
+      ]
+    },
+    {
+      "name": "白灼虾",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7536,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.8574,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 15 to 12"
+      ]
+    },
+    {
+      "name": "蒜蓉粉丝蒸虾",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 20 to 22"
+      ]
+    },
+    {
+      "name": "椒盐虾",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 35 to 27"
+      ]
+    },
+    {
+      "name": "茄汁大虾",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "韭菜炒虾仁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "西兰花炒虾仁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "冬瓜炒虾仁",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "虾仁豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "虾仁玉米",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "清蒸扇贝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 20 to 22"
+      ]
+    },
+    {
+      "name": "蒜蓉粉丝蒸扇贝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 20 to 22"
+      ]
+    },
+    {
+      "name": "辣炒花蛤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "丝瓜炒蛤蜊",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蛤蜊豆腐汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "葱姜炒蟹",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "清蒸螃蟹",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6935,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.457,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 27"
+      ]
+    },
+    {
+      "name": "香辣蟹",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "鱿鱼炒韭菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "青椒炒鱿鱼",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 25 to 20"
+      ]
+    },
+    {
+      "name": "麻婆豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.805,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.85,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.85,
+        "match": "name_core_ingredients_and_key_technique",
+        "sources": [
+          "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/f7ab3a6e7ea0426d8fd104fc7c93df79"
+        ],
+        "note": "Ministry of Commerce heritage material describes tofu, doubanjiang, fermented black bean, chili, peppercorn, minced beef, and thickening technique."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "家常豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "红烧豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "葱烧豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "香煎豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7322,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.7147,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'",
+        "corrected time_minutes from 25 to 23"
+      ]
+    },
+    {
+      "name": "白菜炖豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 45 to 43"
+      ]
+    },
+    {
+      "name": "番茄烧豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "虾皮豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "香菇豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "青菜豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "地三鲜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "红烧茄子",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.6671,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.2805,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'",
+        "corrected time_minutes from 35 to 33"
+      ]
+    },
+    {
+      "name": "鱼香茄子",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒜泥茄子",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "虎皮青椒",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "青椒土豆丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "酸辣土豆丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "醋溜土豆丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "干煸四季豆",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒜蓉四季豆",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "清炒西兰花",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蚝油西兰花",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "上汤西兰花",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "白灼生菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7536,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.8574,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "corrected time_minutes from 15 to 12"
+      ]
+    },
+    {
+      "name": "蚝油生菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒜蓉生菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "清炒油麦菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "蒜蓉油麦菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "香菇青菜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "冬瓜丸子汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "番茄牛肉汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "萝卜牛肉汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '小火' to 'low'"
+      ]
+    },
+    {
+      "name": "酸辣汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "菌菇汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "青菜豆腐汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "丝瓜蛤蜊汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "紫菜虾皮汤",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "玉米蛋花羹",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "西湖牛肉羹",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.625,
+      "grade": "limited",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.0,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '中火' to 'medium'"
+      ]
+    },
+    {
+      "name": "凉拌黄瓜",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "corrected time_minutes from 15 to 13"
+      ]
+    },
+    {
+      "name": "凉拌木耳",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "corrected time_minutes from 15 to 13"
+      ]
+    },
+    {
+      "name": "凉拌海带丝",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "corrected time_minutes from 15 to 13"
+      ]
+    },
+    {
+      "name": "凉拌腐竹",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "corrected time_minutes from 15 to 13"
+      ]
+    },
+    {
+      "name": "皮蛋豆腐",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7253,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6688,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "corrected time_minutes from 15 to 13"
+      ]
+    },
+    {
+      "name": "扬州炒饭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7197,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6313,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "酱油炒饭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7197,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6313,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "腊肠炒饭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7197,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6313,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "咖喱炒饭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7197,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6313,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'"
+      ]
+    },
+    {
+      "name": "什锦炒饭",
+      "model_version": "2026-08-18.recipe-reliability.v1",
+      "confidence": 0.7197,
+      "grade": "medium",
+      "verified": false,
+      "dimensions": {
+        "external_provenance": 0.25,
+        "schema_completeness": 1.0,
+        "ingredient_ontology": 1.0,
+        "action_mapping": 1.0,
+        "method_specificity": 0.6313,
+        "internal_consistency": 1.0
+      },
+      "external_evidence": {
+        "strength": 0.25,
+        "match": "dataset_provenance_only",
+        "sources": [],
+        "note": "No recipe-specific authoritative source was attached; confidence is capped by provenance quality."
+      },
+      "validation_errors": [],
+      "normalization_warnings": [
+        "derived flow from actions",
+        "normalized heat '大火' to 'high'"
+      ]
+    }
+  ]
+}

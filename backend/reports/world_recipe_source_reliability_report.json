@@ -1,0 +1,3082 @@
+{
+  "generated_at": "2026-08-19T03:41:03.842564+00:00",
+  "version": "2026-08-19.world-recipes.v3",
+  "applied": true,
+  "summary": {
+    "requested": 120,
+    "selected": 120,
+    "passed": 120,
+    "failed": 0,
+    "success_rate": 100.0,
+    "cross_checked": 7,
+    "single_versioned_source": 113,
+    "cuisines": 38,
+    "ontology_entries_added": 334,
+    "ingredient_conversion_issue_recipes": 0,
+    "visible_latin_issues": 0
+  },
+  "source_assessment": {
+    "public_domain_repository": {
+      "license": "Unlicense / public domain",
+      "version_pinned": true,
+      "commit": "c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01",
+      "editorial_model": "community contributions with git review history",
+      "reliability_limit": "Not an official culinary authority; verified remains false."
+    },
+    "themealdb": {
+      "official_api_snapshot": true,
+      "records_in_snapshot": 789,
+      "role": "Independent title and ingredient cross-check only",
+      "reliability_limit": "Community database; original source links are retained when available."
+    }
+  },
+  "evidence_tiers": {
+    "public_domain_plus_independent_crosscheck": 7,
+    "public_domain_versioned": 113
+  },
+  "cuisine_distribution": {
+    "意大利菜": 14,
+    "法国菜": 8,
+    "西班牙菜": 8,
+    "印度菜": 7,
+    "美国菜": 6,
+    "墨西哥菜": 6,
+    "瑞士菜": 5,
+    "荷兰菜": 4,
+    "英国菜": 4,
+    "地中海菜": 4,
+    "泰国菜": 4,
+    "土耳其菜": 4,
+    "奥地利菜": 3,
+    "菲律宾菜": 3,
+    "希腊菜": 3,
+    "日本菜": 3,
+    "俄罗斯菜": 3,
+    "阿根廷菜": 2,
+    "澳大利亚菜": 2,
+    "比利时菜": 2,
+    "巴西菜": 2,
+    "芬兰菜": 2,
+    "德国菜": 2,
+    "爱尔兰菜": 2,
+    "葡萄牙菜": 2,
+    "瑞典菜": 2,
+    "乌克兰菜": 2,
+    "卡真菜": 1,
+    "丹麦菜": 1,
+    "多米尼加菜": 1,
+    "匈牙利菜": 1,
+    "印度尼西亚菜": 1,
+    "以色列菜": 1,
+    "秘鲁菜": 1,
+    "魁北克菜": 1,
+    "罗马尼亚菜": 1,
+    "突尼斯菜": 1,
+    "越南菜": 1
+  },
+  "failures": [],
+  "ingredient_conversion_issues": [],
+  "visible_latin_issues": [],
+  "recipes": [
+    {
+      "name": "Clam Chowder",
+      "cuisine": "美国菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/clam-chowder.md",
+      "ingredient_count": 11,
+      "method_count": 8,
+      "crosscheck": {
+        "themealdb_id": "52840",
+        "matched_title": "Clam chowder",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 0.375,
+        "original_source": "https://www.bbcgoodfood.com/recipes/clam-chowder"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/clam-chowder/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/clam-chowder.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=52840",
+        "https://www.bbcgoodfood.com/recipes/clam-chowder"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Sardine Cakes",
+      "cuisine": "美国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/sardine-cakes.md",
+      "ingredient_count": 11,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/sardine-cakes/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/sardine-cakes.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Shrimp and Grits",
+      "cuisine": "美国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/shrimp-and-grits.md",
+      "ingredient_count": 11,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/shrimp-and-grits/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/shrimp-and-grits.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 25 to 26"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Eggs Benedict",
+      "cuisine": "美国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/eggs-benedict.md",
+      "ingredient_count": 9,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/eggs-benedict/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/eggs-benedict.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 35 to 36"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Dulce de Leche",
+      "cuisine": "阿根廷菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/dulce-de-leche.md",
+      "ingredient_count": 4,
+      "method_count": 5,
+      "crosscheck": {
+        "themealdb_id": "53137",
+        "matched_title": "Dulce de Leche",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 0.333,
+        "original_source": "https://www.munchery.com/blog/the-ten-iconic-dishes-of-argentina-and-how-to-cook-them-at-home/"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/dulce-de-leche/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/dulce-de-leche.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=53137",
+        "https://www.munchery.com/blog/the-ten-iconic-dishes-of-argentina-and-how-to-cook-them-at-home/"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Torta Frita Criolla (Argentinian frybread)",
+      "cuisine": "阿根廷菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/torta-frita-criolla.md",
+      "ingredient_count": 5,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/torta-frita-criolla/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/torta-frita-criolla.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Aussie Snags (sausage sizzle)",
+      "cuisine": "澳大利亚菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/aussie-snags.md",
+      "ingredient_count": 7,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/aussie-snags/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/aussie-snags.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 22 to 23"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pavlova",
+      "cuisine": "澳大利亚菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pavlova.md",
+      "ingredient_count": 7,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pavlova/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pavlova.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 75 to 76"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Tiroler Gröstl",
+      "cuisine": "奥地利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/tiroler-groestl.md",
+      "ingredient_count": 8,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/tiroler-groestl/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/tiroler-groestl.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 45 to 46"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Schinkenfleckerl überbacken, Viennese Mac'n'Cheese",
+      "cuisine": "奥地利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/schinkenfleckerl-gratinated.md",
+      "ingredient_count": 6,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/schinkenfleckerl-gratinated/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/schinkenfleckerl-gratinated.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 145 to 146"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Schnitzel",
+      "cuisine": "奥地利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/schnitzel.md",
+      "ingredient_count": 6,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/schnitzel/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/schnitzel.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Belgian pear syrup",
+      "cuisine": "比利时菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/belgian-pear-syrup.md",
+      "ingredient_count": 5,
+      "method_count": 12,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/belgian-pear-syrup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/belgian-pear-syrup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Stoemp",
+      "cuisine": "比利时菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/stoemp.md",
+      "ingredient_count": 6,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/stoemp/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/stoemp.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Cuca Italiana",
+      "cuisine": "巴西菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/cuca-italiana.md",
+      "ingredient_count": 10,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/cuca-italiana/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/cuca-italiana.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Galinha Caipira",
+      "cuisine": "巴西菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/galinha-caipira.md",
+      "ingredient_count": 4,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/galinha-caipira/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/galinha-caipira.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Shrimp and Chicken Jambalaya",
+      "cuisine": "卡真菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/shrimp-and-chicken-jambalaya.md",
+      "ingredient_count": 22,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/shrimp-and-chicken-jambalaya/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/shrimp-and-chicken-jambalaya.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Risengrød",
+      "cuisine": "丹麦菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/risengroed.md",
+      "ingredient_count": 7,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/risengroed/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/risengroed.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 45 to 46"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Dominican Spaghetti",
+      "cuisine": "多米尼加菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/dominican-spaghetti.md",
+      "ingredient_count": 12,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/dominican-spaghetti/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/dominican-spaghetti.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Erwtensoep (Dutch pea soup)",
+      "cuisine": "荷兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/erwtensoep.md",
+      "ingredient_count": 13,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/erwtensoep/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/erwtensoep.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 105 to 106"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Spiced cantaloupe",
+      "cuisine": "荷兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/spiced-cantaloupe.md",
+      "ingredient_count": 7,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/spiced-cantaloupe/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/spiced-cantaloupe.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Cinnamon Waffles",
+      "cuisine": "荷兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/cinnamon-waffles.md",
+      "ingredient_count": 5,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/cinnamon-waffles/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/cinnamon-waffles.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Sand Tarts",
+      "cuisine": "荷兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/sand-tarts.md",
+      "ingredient_count": 4,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/sand-tarts/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/sand-tarts.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Beef Wellington",
+      "cuisine": "英国菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/beef-wellington.md",
+      "ingredient_count": 7,
+      "method_count": 9,
+      "crosscheck": {
+        "themealdb_id": "52803",
+        "matched_title": "Beef Wellington",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 0.25,
+        "original_source": "http://www.goodtoknow.co.uk/recipes/164868/Gordon-Ramsay-s-beef-Wellington"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/beef-wellington/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/beef-wellington.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=52803",
+        "http://www.goodtoknow.co.uk/recipes/164868/Gordon-Ramsay-s-beef-Wellington"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 130 to 131"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Yorkshire Puddings",
+      "cuisine": "英国菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/yorkshire-puddings.md",
+      "ingredient_count": 4,
+      "method_count": 7,
+      "crosscheck": {
+        "themealdb_id": "53097",
+        "matched_title": "Yorkshire Puddings",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 1.0,
+        "original_source": "https://www.bbcgoodfood.com/recipes/best-yorkshire-puddings"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/yorkshire-puddings/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/yorkshire-puddings.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=53097",
+        "https://www.bbcgoodfood.com/recipes/best-yorkshire-puddings"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 25 to 26"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Scouse",
+      "cuisine": "英国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/scouse.md",
+      "ingredient_count": 11,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/scouse/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/scouse.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 40 to 41"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Shepherd's Pie",
+      "cuisine": "英国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/shepherds-pie.md",
+      "ingredient_count": 12,
+      "method_count": 4,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/shepherds-pie/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/shepherds-pie.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pininyahang Manok",
+      "cuisine": "菲律宾菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pininyahang-manok.md",
+      "ingredient_count": 11,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pininyahang-manok/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pininyahang-manok.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 65 to 66"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Kalderetang Manok",
+      "cuisine": "菲律宾菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/kalderetang-manok.md",
+      "ingredient_count": 13,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/kalderetang-manok/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/kalderetang-manok.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Ginataang Kalabasa",
+      "cuisine": "菲律宾菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/ginataang-kalabasa.md",
+      "ingredient_count": 4,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/ginataang-kalabasa/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/ginataang-kalabasa.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Kropsua (Finnish Baked Pancake)",
+      "cuisine": "芬兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/kropsua.md",
+      "ingredient_count": 8,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/kropsua/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/kropsua.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Finnish Salmon Soup",
+      "cuisine": "芬兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/finnish-salmon-soup.md",
+      "ingredient_count": 9,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/finnish-salmon-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/finnish-salmon-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Ratatouille",
+      "cuisine": "法国菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/ratatouille.md",
+      "ingredient_count": 11,
+      "method_count": 7,
+      "crosscheck": {
+        "themealdb_id": "52908",
+        "matched_title": "Ratatouille",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 0.312,
+        "original_source": "https://www.bbcgoodfood.com/recipes/2903/ratatouille"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/ratatouille/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/ratatouille.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=52908",
+        "https://www.bbcgoodfood.com/recipes/2903/ratatouille"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 87 to 88"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "French Onion Soup",
+      "cuisine": "法国菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/french-onion-soup.md",
+      "ingredient_count": 14,
+      "method_count": 5,
+      "crosscheck": {
+        "themealdb_id": "52903",
+        "matched_title": "French Onion Soup",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 0.263,
+        "original_source": "https://www.bbcgoodfood.com/recipes/3020694/french-onion-soup"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/french-onion-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/french-onion-soup.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=52903",
+        "https://www.bbcgoodfood.com/recipes/3020694/french-onion-soup"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Smoked Salmon Quiche",
+      "cuisine": "法国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/smoked-salmon-quiche.md",
+      "ingredient_count": 11,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/smoked-salmon-quiche/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/smoked-salmon-quiche.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Farci tomatoes",
+      "cuisine": "法国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/farci-tomatoes.md",
+      "ingredient_count": 8,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/farci-tomatoes/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/farci-tomatoes.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 50 to 51"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Soleier (pickled eggs)",
+      "cuisine": "德国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/soleier.md",
+      "ingredient_count": 12,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/soleier/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/soleier.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Spiced Apple Pancakes",
+      "cuisine": "德国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/spiced-apple-pancakes.md",
+      "ingredient_count": 8,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/spiced-apple-pancakes/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/spiced-apple-pancakes.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Baba's Feta Pasta",
+      "cuisine": "希腊菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/babas-feta-pasta.md",
+      "ingredient_count": 15,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/babas-feta-pasta/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/babas-feta-pasta.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pastítsio",
+      "cuisine": "希腊菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pastitsio.md",
+      "ingredient_count": 13,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pastitsio/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pastitsio.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 65 to 66"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Greek Easter Cookies",
+      "cuisine": "希腊菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/greek-easter-cookies.md",
+      "ingredient_count": 12,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/greek-easter-cookies/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/greek-easter-cookies.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 67 to 68"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chicken Paprikash",
+      "cuisine": "匈牙利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/chicken-paprikash.md",
+      "ingredient_count": 11,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/chicken-paprikash/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/chicken-paprikash.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 95 to 96"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Butter Chicken Masala Curry",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/butter-chicken-masala.md",
+      "ingredient_count": 14,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/butter-chicken-masala/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/butter-chicken-masala.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 60 to 61"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Curry sauce",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/curry-sauce.md",
+      "ingredient_count": 12,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/curry-sauce/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/curry-sauce.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 80 to 81"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Red Lentil Dahl",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/red-lentil-dahl.md",
+      "ingredient_count": 13,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/red-lentil-dahl/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/red-lentil-dahl.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Naan Bread",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/naan-bread.md",
+      "ingredient_count": 7,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/naan-bread/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/naan-bread.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 120 to 121"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Bebek Mropol",
+      "cuisine": "印度尼西亚菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/bebek-mropol.md",
+      "ingredient_count": 11,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/bebek-mropol/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/bebek-mropol.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Colcannon Bake",
+      "cuisine": "爱尔兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/colcannon-bake.md",
+      "ingredient_count": 10,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/colcannon-bake/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/colcannon-bake.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Irish Potato Casserole",
+      "cuisine": "爱尔兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/irish-potato-casserole.md",
+      "ingredient_count": 8,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/irish-potato-casserole/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/irish-potato-casserole.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Challah Bread",
+      "cuisine": "以色列菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/challah-bread.md",
+      "ingredient_count": 8,
+      "method_count": 12,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/challah-bread/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/challah-bread.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Ragu Napoletano",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/ragu-napoletano.md",
+      "ingredient_count": 19,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/ragu-napoletano/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/ragu-napoletano.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 360 to 361"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Basic Meatballs",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/basic-meatballs.md",
+      "ingredient_count": 14,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/basic-meatballs/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/basic-meatballs.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 25 to 26"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Wholemeal Pizza",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/wholemeal-pizza.md",
+      "ingredient_count": 14,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/wholemeal-pizza/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/wholemeal-pizza.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 15 to 16"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Spaghetti alla puttanesca",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/spaghetti-alla-puttanesca.md",
+      "ingredient_count": 10,
+      "method_count": 12,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/spaghetti-alla-puttanesca/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/spaghetti-alla-puttanesca.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Japanese Noodle Soup",
+      "cuisine": "日本菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/japanese-noodle-soup.md",
+      "ingredient_count": 16,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/japanese-noodle-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/japanese-noodle-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 40 to 41"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Grilled Mackerel with Miso Soup and Squash",
+      "cuisine": "日本菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/grilled-mackerel-with-miso-soup-and-squash.md",
+      "ingredient_count": 8,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/grilled-mackerel-with-miso-soup-and-squash/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/grilled-mackerel-with-miso-soup-and-squash.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 60 to 61"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Sticky Porkchops",
+      "cuisine": "日本菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/sticky-porkchops.md",
+      "ingredient_count": 6,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/sticky-porkchops/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/sticky-porkchops.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 190 to 191"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Za'atar Chicken Bulghur Bowls",
+      "cuisine": "地中海菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/zaatar-chicken-bulgur-bowls.md",
+      "ingredient_count": 12,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/zaatar-chicken-bulgur-bowls/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/zaatar-chicken-bulgur-bowls.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Lebanese Lentil Soup",
+      "cuisine": "地中海菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/lebanese-lentil-soup.md",
+      "ingredient_count": 9,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/lebanese-lentil-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/lebanese-lentil-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 40 to 41"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Tabouleh",
+      "cuisine": "地中海菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/tabouleh.md",
+      "ingredient_count": 12,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/tabouleh/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/tabouleh.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Lemon and oregano chicken traybake",
+      "cuisine": "地中海菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/lemon-and-oregano-chicken-traybake.md",
+      "ingredient_count": 9,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/lemon-and-oregano-chicken-traybake/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/lemon-and-oregano-chicken-traybake.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chilli con Carne",
+      "cuisine": "墨西哥菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pork-based-chili-con-carne.md",
+      "ingredient_count": 9,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pork-based-chili-con-carne/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pork-based-chili-con-carne.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 125 to 126"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Frijol con puerco",
+      "cuisine": "墨西哥菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/frijol-con-puerco.md",
+      "ingredient_count": 10,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/frijol-con-puerco/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/frijol-con-puerco.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Slow-cooked Pork Carnitas",
+      "cuisine": "墨西哥菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pork-carnitas.md",
+      "ingredient_count": 9,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pork-carnitas/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pork-carnitas.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chimichanga",
+      "cuisine": "墨西哥菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/chimichanga.md",
+      "ingredient_count": 8,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/chimichanga/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/chimichanga.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Arroz Chaufa",
+      "cuisine": "秘鲁菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/arroz-chaufa.md",
+      "ingredient_count": 7,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/arroz-chaufa/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/arroz-chaufa.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 50 to 51"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Tarte Merengada de Limão",
+      "cuisine": "葡萄牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/tarte-merengada.md",
+      "ingredient_count": 6,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/tarte-merengada/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/tarte-merengada.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Bolinhos de Coco",
+      "cuisine": "葡萄牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/bolinhos-de-coco.md",
+      "ingredient_count": 5,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/bolinhos-de-coco/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/bolinhos-de-coco.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Grands-pères au sirop d'érable (Maple Dumplings)",
+      "cuisine": "魁北克菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/grands-peres.md",
+      "ingredient_count": 7,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/grands-peres/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/grands-peres.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Ardei umpluti with meat",
+      "cuisine": "罗马尼亚菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/ardei-umpluti.md",
+      "ingredient_count": 8,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/ardei-umpluti/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/ardei-umpluti.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Mushroom Stroganov",
+      "cuisine": "俄罗斯菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/mushroom-stragonov.md",
+      "ingredient_count": 11,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/mushroom-stragonov/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/mushroom-stragonov.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Lithuanian Cold Borscht",
+      "cuisine": "俄罗斯菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/lithuanian-cold-borscht.md",
+      "ingredient_count": 9,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/lithuanian-cold-borscht/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/lithuanian-cold-borscht.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Crab salad",
+      "cuisine": "俄罗斯菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/crab-salad.md",
+      "ingredient_count": 8,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/crab-salad/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/crab-salad.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Torrijas",
+      "cuisine": "西班牙菜",
+      "confidence": 0.84,
+      "evidence_tier": "public_domain_plus_independent_crosscheck",
+      "repository_path": "content/torrijas.md",
+      "ingredient_count": 7,
+      "method_count": 8,
+      "crosscheck": {
+        "themealdb_id": "53415",
+        "matched_title": "Torrijas",
+        "title_similarity": 1.0,
+        "ingredient_overlap": 0.417,
+        "original_source": "https://www.thekitchn.com/torrijas-recipe-23214033#post-recipe-286240303"
+      },
+      "references": [
+        "https://publicdomainrecipes.com/torrijas/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/torrijas.md",
+        "https://www.themealdb.com/api/json/v1/1/lookup.php?i=53415",
+        "https://www.thekitchn.com/torrijas-recipe-23214033#post-recipe-286240303"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Valencian Baked Rice (Arroz al Horno)",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/baked-rice.md",
+      "ingredient_count": 13,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/baked-rice/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/baked-rice.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 80 to 81"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Valencian Paella",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/paella.md",
+      "ingredient_count": 13,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/paella/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/paella.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 80 to 81"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Apple Chicken",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/apple-chicken.md",
+      "ingredient_count": 9,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/apple-chicken/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/apple-chicken.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Korv Stroganoff",
+      "cuisine": "瑞典菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/korv-stroganoff.md",
+      "ingredient_count": 8,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/korv-stroganoff/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/korv-stroganoff.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Swedish Pancakes",
+      "cuisine": "瑞典菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/swedish-pancakes.md",
+      "ingredient_count": 6,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/swedish-pancakes/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/swedish-pancakes.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Zurich-Style Meat Saute",
+      "cuisine": "瑞士菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/zurich-sytle-meat-saute.md",
+      "ingredient_count": 7,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/zurich-sytle-meat-saute/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/zurich-sytle-meat-saute.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Älplermagronen (Alpine macaroni)",
+      "cuisine": "瑞士菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/aelplermagronen.md",
+      "ingredient_count": 7,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/aelplermagronen/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/aelplermagronen.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Rösti",
+      "cuisine": "瑞士菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/roesti.md",
+      "ingredient_count": 6,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/roesti/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/roesti.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 40 to 41"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Zopf",
+      "cuisine": "瑞士菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/zopf.md",
+      "ingredient_count": 6,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/zopf/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/zopf.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Panang-Style Beef Curry",
+      "cuisine": "泰国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/panang-style-beef-curry.md",
+      "ingredient_count": 13,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/panang-style-beef-curry/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/panang-style-beef-curry.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chicken Satay with Peanut Sauce",
+      "cuisine": "泰国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/chicken-satay.md",
+      "ingredient_count": 8,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/chicken-satay/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/chicken-satay.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 25 to 26"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Fish Curry",
+      "cuisine": "泰国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/fish-curry.md",
+      "ingredient_count": 12,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/fish-curry/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/fish-curry.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Instant Tom Yam Kung noodle soup",
+      "cuisine": "泰国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/instant-tom-yam-kung-noodle-soup.md",
+      "ingredient_count": 7,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/instant-tom-yam-kung-noodle-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/instant-tom-yam-kung-noodle-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Tajine Maadnous",
+      "cuisine": "突尼斯菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/tajine.md",
+      "ingredient_count": 8,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/tajine/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/tajine.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 55 to 56"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Turkish Red Lentil Soup",
+      "cuisine": "土耳其菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/turkish-red-lentil-soup.md",
+      "ingredient_count": 12,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/turkish-red-lentil-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/turkish-red-lentil-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Turkish-Style Spiced Chicken",
+      "cuisine": "土耳其菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/turkish-style-spiced-chicken.md",
+      "ingredient_count": 12,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/turkish-style-spiced-chicken/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/turkish-style-spiced-chicken.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Turkish Yogurt Soup",
+      "cuisine": "土耳其菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/turkish-yogurt-soup.md",
+      "ingredient_count": 5,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/turkish-yogurt-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/turkish-yogurt-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 50 to 51"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Turmeric Flatbread",
+      "cuisine": "土耳其菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/turmeric-flatbread.md",
+      "ingredient_count": 5,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/turmeric-flatbread/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/turmeric-flatbread.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Ukrainian Borscht",
+      "cuisine": "乌克兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/ukrainian-borscht.md",
+      "ingredient_count": 14,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/ukrainian-borscht/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/ukrainian-borscht.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 65 to 66"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Ukrainian Vareniki",
+      "cuisine": "乌克兰菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/ukrainian-vareniki.md",
+      "ingredient_count": 8,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/ukrainian-vareniki/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/ukrainian-vareniki.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pho Soup",
+      "cuisine": "越南菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pho-soup.md",
+      "ingredient_count": 14,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pho-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pho-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Perfect Potato Salad",
+      "cuisine": "美国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/perfect-potato-salad.md",
+      "ingredient_count": 9,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/perfect-potato-salad/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/perfect-potato-salad.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Savory Squash",
+      "cuisine": "美国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/savory-squash.md",
+      "ingredient_count": 5,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/savory-squash/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/savory-squash.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Crème brûlée",
+      "cuisine": "法国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/creme-brulee.md",
+      "ingredient_count": 6,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/creme-brulee/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/creme-brulee.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "French Toast",
+      "cuisine": "法国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/french-toast.md",
+      "ingredient_count": 5,
+      "method_count": 11,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/french-toast/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/french-toast.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 30 to 31"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Classic béchamel sauce",
+      "cuisine": "法国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/classic-bechamel-sauce.md",
+      "ingredient_count": 6,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/classic-bechamel-sauce/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/classic-bechamel-sauce.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 20 to 21"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chicken Tikka Masala",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/chicken-tikka-masala.md",
+      "ingredient_count": 20,
+      "method_count": 2,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/chicken-tikka-masala/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/chicken-tikka-masala.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Indian tea",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/indian-tea.md",
+      "ingredient_count": 4,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/indian-tea/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/indian-tea.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 15 to 16"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Onion Raitha (Indian Tzatziki)",
+      "cuisine": "印度菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/onion-raitha.md",
+      "ingredient_count": 6,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/onion-raitha/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/onion-raitha.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Baked pasta with broccoli, boiled eggs and scamorza cheese",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/baked-pasta-with-broccoli.md",
+      "ingredient_count": 7,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/baked-pasta-with-broccoli/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/baked-pasta-with-broccoli.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "One-Pot Chicken Tetrazzini",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/one-pot-chicken-tetrazzini.md",
+      "ingredient_count": 15,
+      "method_count": 4,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/one-pot-chicken-tetrazzini/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/one-pot-chicken-tetrazzini.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pasta Alla Norma",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pasta-alla-norma.md",
+      "ingredient_count": 9,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pasta-alla-norma/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pasta-alla-norma.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 55 to 56"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Dianne's Southwestern Cornbread Salad",
+      "cuisine": "墨西哥菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/diannes-southwest-salad.md",
+      "ingredient_count": 8,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/diannes-southwest-salad/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/diannes-southwest-salad.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Mexican Meat Loaf",
+      "cuisine": "墨西哥菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/mexican-meat-loaf.md",
+      "ingredient_count": 6,
+      "method_count": 4,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/mexican-meat-loaf/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/mexican-meat-loaf.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Sopa de Lentejas",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/lentejas.md",
+      "ingredient_count": 11,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/lentejas/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/lentejas.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Zarangollo",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/zarangollo.md",
+      "ingredient_count": 4,
+      "method_count": 8,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/zarangollo/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/zarangollo.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pulpo a la gallega",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pulpo-gallega.md",
+      "ingredient_count": 6,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pulpo-gallega/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pulpo-gallega.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Fondue",
+      "cuisine": "瑞士菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/fondue.md",
+      "ingredient_count": 8,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/fondue/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/fondue.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chicken in Red Wine Vinegar Sauce",
+      "cuisine": "法国菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/chicken-in-red-wine-vinegar-sauce.md",
+      "ingredient_count": 7,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/chicken-in-red-wine-vinegar-sauce/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/chicken-in-red-wine-vinegar-sauce.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pasta Arrabbiata",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pasta-arrabbiata.md",
+      "ingredient_count": 7,
+      "method_count": 9,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pasta-arrabbiata/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pasta-arrabbiata.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 25 to 26"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Pesto Chicken Quinoa Bowls",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/pesto-chicken-quinoa-bowls.md",
+      "ingredient_count": 11,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/pesto-chicken-quinoa-bowls/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/pesto-chicken-quinoa-bowls.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Tuscan Style Pork Roast",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/tuscan-style-pork-roast.md",
+      "ingredient_count": 7,
+      "method_count": 12,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/tuscan-style-pork-roast/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/tuscan-style-pork-roast.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Lasagna",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/lasagna.md",
+      "ingredient_count": 6,
+      "method_count": 10,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/lasagna/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/lasagna.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Spaghetti all'amatriciana",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/spaghetti-all-amatriciana.md",
+      "ingredient_count": 7,
+      "method_count": 7,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/spaghetti-all-amatriciana/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/spaghetti-all-amatriciana.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "corrected time_minutes from 30 to 31"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Chorizo & Chickpea Soup",
+      "cuisine": "西班牙菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/chorizo-and-chickpea-soup.md",
+      "ingredient_count": 8,
+      "method_count": 3,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/chorizo-and-chickpea-soup/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/chorizo-and-chickpea-soup.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Easy Pizza Sauce",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/easy-pizza-sauce.md",
+      "ingredient_count": 11,
+      "method_count": 5,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/easy-pizza-sauce/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/easy-pizza-sauce.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    },
+    {
+      "name": "Mushroom risotto",
+      "cuisine": "意大利菜",
+      "confidence": 0.76,
+      "evidence_tier": "public_domain_versioned",
+      "repository_path": "content/mushroom-risotto.md",
+      "ingredient_count": 9,
+      "method_count": 6,
+      "crosscheck": null,
+      "references": [
+        "https://publicdomainrecipes.com/mushroom-risotto/",
+        "https://github.com/ronaldl29/public-domain-recipes/blob/c04c677bb2bfdf68387dde6df5bbd94ff9ae4f01/content/mushroom-risotto.md"
+      ],
+      "validation_warnings": [
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'",
+        "normalized heat '无火' to 'none'"
+      ],
+      "ingredient_conversion_issues": []
+    }
+  ]
+}

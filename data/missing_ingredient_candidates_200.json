@@ -1,0 +1,26 @@
+{
+  "source_file": "backend/raw_recipes_200.json",
+  "timestamp": "2026-08-18T13:21:17.662390+00:00",
+  "candidates": [
+    {
+      "name": "木耳",
+      "count": 1
+    },
+    {
+      "name": "胡萝卜",
+      "count": 1
+    },
+    {
+      "name": "葱姜蒜",
+      "count": 1
+    },
+    {
+      "name": "葱花",
+      "count": 1
+    },
+    {
+      "name": "醋",
+      "count": 1
+    }
+  ]
+}

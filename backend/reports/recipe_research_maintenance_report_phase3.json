@@ -1,0 +1,3612 @@
+{
+  "generated_at": "2026-08-19T01:59:08.428665+00:00",
+  "maintenance_version": "2026-08-19.web-research-maintenance.v2",
+  "applied": true,
+  "database": "/Users/tangsitong/Documents/ChatGPT/recipe/backend/kitchen.db",
+  "sources": [
+    {
+      "name": "Chinese recipes 50k",
+      "url": "https://gitcode.com/Universal-Tool/b95dc",
+      "commit": "20e22f941fc83ba6f7119468eda1d20537b59e3",
+      "role": "Ingredient consensus and procedure evidence"
+    },
+    {
+      "name": "HowToCook",
+      "url": "https://github.com/Anduin2017/HowToCook",
+      "commit": "3172c7d88345e20a2d02636cc7caed69204c4845e",
+      "role": "Community-reviewed structured recipe cross-check"
+    },
+    {
+      "name": "DayDayCook three-cup chicken",
+      "url": "https://www.daydaycook.com/zh-Hans/recipe/chinese-three-cup-chicken",
+      "role": "Recipe-specific ingredient and sequence cross-check"
+    },
+    {
+      "name": "Holia three-cup chicken",
+      "url": "https://holia.com/zh/recipes/three-cup-chicken",
+      "role": "Recipe-specific ingredient and sequence cross-check"
+    },
+    {
+      "name": "Recipe-specific direct references",
+      "urls": [
+        "https://lunch.tn.edu.tw/uploads/%E8%8F%9C%E5%96%AE%E5%88%86%E4%BA%AB/%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C/%E6%9D%9C%E9%9B%85%E8%81%81-%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C%28%E8%9B%8B%29-%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B9%AF.pdf",
+        "https://www.jucanw.com/jccp/14274.html",
+        "https://www.marieclaire.com.tw/beauty/health-fitness/54189",
+        "https://www.xiachufang.com/recipe/107275867/",
+        "https://www.ytower.com.tw/recipe/iframe-recipe.asp?seq=D01-0599"
+      ],
+      "role": "Cross-check for remaining seed recipes without exact dataset titles"
+    }
+  ],
+  "summary": {
+    "target_recipes": 32,
+    "maintained_recipes": 32,
+    "failed_recipes": 0,
+    "remaining_below_0_70": 0,
+    "ingredients_added_total": 87,
+    "unique_ingredients_added": 33,
+    "method_steps_before": 79,
+    "method_steps_after": 184,
+    "average_steps_before": 2.47,
+    "average_steps_after": 5.75,
+    "rebalanced_stored_recipes": 0
+  },
+  "rebalanced_stored_recipe_names": [],
+  "top_added_ingredients": [
+    {
+      "ingredient": "蒜",
+      "recipes": 8
+    },
+    {
+      "ingredient": "胡萝卜",
+      "recipes": 6
+    },
+    {
+      "ingredient": "淀粉",
+      "recipes": 6
+    },
+    {
+      "ingredient": "葱",
+      "recipes": 5
+    },
+    {
+      "ingredient": "糖",
+      "recipes": 5
+    },
+    {
+      "ingredient": "姜",
+      "recipes": 4
+    },
+    {
+      "ingredient": "辣椒",
+      "recipes": 4
+    },
+    {
+      "ingredient": "番茄酱",
+      "recipes": 4
+    },
+    {
+      "ingredient": "鸡蛋",
+      "recipes": 4
+    },
+    {
+      "ingredient": "火腿",
+      "recipes": 3
+    },
+    {
+      "ingredient": "花椒",
+      "recipes": 3
+    },
+    {
+      "ingredient": "番茄",
+      "recipes": 3
+    },
+    {
+      "ingredient": "生抽",
+      "recipes": 3
+    },
+    {
+      "ingredient": "料酒",
+      "recipes": 3
+    },
+    {
+      "ingredient": "玉米",
+      "recipes": 2
+    },
+    {
+      "ingredient": "白芝麻",
+      "recipes": 2
+    },
+    {
+      "ingredient": "香菜",
+      "recipes": 2
+    },
+    {
+      "ingredient": "黄瓜",
+      "recipes": 2
+    },
+    {
+      "ingredient": "芝麻油",
+      "recipes": 2
+    },
+    {
+      "ingredient": "白醋",
+      "recipes": 2
+    },
+    {
+      "ingredient": "鸡精",
+      "recipes": 2
+    },
+    {
+      "ingredient": "木耳",
+      "recipes": 1
+    },
+    {
+      "ingredient": "八角",
+      "recipes": 1
+    },
+    {
+      "ingredient": "桂皮",
+      "recipes": 1
+    },
+    {
+      "ingredient": "香叶",
+      "recipes": 1
+    },
+    {
+      "ingredient": "蚝油",
+      "recipes": 1
+    },
+    {
+      "ingredient": "香醋",
+      "recipes": 1
+    },
+    {
+      "ingredient": "豆豉",
+      "recipes": 1
+    },
+    {
+      "ingredient": "面粉",
+      "recipes": 1
+    },
+    {
+      "ingredient": "紫菜",
+      "recipes": 1
+    }
+  ],
+  "failures": [],
+  "recipes": [
+    {
+      "name": "什锦炒饭",
+      "source_match": "exact",
+      "matched_title": "什锦炒饭",
+      "source_record_count": 7,
+      "selected_record_ids": [
+        "1228018",
+        "1137376",
+        "216436",
+        "1159286",
+        "232057",
+        "1055243",
+        "213981"
+      ],
+      "selected_record_titles": [
+        "什锦炒饭"
+      ],
+      "ingredient_support": {
+        "火腿": {
+          "records": 4,
+          "selected_records": 7,
+          "ratio": 0.571,
+          "example_record_ids": [
+            "1228018",
+            "232057",
+            "1055243",
+            "213981"
+          ]
+        },
+        "玉米": {
+          "records": 3,
+          "selected_records": 7,
+          "ratio": 0.429,
+          "example_record_ids": [
+            "1228018",
+            "1137376",
+            "1159286"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 7,
+          "ratio": 0.714,
+          "example_record_ids": [
+            "1228018",
+            "1137376",
+            "216436",
+            "1159286",
+            "232057"
+          ]
+        },
+        "米饭": {
+          "records": 5,
+          "selected_records": 7,
+          "ratio": 0.714,
+          "example_record_ids": [
+            "1228018",
+            "1137376",
+            "216436",
+            "1159286",
+            "1055243"
+          ]
+        },
+        "鸡蛋": {
+          "records": 3,
+          "selected_records": 7,
+          "ratio": 0.429,
+          "example_record_ids": [
+            "1228018",
+            "1159286",
+            "213981"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "火腿",
+          "玉米"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7197,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "凉拌木耳",
+      "source_match": "exact",
+      "matched_title": "凉拌木耳",
+      "source_record_count": 22,
+      "selected_record_ids": [
+        "1399925",
+        "1186257",
+        "1155026",
+        "569",
+        "1149598",
+        "1125119",
+        "1070751",
+        "758895"
+      ],
+      "selected_record_titles": [
+        "凉拌木耳"
+      ],
+      "ingredient_support": {
+        "木耳": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1399925",
+            "1186257",
+            "1155026",
+            "569",
+            "1149598"
+          ]
+        },
+        "生抽": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1399925",
+            "1186257",
+            "1155026",
+            "1149598",
+            "1125119"
+          ]
+        },
+        "盐": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "569",
+            "1149598",
+            "1125119",
+            "1070751"
+          ]
+        },
+        "糖": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1186257",
+            "1155026",
+            "569",
+            "1149598",
+            "1125119"
+          ]
+        },
+        "芝麻油": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1399925",
+            "1155026",
+            "1149598",
+            "1125119"
+          ]
+        },
+        "花椒": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1155026",
+            "1149598",
+            "758895"
+          ]
+        },
+        "葱": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1399925",
+            "1155026",
+            "1149598",
+            "1125119"
+          ]
+        },
+        "蒜": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1399925",
+            "1186257",
+            "1155026",
+            "569",
+            "1149598"
+          ]
+        },
+        "香醋": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1399925",
+            "1186257",
+            "1155026",
+            "1149598",
+            "1125119"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "葱",
+          "蒜"
+        ],
+        "seasoning": [
+          "糖",
+          "花椒"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 2,
+      "after_method_count": 5
+    },
+    {
+      "name": "凉拌海带丝",
+      "source_match": "exact",
+      "matched_title": "凉拌海带丝",
+      "source_record_count": 13,
+      "selected_record_ids": [
+        "752191",
+        "1110618",
+        "1292256",
+        "1193703",
+        "1250562",
+        "1114786",
+        "1211669",
+        "1200601"
+      ],
+      "selected_record_titles": [
+        "凉拌海带丝"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1110618",
+            "1193703",
+            "1114786",
+            "1211669",
+            "1200601"
+          ]
+        },
+        "海带": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1110618",
+            "1292256",
+            "1193703",
+            "1114786",
+            "1211669"
+          ]
+        },
+        "生抽": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1110618",
+            "1292256",
+            "1193703",
+            "1114786",
+            "1211669"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "752191",
+            "1292256",
+            "1250562",
+            "1114786",
+            "1211669"
+          ]
+        },
+        "糖": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1110618",
+            "1292256",
+            "1250562",
+            "1114786"
+          ]
+        },
+        "芝麻油": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1292256",
+            "1250562",
+            "1114786",
+            "1200601"
+          ]
+        },
+        "蒜": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "752191",
+            "1110618",
+            "1292256",
+            "1193703",
+            "1250562"
+          ]
+        },
+        "辣椒": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "752191",
+            "1292256",
+            "1193703",
+            "1250562",
+            "1114786"
+          ]
+        },
+        "香醋": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "752191",
+            "1110618",
+            "1292256",
+            "1193703",
+            "1250562"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "姜",
+          "蒜",
+          "辣椒"
+        ],
+        "seasoning": [
+          "糖"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 2,
+      "after_method_count": 5
+    },
+    {
+      "name": "凉拌腐竹",
+      "source_match": "exact",
+      "matched_title": "凉拌腐竹",
+      "source_record_count": 6,
+      "selected_record_ids": [
+        "1355538",
+        "1157553",
+        "192514",
+        "1201276",
+        "1243895",
+        "203342"
+      ],
+      "selected_record_titles": [
+        "凉拌腐竹"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1355538",
+            "1157553"
+          ]
+        },
+        "木耳": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1157553",
+            "1243895"
+          ]
+        },
+        "生抽": {
+          "records": 5,
+          "selected_records": 6,
+          "ratio": 0.833,
+          "example_record_ids": [
+            "1355538",
+            "1157553",
+            "192514",
+            "1201276",
+            "1243895"
+          ]
+        },
+        "白芝麻": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1201276",
+            "203342"
+          ]
+        },
+        "盐": {
+          "records": 6,
+          "selected_records": 6,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1355538",
+            "1157553",
+            "192514",
+            "1201276",
+            "1243895"
+          ]
+        },
+        "糖": {
+          "records": 4,
+          "selected_records": 6,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1157553",
+            "192514",
+            "1201276",
+            "203342"
+          ]
+        },
+        "胡萝卜": {
+          "records": 4,
+          "selected_records": 6,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1355538",
+            "1157553",
+            "1243895",
+            "203342"
+          ]
+        },
+        "腐竹": {
+          "records": 5,
+          "selected_records": 6,
+          "ratio": 0.833,
+          "example_record_ids": [
+            "1355538",
+            "1157553",
+            "192514",
+            "1201276",
+            "1243895"
+          ]
+        },
+        "芝麻油": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1201276",
+            "1243895"
+          ]
+        },
+        "花椒": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1355538",
+            "1157553"
+          ]
+        },
+        "葱": {
+          "records": 3,
+          "selected_records": 6,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1355538",
+            "1157553",
+            "192514"
+          ]
+        },
+        "蒜": {
+          "records": 5,
+          "selected_records": 6,
+          "ratio": 0.833,
+          "example_record_ids": [
+            "1157553",
+            "192514",
+            "1201276",
+            "1243895",
+            "203342"
+          ]
+        },
+        "辣椒": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "192514",
+            "1201276"
+          ]
+        },
+        "香菜": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1355538",
+            "203342"
+          ]
+        },
+        "香醋": {
+          "records": 6,
+          "selected_records": 6,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1355538",
+            "1157553",
+            "192514",
+            "1201276",
+            "1243895"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "姜",
+          "木耳",
+          "白芝麻",
+          "胡萝卜",
+          "葱",
+          "蒜",
+          "辣椒",
+          "香菜"
+        ],
+        "seasoning": [
+          "糖",
+          "花椒"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 2,
+      "after_method_count": 5
+    },
+    {
+      "name": "凉拌黄瓜",
+      "source_match": "exact",
+      "matched_title": "凉拌黄瓜",
+      "source_record_count": 26,
+      "selected_record_ids": [
+        "1141520",
+        "1376233",
+        "1108022",
+        "1200023",
+        "1195230",
+        "1294079",
+        "1149928",
+        "1166792"
+      ],
+      "selected_record_titles": [
+        "凉拌黄瓜"
+      ],
+      "ingredient_support": {
+        "生抽": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1141520",
+            "1200023",
+            "1195230",
+            "1294079"
+          ]
+        },
+        "白芝麻": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1141520",
+            "1376233",
+            "1149928",
+            "1166792"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1376233",
+            "1200023",
+            "1195230",
+            "1149928",
+            "1166792"
+          ]
+        },
+        "糖": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1200023",
+            "1195230",
+            "1149928",
+            "1166792"
+          ]
+        },
+        "芝麻油": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1141520",
+            "1376233",
+            "1200023",
+            "1294079",
+            "1149928"
+          ]
+        },
+        "蒜": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1141520",
+            "1376233",
+            "1108022",
+            "1200023",
+            "1294079"
+          ]
+        },
+        "辣椒": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1141520",
+            "1108022",
+            "1294079"
+          ]
+        },
+        "香醋": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1141520",
+            "1108022",
+            "1200023",
+            "1195230",
+            "1294079"
+          ]
+        },
+        "黄瓜": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1141520",
+            "1376233",
+            "1108022",
+            "1200023",
+            "1195230"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "白芝麻",
+          "蒜",
+          "辣椒"
+        ],
+        "seasoning": [
+          "糖"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.82,
+      "before_method_count": 2,
+      "after_method_count": 5
+    },
+    {
+      "name": "卤鸡蛋",
+      "source_match": "exact",
+      "matched_title": "卤鸡蛋",
+      "source_record_count": 1,
+      "selected_record_ids": [
+        "1359335"
+      ],
+      "selected_record_titles": [
+        "卤鸡蛋"
+      ],
+      "ingredient_support": {
+        "八角": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "姜": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "桂皮": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "盐": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "糖": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "老抽": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "花椒": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "香叶": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        },
+        "鸡蛋": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1359335"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [
+          "八角",
+          "桂皮",
+          "花椒",
+          "香叶"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.775,
+      "after_confidence": 0.775,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "咕咾肉",
+      "source_match": "exact",
+      "matched_title": "咕咾肉",
+      "source_record_count": 4,
+      "selected_record_ids": [
+        "748538",
+        "1218417",
+        "219194",
+        "1133069"
+      ],
+      "selected_record_titles": [
+        "咕咾肉"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "1218417"
+          ]
+        },
+        "淀粉": {
+          "records": 3,
+          "selected_records": 4,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "748538",
+            "1218417",
+            "219194"
+          ]
+        },
+        "番茄": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "1218417"
+          ]
+        },
+        "番茄酱": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "1218417"
+          ]
+        },
+        "盐": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "219194"
+          ]
+        },
+        "糖": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "219194"
+          ]
+        },
+        "胡萝卜": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "1218417"
+          ]
+        },
+        "蒜": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "1218417"
+          ]
+        },
+        "香醋": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "748538",
+            "219194"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "番茄",
+          "胡萝卜",
+          "蒜"
+        ],
+        "seasoning": [
+          "淀粉",
+          "番茄酱"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "咖喱炒饭",
+      "source_match": "exact",
+      "matched_title": "咖喱炒饭",
+      "source_record_count": 2,
+      "selected_record_ids": [
+        "183013",
+        "1234469"
+      ],
+      "selected_record_titles": [
+        "咖喱炒饭"
+      ],
+      "ingredient_support": {
+        "火腿": {
+          "records": 2,
+          "selected_records": 2,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "183013",
+            "1234469"
+          ]
+        },
+        "葱": {
+          "records": 2,
+          "selected_records": 2,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "183013",
+            "1234469"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "火腿"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7197,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "家烧黄鱼",
+      "source_match": "alias",
+      "matched_title": "红烧黄鱼",
+      "source_record_count": 2,
+      "selected_record_ids": [
+        "189745",
+        "1263365"
+      ],
+      "selected_record_titles": [
+        "红烧黄鱼"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 2,
+          "selected_records": 2,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "189745",
+            "1263365"
+          ]
+        },
+        "生抽": {
+          "records": 2,
+          "selected_records": 2,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "189745",
+            "1263365"
+          ]
+        },
+        "葱": {
+          "records": 2,
+          "selected_records": 2,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "189745",
+            "1263365"
+          ]
+        },
+        "黄鱼": {
+          "records": 2,
+          "selected_records": 2,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "189745",
+            "1263365"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": null,
+      "after_confidence": 0.8,
+      "before_method_count": 2,
+      "after_method_count": 6
+    },
+    {
+      "name": "扬州炒饭",
+      "source_match": "exact",
+      "matched_title": "扬州炒饭",
+      "source_record_count": 8,
+      "selected_record_ids": [
+        "1237047",
+        "174213",
+        "196644",
+        "1353934",
+        "781401",
+        "824815",
+        "817656",
+        "708331"
+      ],
+      "selected_record_titles": [
+        "扬州炒饭"
+      ],
+      "ingredient_support": {
+        "火腿": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "174213",
+            "196644",
+            "1353934",
+            "824815",
+            "708331"
+          ]
+        },
+        "玉米": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1237047",
+            "1353934",
+            "824815",
+            "708331"
+          ]
+        },
+        "盐": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1237047",
+            "196644",
+            "781401",
+            "824815",
+            "817656"
+          ]
+        },
+        "米饭": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "174213",
+            "196644",
+            "824815",
+            "817656"
+          ]
+        },
+        "胡萝卜": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1237047",
+            "1353934",
+            "781401",
+            "824815",
+            "817656"
+          ]
+        },
+        "葱": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1237047",
+            "174213",
+            "196644",
+            "824815"
+          ]
+        },
+        "虾": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1237047",
+            "196644",
+            "1353934",
+            "781401"
+          ]
+        },
+        "鸡蛋": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1237047",
+            "174213",
+            "196644",
+            "781401",
+            "824815"
+          ]
+        },
+        "黄瓜": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1237047",
+            "174213",
+            "824815",
+            "708331"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "玉米",
+          "胡萝卜",
+          "黄瓜"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7197,
+      "after_confidence": 0.82,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "椒盐虾",
+      "source_match": "exact",
+      "matched_title": "椒盐虾",
+      "source_record_count": 11,
+      "selected_record_ids": [
+        "981272",
+        "988644",
+        "1250631",
+        "9839",
+        "1170091",
+        "1130003",
+        "1191427",
+        "6918"
+      ],
+      "selected_record_titles": [
+        "椒盐虾"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "988644",
+            "1250631",
+            "1170091",
+            "1191427"
+          ]
+        },
+        "料酒": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "981272",
+            "988644",
+            "1250631",
+            "9839"
+          ]
+        },
+        "椒盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "981272",
+            "988644",
+            "1250631",
+            "9839",
+            "6918"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "981272",
+            "988644",
+            "1250631",
+            "9839",
+            "6918"
+          ]
+        },
+        "葱": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "981272",
+            "988644",
+            "1170091",
+            "6918"
+          ]
+        },
+        "蒜": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "988644",
+            "1250631",
+            "9839",
+            "1170091",
+            "1130003"
+          ]
+        },
+        "虾": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "981272",
+            "988644",
+            "1250631",
+            "9839",
+            "1170091"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "番茄炒蛋",
+      "source_match": "exact",
+      "matched_title": "番茄炒蛋",
+      "source_record_count": 30,
+      "selected_record_ids": [
+        "1347496",
+        "197379",
+        "773483",
+        "1308076",
+        "1285289",
+        "1257185",
+        "1184036",
+        "185317"
+      ],
+      "selected_record_titles": [
+        "番茄炒蛋"
+      ],
+      "ingredient_support": {
+        "番茄": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1347496",
+            "197379",
+            "1308076",
+            "1285289",
+            "1257185"
+          ]
+        },
+        "盐": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1347496",
+            "773483",
+            "1308076",
+            "1285289",
+            "1257185"
+          ]
+        },
+        "糖": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1347496",
+            "197379",
+            "773483",
+            "1308076",
+            "1285289"
+          ]
+        },
+        "葱": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1347496",
+            "1257185",
+            "185317"
+          ]
+        },
+        "鸡蛋": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1347496",
+            "197379",
+            "1308076",
+            "1285289",
+            "1257185"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.925,
+      "after_confidence": 0.925,
+      "before_method_count": 3,
+      "after_method_count": 5
+    },
+    {
+      "name": "番茄炒鸡蛋",
+      "source_match": "exact",
+      "matched_title": "番茄炒鸡蛋",
+      "source_record_count": 4,
+      "selected_record_ids": [
+        "961055",
+        "217476",
+        "697550",
+        "1353710"
+      ],
+      "selected_record_titles": [
+        "番茄炒鸡蛋"
+      ],
+      "ingredient_support": {
+        "番茄": {
+          "records": 4,
+          "selected_records": 4,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "961055",
+            "217476",
+            "697550",
+            "1353710"
+          ]
+        },
+        "盐": {
+          "records": 4,
+          "selected_records": 4,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "961055",
+            "217476",
+            "697550",
+            "1353710"
+          ]
+        },
+        "糖": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "697550",
+            "1353710"
+          ]
+        },
+        "葱": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "697550",
+            "1353710"
+          ]
+        },
+        "鸡蛋": {
+          "records": 4,
+          "selected_records": 4,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "961055",
+            "217476",
+            "697550",
+            "1353710"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 1.0,
+      "after_confidence": 0.78,
+      "before_method_count": 1,
+      "after_method_count": 5
+    },
+    {
+      "name": "番茄豆腐煲",
+      "source_match": "alias",
+      "matched_title": "番茄豆腐",
+      "source_record_count": 6,
+      "selected_record_ids": [
+        "1284016",
+        "1224356",
+        "1226334",
+        "1185053",
+        "809068",
+        "215265"
+      ],
+      "selected_record_titles": [
+        "番茄豆腐"
+      ],
+      "ingredient_support": {
+        "番茄": {
+          "records": 6,
+          "selected_records": 6,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1284016",
+            "1224356",
+            "1226334",
+            "1185053",
+            "809068"
+          ]
+        },
+        "番茄酱": {
+          "records": 4,
+          "selected_records": 6,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1284016",
+            "1224356",
+            "1226334",
+            "215265"
+          ]
+        },
+        "盐": {
+          "records": 4,
+          "selected_records": 6,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1284016",
+            "1224356",
+            "809068",
+            "215265"
+          ]
+        },
+        "糖": {
+          "records": 3,
+          "selected_records": 6,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1284016",
+            "1224356",
+            "1226334"
+          ]
+        },
+        "葱": {
+          "records": 3,
+          "selected_records": 6,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1284016",
+            "1185053",
+            "809068"
+          ]
+        },
+        "蒜": {
+          "records": 2,
+          "selected_records": 6,
+          "ratio": 0.333,
+          "example_record_ids": [
+            "1224356",
+            "1185053"
+          ]
+        },
+        "豆腐": {
+          "records": 5,
+          "selected_records": 6,
+          "ratio": 0.833,
+          "example_record_ids": [
+            "1284016",
+            "1224356",
+            "1226334",
+            "1185053",
+            "809068"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [
+          "番茄酱"
+        ],
+        "oil": []
+      },
+      "before_confidence": null,
+      "after_confidence": 0.8,
+      "before_method_count": 1,
+      "after_method_count": 6
+    },
+    {
+      "name": "白灼生菜",
+      "source_match": "exact",
+      "matched_title": "白灼生菜",
+      "source_record_count": 1,
+      "selected_record_ids": [
+        "209190"
+      ],
+      "selected_record_titles": [
+        "白灼生菜"
+      ],
+      "ingredient_support": {
+        "生抽": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "209190"
+          ]
+        },
+        "生菜": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "209190"
+          ]
+        },
+        "芝麻油": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "209190"
+          ]
+        },
+        "蚝油": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "209190"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [
+          "生抽",
+          "蚝油"
+        ],
+        "oil": [
+          "芝麻油"
+        ]
+      },
+      "before_confidence": 0.7536,
+      "after_confidence": 0.7536,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "白灼虾",
+      "source_match": "exact",
+      "matched_title": "白灼虾",
+      "source_record_count": 13,
+      "selected_record_ids": [
+        "84723",
+        "1417213",
+        "1335502",
+        "191877",
+        "1261550",
+        "183627",
+        "1163075",
+        "1175805"
+      ],
+      "selected_record_titles": [
+        "白灼虾"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "84723",
+            "1417213",
+            "1335502",
+            "191877",
+            "1261550"
+          ]
+        },
+        "料酒": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1417213",
+            "191877",
+            "1163075"
+          ]
+        },
+        "生抽": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "84723",
+            "1417213",
+            "1335502",
+            "191877",
+            "1261550"
+          ]
+        },
+        "盐": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "84723",
+            "1335502",
+            "1163075"
+          ]
+        },
+        "芝麻油": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "84723",
+            "1261550",
+            "1163075"
+          ]
+        },
+        "葱": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1417213",
+            "1335502",
+            "191877",
+            "1261550",
+            "1175805"
+          ]
+        },
+        "蒜": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "84723",
+            "1335502",
+            "183627",
+            "1163075"
+          ]
+        },
+        "虾": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "84723",
+            "1417213",
+            "1335502",
+            "191877",
+            "1261550"
+          ]
+        },
+        "香醋": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1417213",
+            "1335502",
+            "191877",
+            "1261550",
+            "1163075"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "蒜"
+        ],
+        "seasoning": [
+          "香醋"
+        ],
+        "oil": [
+          "芝麻油"
+        ]
+      },
+      "before_confidence": 0.7536,
+      "after_confidence": 0.82,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "皮蛋豆腐",
+      "source_match": "exact",
+      "matched_title": "皮蛋豆腐",
+      "source_record_count": 10,
+      "selected_record_ids": [
+        "1336422",
+        "214772",
+        "1107518",
+        "1332953",
+        "1272107",
+        "189103",
+        "1236041",
+        "1149535"
+      ],
+      "selected_record_titles": [
+        "皮蛋豆腐"
+      ],
+      "ingredient_support": {
+        "生抽": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1336422",
+            "214772",
+            "1107518",
+            "1332953",
+            "1272107"
+          ]
+        },
+        "皮蛋": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "214772",
+            "1107518",
+            "1332953",
+            "1272107",
+            "189103"
+          ]
+        },
+        "盐": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "214772",
+            "1107518",
+            "1272107",
+            "189103"
+          ]
+        },
+        "芝麻油": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "214772",
+            "1107518",
+            "1332953",
+            "189103",
+            "1236041"
+          ]
+        },
+        "葱": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1336422",
+            "1107518",
+            "1332953",
+            "1272107"
+          ]
+        },
+        "豆腐": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "214772",
+            "1107518",
+            "1332953",
+            "1272107",
+            "189103"
+          ]
+        },
+        "香醋": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "214772",
+            "1107518",
+            "1332953",
+            "1272107"
+          ]
+        },
+        "鸡蛋": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "214772",
+            "1107518",
+            "1332953",
+            "1272107",
+            "189103"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "葱"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 2,
+      "after_method_count": 5
+    },
+    {
+      "name": "盐煎肉",
+      "source_match": "exact",
+      "matched_title": "盐煎肉",
+      "source_record_count": 4,
+      "selected_record_ids": [
+        "1334140",
+        "1340547",
+        "1079522",
+        "1328063"
+      ],
+      "selected_record_titles": [
+        "盐煎肉"
+      ],
+      "ingredient_support": {
+        "猪肉": {
+          "records": 3,
+          "selected_records": 4,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1340547",
+            "1079522",
+            "1328063"
+          ]
+        },
+        "蒜": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1334140",
+            "1340547"
+          ]
+        },
+        "豆豉": {
+          "records": 3,
+          "selected_records": 4,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1334140",
+            "1340547",
+            "1079522"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "蒜"
+        ],
+        "seasoning": [
+          "豆豉"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7322,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "糖醋里脊",
+      "source_match": "exact",
+      "matched_title": "糖醋里脊",
+      "source_record_count": 59,
+      "selected_record_ids": [
+        "1217162",
+        "1115309",
+        "1330351",
+        "1340701",
+        "865730",
+        "1233596",
+        "1340200",
+        "1142463"
+      ],
+      "selected_record_titles": [
+        "糖醋里脊"
+      ],
+      "ingredient_support": {
+        "料酒": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1115309",
+            "1330351",
+            "1340701",
+            "865730"
+          ]
+        },
+        "淀粉": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1217162",
+            "1115309",
+            "1330351",
+            "865730",
+            "1233596"
+          ]
+        },
+        "番茄": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1217162",
+            "1115309",
+            "1330351",
+            "1340701",
+            "865730"
+          ]
+        },
+        "番茄酱": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1217162",
+            "1115309",
+            "1330351",
+            "1340701",
+            "1233596"
+          ]
+        },
+        "盐": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1217162",
+            "1115309",
+            "1330351",
+            "1340701",
+            "865730"
+          ]
+        },
+        "糖": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1217162",
+            "1115309",
+            "1330351",
+            "1340701",
+            "865730"
+          ]
+        },
+        "面粉": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1217162",
+            "1233596",
+            "1142463"
+          ]
+        },
+        "香醋": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1217162",
+            "1115309",
+            "1330351",
+            "1340701",
+            "865730"
+          ]
+        },
+        "鸡蛋": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1217162",
+            "1330351",
+            "1340701",
+            "1233596"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "面粉",
+          "鸡蛋"
+        ],
+        "seasoning": [
+          "料酒",
+          "淀粉",
+          "番茄酱"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.82,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "紫菜蛋汤",
+      "source_match": "alias",
+      "matched_title": "西芹叶紫菜蛋汤",
+      "source_record_count": 1,
+      "selected_record_ids": [
+        "726803"
+      ],
+      "selected_record_titles": [
+        "西芹叶紫菜蛋汤"
+      ],
+      "ingredient_support": {
+        "橄榄油": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "726803"
+          ]
+        },
+        "盐": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "726803"
+          ]
+        },
+        "紫菜": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "726803"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [
+          "紫菜"
+        ],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": null,
+      "after_confidence": 0.8,
+      "before_method_count": 1,
+      "after_method_count": 5
+    },
+    {
+      "name": "腊肠炒饭",
+      "source_match": "exact",
+      "matched_title": "腊肠炒饭",
+      "source_record_count": 3,
+      "selected_record_ids": [
+        "1055174",
+        "1193924",
+        "1074490"
+      ],
+      "selected_record_titles": [
+        "腊肠炒饭"
+      ],
+      "ingredient_support": {
+        "盐": {
+          "records": 3,
+          "selected_records": 3,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1055174",
+            "1193924",
+            "1074490"
+          ]
+        },
+        "米饭": {
+          "records": 2,
+          "selected_records": 3,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1055174",
+            "1074490"
+          ]
+        },
+        "腊肠": {
+          "records": 2,
+          "selected_records": 3,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1055174",
+            "1074490"
+          ]
+        },
+        "葱": {
+          "records": 3,
+          "selected_records": 3,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1055174",
+            "1193924",
+            "1074490"
+          ]
+        },
+        "鸡蛋": {
+          "records": 2,
+          "selected_records": 3,
+          "ratio": 0.667,
+          "example_record_ids": [
+            "1193924",
+            "1074490"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "鸡蛋"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7197,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "菠萝咕咾肉",
+      "source_match": "exact",
+      "matched_title": "菠萝咕咾肉",
+      "source_record_count": 24,
+      "selected_record_ids": [
+        "179963",
+        "162267",
+        "1142986",
+        "1162926",
+        "1127290",
+        "213751",
+        "1196454",
+        "1143814"
+      ],
+      "selected_record_titles": [
+        "菠萝咕咾肉"
+      ],
+      "ingredient_support": {
+        "料酒": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1162926"
+          ]
+        },
+        "洋葱": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "179963",
+            "1162926",
+            "1196454"
+          ]
+        },
+        "淀粉": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1162926",
+            "213751",
+            "1196454"
+          ]
+        },
+        "猪肉": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "179963",
+            "1142986",
+            "1162926",
+            "1127290",
+            "1196454"
+          ]
+        },
+        "番茄": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1142986",
+            "1162926",
+            "1127290"
+          ]
+        },
+        "番茄酱": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1162926",
+            "1127290",
+            "1196454"
+          ]
+        },
+        "白醋": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "179963",
+            "1142986",
+            "1162926"
+          ]
+        },
+        "盐": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1162926",
+            "213751",
+            "1196454"
+          ]
+        },
+        "糖": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1142986",
+            "1162926",
+            "213751"
+          ]
+        },
+        "菠萝": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1142986",
+            "1162926",
+            "213751"
+          ]
+        },
+        "葱": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "179963",
+            "1162926",
+            "213751",
+            "1196454"
+          ]
+        },
+        "蒜": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1162926",
+            "213751",
+            "1196454"
+          ]
+        },
+        "香醋": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "179963",
+            "162267",
+            "1142986",
+            "1162926",
+            "213751"
+          ]
+        },
+        "鸡蛋": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "162267",
+            "1162926",
+            "1196454"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "洋葱",
+          "番茄",
+          "蒜",
+          "鸡蛋"
+        ],
+        "seasoning": [
+          "料酒",
+          "淀粉",
+          "番茄酱",
+          "白醋"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "蒜香西兰花",
+      "source_match": "exact",
+      "matched_title": "蒜香西兰花",
+      "source_record_count": 4,
+      "selected_record_ids": [
+        "1162793",
+        "1306535",
+        "1286447",
+        "739720"
+      ],
+      "selected_record_titles": [
+        "蒜香西兰花"
+      ],
+      "ingredient_support": {
+        "盐": {
+          "records": 2,
+          "selected_records": 4,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1286447",
+            "739720"
+          ]
+        },
+        "蒜": {
+          "records": 3,
+          "selected_records": 4,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1162793",
+            "1306535",
+            "1286447"
+          ]
+        },
+        "西兰花": {
+          "records": 3,
+          "selected_records": 4,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1162793",
+            "1306535",
+            "1286447"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": null,
+      "after_confidence": 0.78,
+      "before_method_count": 1,
+      "after_method_count": 6
+    },
+    {
+      "name": "蛋炒饭",
+      "source_match": "exact",
+      "matched_title": "蛋炒饭",
+      "source_record_count": 24,
+      "selected_record_ids": [
+        "1239796",
+        "1322159",
+        "1243769",
+        "1132464",
+        "1423826",
+        "811278",
+        "182755",
+        "1204667"
+      ],
+      "selected_record_titles": [
+        "蛋炒饭"
+      ],
+      "ingredient_support": {
+        "火腿": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1239796",
+            "1243769",
+            "1132464",
+            "1204667"
+          ]
+        },
+        "盐": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1239796",
+            "1243769",
+            "1423826",
+            "182755"
+          ]
+        },
+        "米饭": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1239796",
+            "1322159",
+            "1243769",
+            "1132464",
+            "1423826"
+          ]
+        },
+        "胡萝卜": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1322159",
+            "1243769",
+            "1132464",
+            "1204667"
+          ]
+        },
+        "葱": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1243769",
+            "1132464",
+            "1423826",
+            "811278",
+            "182755"
+          ]
+        },
+        "鸡蛋": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1239796",
+            "1322159",
+            "1243769",
+            "1132464",
+            "1423826"
+          ]
+        },
+        "黄瓜": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1132464",
+            "811278",
+            "1204667"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "火腿",
+          "胡萝卜",
+          "黄瓜"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7197,
+      "after_confidence": 0.82,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "酱油炒饭",
+      "source_match": "exact",
+      "matched_title": "酱油炒饭",
+      "source_record_count": 11,
+      "selected_record_ids": [
+        "1069355",
+        "1057567",
+        "813206",
+        "1297011",
+        "189493",
+        "1091661",
+        "191481",
+        "733506"
+      ],
+      "selected_record_titles": [
+        "酱油炒饭"
+      ],
+      "ingredient_support": {
+        "生抽": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1069355",
+            "1057567",
+            "813206",
+            "1297011",
+            "189493"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1069355",
+            "1297011",
+            "189493",
+            "1091661",
+            "733506"
+          ]
+        },
+        "米饭": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1069355",
+            "813206",
+            "1297011",
+            "189493",
+            "191481"
+          ]
+        },
+        "胡萝卜": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1069355",
+            "813206",
+            "1297011",
+            "189493",
+            "1091661"
+          ]
+        },
+        "葱": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "1069355",
+            "1057567",
+            "813206",
+            "1297011",
+            "189493"
+          ]
+        },
+        "鸡蛋": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1069355",
+            "813206",
+            "1297011",
+            "189493",
+            "1091661"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "胡萝卜",
+          "鸡蛋"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7197,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "锅包肉",
+      "source_match": "exact",
+      "matched_title": "锅包肉",
+      "source_record_count": 29,
+      "selected_record_ids": [
+        "201127",
+        "1064880",
+        "1328866",
+        "741982",
+        "206234",
+        "1128197",
+        "1230969",
+        "1098766"
+      ],
+      "selected_record_titles": [
+        "锅包肉"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "201127",
+            "741982",
+            "206234",
+            "1128197",
+            "1230969"
+          ]
+        },
+        "料酒": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "201127",
+            "206234",
+            "1128197",
+            "1230969"
+          ]
+        },
+        "淀粉": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "201127",
+            "1064880",
+            "1328866",
+            "741982",
+            "206234"
+          ]
+        },
+        "猪肉": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "201127",
+            "741982",
+            "206234",
+            "1098766"
+          ]
+        },
+        "生抽": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "201127",
+            "1064880",
+            "741982",
+            "206234",
+            "1128197"
+          ]
+        },
+        "白醋": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1328866",
+            "1128197",
+            "1230969",
+            "1098766"
+          ]
+        },
+        "盐": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "201127",
+            "1064880",
+            "1328866",
+            "741982",
+            "206234"
+          ]
+        },
+        "糖": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "201127",
+            "1064880",
+            "1328866",
+            "741982",
+            "206234"
+          ]
+        },
+        "胡萝卜": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "201127",
+            "741982",
+            "206234",
+            "1128197",
+            "1230969"
+          ]
+        },
+        "葱": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "201127",
+            "1328866",
+            "741982",
+            "206234",
+            "1128197"
+          ]
+        },
+        "香菜": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "201127",
+            "741982",
+            "206234",
+            "1128197",
+            "1230969"
+          ]
+        },
+        "香醋": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "201127",
+            "1064880",
+            "1328866",
+            "741982",
+            "206234"
+          ]
+        },
+        "鸡精": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "201127",
+            "741982",
+            "206234",
+            "1098766"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "胡萝卜",
+          "香菜"
+        ],
+        "seasoning": [
+          "料酒",
+          "淀粉",
+          "生抽",
+          "白醋",
+          "鸡精"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7253,
+      "after_confidence": 0.82,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "青椒炒肉",
+      "source_match": "exact",
+      "matched_title": "青椒炒肉",
+      "source_record_count": 10,
+      "selected_record_ids": [
+        "1074441",
+        "1201470",
+        "1237478",
+        "1217213",
+        "83392",
+        "196824",
+        "272936",
+        "221831"
+      ],
+      "selected_record_titles": [
+        "青椒炒肉"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1074441",
+            "83392",
+            "221831"
+          ]
+        },
+        "猪肉": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1074441",
+            "1237478",
+            "1217213",
+            "221831"
+          ]
+        },
+        "生抽": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1074441",
+            "1237478",
+            "1217213"
+          ]
+        },
+        "盐": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "1074441",
+            "1237478",
+            "1217213",
+            "272936"
+          ]
+        },
+        "青椒": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1074441",
+            "1237478",
+            "1217213",
+            "83392",
+            "221831"
+          ]
+        },
+        "鸡精": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1074441",
+            "1237478",
+            "221831"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "姜"
+        ],
+        "seasoning": [
+          "鸡精"
+        ],
+        "oil": []
+      },
+      "before_confidence": null,
+      "after_confidence": 0.78,
+      "before_method_count": 1,
+      "after_method_count": 6
+    },
+    {
+      "name": "香煎带鱼",
+      "source_match": "exact",
+      "matched_title": "香煎带鱼",
+      "source_record_count": 9,
+      "selected_record_ids": [
+        "189134",
+        "154091",
+        "1107370",
+        "1195211",
+        "1198766",
+        "1200582",
+        "1180791",
+        "1423679"
+      ],
+      "selected_record_titles": [
+        "香煎带鱼"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1107370",
+            "1195211",
+            "1198766"
+          ]
+        },
+        "带鱼": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "189134",
+            "154091",
+            "1107370",
+            "1195211",
+            "1198766"
+          ]
+        },
+        "淀粉": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "189134",
+            "1195211",
+            "1200582"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "189134",
+            "154091",
+            "1107370",
+            "1200582",
+            "1423679"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [
+          "淀粉"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.7322,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "香煎豆腐",
+      "source_match": "exact",
+      "matched_title": "香煎豆腐",
+      "source_record_count": 14,
+      "selected_record_ids": [
+        "1144144",
+        "1304832",
+        "1302334",
+        "1229060",
+        "1063050",
+        "1240465",
+        "84645",
+        "1174554"
+      ],
+      "selected_record_titles": [
+        "香煎豆腐"
+      ],
+      "ingredient_support": {
+        "生抽": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1144144",
+            "1304832",
+            "1063050"
+          ]
+        },
+        "盐": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "1144144",
+            "1304832",
+            "1302334",
+            "1229060",
+            "1063050"
+          ]
+        },
+        "葱": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "1144144",
+            "1304832",
+            "1302334",
+            "1229060",
+            "1063050"
+          ]
+        },
+        "豆腐": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1144144",
+            "1304832",
+            "1302334",
+            "1229060",
+            "1063050"
+          ]
+        },
+        "辣椒": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1144144",
+            "1304832",
+            "1240465"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "辣椒"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7322,
+      "after_confidence": 0.78,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "香煎鲳鱼",
+      "source_match": "exact",
+      "matched_title": "香煎鲳鱼",
+      "source_record_count": 1,
+      "selected_record_ids": [
+        "736623"
+      ],
+      "selected_record_titles": [
+        "香煎鲳鱼"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "736623"
+          ]
+        },
+        "葱": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "736623"
+          ]
+        },
+        "鱼": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "736623"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.7322,
+      "after_confidence": 0.7322,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "麻婆豆腐",
+      "source_match": "exact",
+      "matched_title": "麻婆豆腐",
+      "source_record_count": 59,
+      "selected_record_ids": [
+        "190539",
+        "89652",
+        "262980",
+        "1386861",
+        "203731",
+        "1318806",
+        "1261364",
+        "703401"
+      ],
+      "selected_record_titles": [
+        "麻婆豆腐"
+      ],
+      "ingredient_support": {
+        "姜": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "190539",
+            "89652",
+            "262980",
+            "1386861",
+            "203731"
+          ]
+        },
+        "淀粉": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "89652",
+            "203731",
+            "1318806",
+            "1261364",
+            "703401"
+          ]
+        },
+        "牛肉": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "1386861",
+            "203731",
+            "1318806"
+          ]
+        },
+        "猪肉末": {
+          "records": 3,
+          "selected_records": 8,
+          "ratio": 0.375,
+          "example_record_ids": [
+            "190539",
+            "203731",
+            "1318806"
+          ]
+        },
+        "生抽": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "89652",
+            "1386861",
+            "203731",
+            "1318806",
+            "1261364"
+          ]
+        },
+        "盐": {
+          "records": 5,
+          "selected_records": 8,
+          "ratio": 0.625,
+          "example_record_ids": [
+            "89652",
+            "262980",
+            "203731",
+            "1318806",
+            "1261364"
+          ]
+        },
+        "糖": {
+          "records": 6,
+          "selected_records": 8,
+          "ratio": 0.75,
+          "example_record_ids": [
+            "190539",
+            "89652",
+            "262980",
+            "1318806",
+            "1261364"
+          ]
+        },
+        "花椒": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "190539",
+            "89652",
+            "262980",
+            "1386861",
+            "203731"
+          ]
+        },
+        "葱": {
+          "records": 4,
+          "selected_records": 8,
+          "ratio": 0.5,
+          "example_record_ids": [
+            "190539",
+            "1386861",
+            "203731",
+            "1261364"
+          ]
+        },
+        "蒜": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "190539",
+            "89652",
+            "262980",
+            "1386861",
+            "203731"
+          ]
+        },
+        "豆瓣酱": {
+          "records": 8,
+          "selected_records": 8,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "190539",
+            "89652",
+            "262980",
+            "1386861",
+            "203731"
+          ]
+        },
+        "豆腐": {
+          "records": 7,
+          "selected_records": 8,
+          "ratio": 0.875,
+          "example_record_ids": [
+            "190539",
+            "89652",
+            "1386861",
+            "203731",
+            "1318806"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [
+          "姜",
+          "葱"
+        ],
+        "seasoning": [
+          "淀粉",
+          "生抽",
+          "糖"
+        ],
+        "oil": []
+      },
+      "before_confidence": 0.805,
+      "after_confidence": 0.82,
+      "before_method_count": 3,
+      "after_method_count": 6
+    },
+    {
+      "name": "黑椒牛肉意面",
+      "source_match": "exact",
+      "matched_title": "黑椒牛肉意面",
+      "source_record_count": 1,
+      "selected_record_ids": [
+        "1293776"
+      ],
+      "selected_record_titles": [
+        "黑椒牛肉意面"
+      ],
+      "ingredient_support": {
+        "意面": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1293776"
+          ]
+        },
+        "洋葱": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1293776"
+          ]
+        },
+        "番茄": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1293776"
+          ]
+        },
+        "葱": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1293776"
+          ]
+        },
+        "青椒": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "1293776"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [
+          "意面"
+        ],
+        "important": [
+          "番茄",
+          "葱",
+          "青椒"
+        ],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": null,
+      "after_confidence": 0.7,
+      "before_method_count": 2,
+      "after_method_count": 6
+    }
+  ],
+  "scope": "remaining"
+}

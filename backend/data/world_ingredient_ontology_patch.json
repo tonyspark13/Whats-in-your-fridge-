@@ -1,0 +1,2612 @@
+{
+  "generated_at": "2026-08-19T03:41:03.842564+00:00",
+  "version": "2026-08-19.world-recipes.v3",
+  "ingredients": {
+    "三文鱼": {
+      "category": "水产",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "中国香料": {
+      "category": "调味",
+      "aliases": [
+        "Chinese Spice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "中性油": {
+      "category": "油脂",
+      "aliases": [
+        "T Neutral Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "中等大小的洋葱": {
+      "category": "芳香基础",
+      "aliases": [
+        "Onions Medium-Sized"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "五花肉": {
+      "category": "肉类",
+      "aliases": [
+        "猪瘦肉",
+        "猪里脊",
+        "猪里脊肉",
+        "五花肉"
+      ],
+      "substitutes": [
+        "猪排骨",
+        "猪肉末"
+      ],
+      "flavor_profile": [
+        "肉香",
+        "咸鲜"
+      ]
+    },
+    "五香粉": {
+      "category": "调味",
+      "aliases": [
+        "Chinese Five Spice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "人造黄油": {
+      "category": "油脂",
+      "aliases": [
+        "Margarine"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "伍斯特酱": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "优质橄榄油": {
+      "category": "油脂",
+      "aliases": [
+        "High Quality Olive Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "低钠鸡汤": {
+      "category": "液体调味",
+      "aliases": [
+        "Low Sodium Chicken Broth"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "佩科里诺奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Pecorino"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "克里奥尔卡真调味料": {
+      "category": "复合调味",
+      "aliases": [
+        "Creole Cajun Seasoning"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "兔肉": {
+      "category": "肉类",
+      "aliases": [
+        "Rabbit"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "全麦披萨面团": {
+      "category": "主食",
+      "aliases": [
+        "Wholemeal Wheat Flour Pizza Dough"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "其他任意蔬菜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Any Other Vegetables You Want"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "冷冻豌豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Frozen Peas"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "凝固蜂蜜": {
+      "category": "调味",
+      "aliases": [
+        "Heaped Set Honey"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "切达奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "初榨橄榄油": {
+      "category": "油脂",
+      "aliases": [
+        "Virgin Olive Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "加埃塔橄榄": {
+      "category": "腌制菜",
+      "aliases": [
+        "Gaeta Olives"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "加拿大培根": {
+      "category": "肉类",
+      "aliases": [
+        "Canadian Bacon"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "匈牙利红椒粉": {
+      "category": "调味",
+      "aliases": [
+        "Hungarian Paprika"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "千层面": {
+      "category": "主食",
+      "aliases": [
+        "Lasagna Pasta"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "南瓜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Squash"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "博洛尼亚肉酱": {
+      "category": "调味",
+      "aliases": [
+        "Bolognese Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "卡拉蒙卡拉马塔橄榄": {
+      "category": "腌制菜",
+      "aliases": [
+        "Kalamon Kalamata Olives"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "卡菲尔酸橙叶": {
+      "category": "芳香基础",
+      "aliases": [
+        "Kaffir Lime Leaves"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "印度综合香料": {
+      "category": "香料",
+      "aliases": [
+        "Garam Masala",
+        "Chicken Masala"
+      ],
+      "substitutes": [],
+      "flavor_profile": [
+        "辛香"
+      ]
+    },
+    "印度香米": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "卷心菜": {
+      "category": "蔬菜",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "原味希腊酸奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Plain Greek Yogurt"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "去皮白洋葱": {
+      "category": "芳香基础",
+      "aliases": [
+        "White Onion Without Skin"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "口蘑": {
+      "category": "菌菇",
+      "aliases": [
+        "Button Mushrooms"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "味噌酱": {
+      "category": "调味",
+      "aliases": [
+        "Miso Paste"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "咖喱粉": {
+      "category": "调味",
+      "aliases": [
+        "Curry Powder"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "哈密瓜": {
+      "category": "水果",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "四川花椒": {
+      "category": "调味",
+      "aliases": [
+        "Szechuan Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "土耳其香料混合物": {
+      "category": "调味",
+      "aliases": [
+        "Turkish Spice Blend"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "圣阿古尔蓝纹奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "St Augur Blue Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "圣马扎诺李形番茄": {
+      "category": "蔬菜",
+      "aliases": [
+        "San Marzano Plum Tomatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "埃帕索特": {
+      "category": "芳香基础",
+      "aliases": [
+        "Branches Of Epazote"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "埃门塔尔奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Emental Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "培根": {
+      "category": "肉类",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "培根丁": {
+      "category": "肉类",
+      "aliases": [
+        "Bacon Cubes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "培根条": {
+      "category": "肉类",
+      "aliases": [
+        "Bacon Lardon"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "墨西哥四种奶酪混合物": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Mexican Four-Cheese Blend"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "墨西哥牛油果": {
+      "category": "水果",
+      "aliases": [
+        "Mexican Avocado"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "墨西哥玉米面包预拌粉": {
+      "category": "主食",
+      "aliases": [
+        "Mexican Cornbread Mix"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "墨西哥玉米饼": {
+      "category": "主食",
+      "aliases": [
+        "Mexican Tortillas"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "墨西哥薄饼": {
+      "category": "主食",
+      "aliases": [
+        "Burrito Sized Tortilla"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "墨西哥辣椒": {
+      "category": "蔬菜",
+      "aliases": [
+        "Jalapeno Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "多香果": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "大葱": {
+      "category": "芳香基础",
+      "aliases": [
+        "大葱",
+        "葱花"
+      ],
+      "substitutes": [
+        "小葱",
+        "洋葱"
+      ],
+      "flavor_profile": [
+        "葱香",
+        "辛香"
+      ]
+    },
+    "大蒜": {
+      "category": "芳香基础",
+      "aliases": [
+        "大蒜"
+      ],
+      "substitutes": [
+        "蒜苗"
+      ],
+      "flavor_profile": [
+        "蒜香",
+        "辛香"
+      ]
+    },
+    "大蒜粉": {
+      "category": "调味",
+      "aliases": [
+        "Garlic Powder"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "大蘑菇": {
+      "category": "菌菇",
+      "aliases": [
+        "Or Big Mushrooms"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "奥尔德贝调味料": {
+      "category": "调味",
+      "aliases": [
+        "Old Bay 调味料"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "奶油奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Overfilled Creme Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "姜黄": {
+      "category": "香料",
+      "aliases": [
+        "Tumeric"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "姜黄粉": {
+      "category": "调味",
+      "aliases": [
+        "Turmeric Powder"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "安杜伊香肠": {
+      "category": "肉类",
+      "aliases": [
+        "Andouille"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "小牛肉排": {
+      "category": "肉类",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "小苏打": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "小萝卜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Radish"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "小豆蔻籽": {
+      "category": "香料",
+      "aliases": [
+        "Cardamom Seeds"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "小麦粉": {
+      "category": "主食",
+      "aliases": [
+        "Wheat Flour"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "尤卡坦风味番茄酱": {
+      "category": "调味",
+      "aliases": [
+        "Yucatan Style Tomato Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "希腊酸奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Greek Yogurt"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "帕玛森奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干棕扁豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Dry Brown Lentils"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干牛至": {
+      "category": "芳香基础",
+      "aliases": [
+        "Dried Oregano"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干红扁豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Dried Red Lentils"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干红辣椒": {
+      "category": "香料",
+      "aliases": [
+        "Dried Red Chili'S"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干酵母": {
+      "category": "基础调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干阿多波调味料": {
+      "category": "复合调味",
+      "aliases": [
+        "Dry Adobo Seasoning"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "干马苏里拉奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Dry Mozzarella Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "开菲尔": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "意大利细面": {
+      "category": "主食",
+      "aliases": [
+        "Italian Spaghetti"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "意大利面淀粉水": {
+      "category": "液体调味",
+      "aliases": [
+        "Starchy Pasta Water"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "意式培根": {
+      "category": "肉类",
+      "aliases": [
+        "Pancetta"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "意式综合香料": {
+      "category": "香料",
+      "aliases": [
+        "Italian Seasoning"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "意式面包糠": {
+      "category": "主食",
+      "aliases": [
+        "Italian Breadcrumbs"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "扁四季豆": {
+      "category": "蔬菜",
+      "aliases": [
+        "Flat Green Beans"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "扎阿塔尔香料混合物": {
+      "category": "调味",
+      "aliases": [
+        "Za'Atar Spice Blend"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "拉面": {
+      "category": "主食",
+      "aliases": [
+        "Ramen Noodles"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "挪威鲭鱼片": {
+      "category": "水产",
+      "aliases": [
+        "Norwegian Mackerel Fillets"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "散养鸡": {
+      "category": "肉类",
+      "aliases": [
+        "Free-Range Chicken"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "整鸡": {
+      "category": "肉类",
+      "aliases": [
+        "整鸡"
+      ],
+      "substitutes": [
+        "鸡腿",
+        "鸡胸"
+      ],
+      "flavor_profile": [
+        "鲜",
+        "肉香"
+      ]
+    },
+    "斜管面": {
+      "category": "主食",
+      "aliases": [
+        "Penne Rigate"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "斯卡莫扎奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Scamorza Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "新土豆": {
+      "category": "蔬菜",
+      "aliases": [
+        "New Potato"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "明矾": {
+      "category": "基础调味",
+      "aliases": [
+        "Alum"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "是拉差辣椒酱": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "普罗旺斯香草": {
+      "category": "香料",
+      "aliases": [
+        "Herbes De Provence"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "月桂叶": {
+      "category": "香料",
+      "aliases": [
+        "月桂叶"
+      ],
+      "substitutes": [],
+      "flavor_profile": [
+        "草本香"
+      ]
+    },
+    "朝鲜蓟": {
+      "category": "蔬菜",
+      "aliases": [
+        "Artichokes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "杏仁": {
+      "category": "坚果种子",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "枫糖浆": {
+      "category": "调味",
+      "aliases": [
+        "Maple Syrup"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "柠檬": {
+      "category": "水果",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "柠檬汁": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "柠檬皮": {
+      "category": "水果",
+      "aliases": [
+        "Lemon Peel"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "柠檬皮屑": {
+      "category": "水果",
+      "aliases": [
+        "Zest Of Lemons"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "根芹": {
+      "category": "蔬菜",
+      "aliases": [
+        "Celeriac"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "格吕耶尔奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Gruyere Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "梨": {
+      "category": "水果",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "椰奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "椰子": {
+      "category": "水果",
+      "aliases": [
+        "Coconut"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "椰枣": {
+      "category": "水果",
+      "aliases": [
+        "Dates"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "樱桃番茄": {
+      "category": "蔬菜",
+      "aliases": [
+        "Cherry Tomatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "樱桃白兰地": {
+      "category": "液体调味",
+      "aliases": [
+        "Shot Of Kirsch"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "橄榄": {
+      "category": "蔬菜",
+      "aliases": [
+        "Olives"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "橙汁": {
+      "category": "调味",
+      "aliases": [
+        "Orange Juice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "橙皮屑": {
+      "category": "水果",
+      "aliases": [
+        "Zest Of Oranges"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "欧当归": {
+      "category": "芳香基础",
+      "aliases": [
+        "Lovage"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "欧洲防风草": {
+      "category": "蔬菜",
+      "aliases": [
+        "Parsnips"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "欧芹": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "水": {
+      "category": "调味",
+      "aliases": [
+        "Up To Water"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "沙丁鱼": {
+      "category": "水产",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "沙拉菜叶": {
+      "category": "蔬菜",
+      "aliases": [
+        "Salad Leaves"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "油浸鳀鱼": {
+      "category": "水产",
+      "aliases": [
+        "Anchovies In Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "法式酸奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Creme Fraiche"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "法式鲜奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Milliliters Crème Fraîche"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "法棍面包": {
+      "category": "主食",
+      "aliases": [
+        "Baguette Loaf"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "泡打粉": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "波辛大蒜香草奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Boursin Garlic And Fine Herbs"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "洋葱皮": {
+      "category": "蔬菜",
+      "aliases": [
+        "Peels Of Five Onions"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "活性干酵母": {
+      "category": "基础调味",
+      "aliases": [
+        "Dry Active Baking Yeast"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "浓味切达奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Sharp Cheddar Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "海盐": {
+      "category": "调味",
+      "aliases": [
+        "Sea Salt"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "淡奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "淡奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "清水": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "清酒": {
+      "category": "液体调味",
+      "aliases": [
+        "Sake"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "温和咖喱酱": {
+      "category": "调味",
+      "aliases": [
+        "Mild Curry Paste"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "温牛奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Warmed Milk"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "炖牛肉块": {
+      "category": "肉类",
+      "aliases": [
+        "Cubed Stewing Beef"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "炼乳": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Condensed Milk"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "烤猪肉": {
+      "category": "肉类",
+      "aliases": [
+        "Pork Roast"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "烩饭米": {
+      "category": "主食",
+      "aliases": [
+        "Risotto Rice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "烹饪喷雾油": {
+      "category": "油脂",
+      "aliases": [
+        "Cooking Spray"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "熟番茄": {
+      "category": "蔬菜",
+      "aliases": [
+        "Ripe Tomatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛柳": {
+      "category": "肉类",
+      "aliases": [
+        "Fillet Beef"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛肉末": {
+      "category": "肉类",
+      "aliases": [
+        "牛肉末",
+        "黄牛肉",
+        "牛里脊"
+      ],
+      "substitutes": [
+        "牛肉片"
+      ],
+      "flavor_profile": [
+        "肉香",
+        "鲜"
+      ]
+    },
+    "牛肉汤块": {
+      "category": "复合调味",
+      "aliases": [
+        "Beef Bouillon Cubes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛肉肉汁粉": {
+      "category": "复合调味",
+      "aliases": [
+        "Beef Gravy Granules"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛肉高汤": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛肩胛肉": {
+      "category": "肉类",
+      "aliases": [
+        "Total Of Beef Chuck"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛至": {
+      "category": "芳香基础",
+      "aliases": [
+        "Oregano"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "牛骨": {
+      "category": "肉类",
+      "aliases": [
+        "Beef Bones"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "特宽鸡蛋面": {
+      "category": "主食",
+      "aliases": [
+        "Extra Broad Egg Noodles"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "特级初榨橄榄油": {
+      "category": "油脂",
+      "aliases": [
+        "Extra Virgin Olive Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "猪排": {
+      "category": "肉类",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "猪油": {
+      "category": "油脂",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "猪肋排": {
+      "category": "肉类",
+      "aliases": [
+        "排骨",
+        "猪肋排"
+      ],
+      "substitutes": [
+        "猪肉"
+      ],
+      "flavor_profile": [
+        "骨香",
+        "肉香"
+      ]
+    },
+    "猪肩肉": {
+      "category": "肉类",
+      "aliases": [
+        "Pork Shoulder"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "猪里脊": {
+      "category": "肉类",
+      "aliases": [
+        "猪瘦肉",
+        "猪里脊",
+        "猪里脊肉",
+        "五花肉"
+      ],
+      "substitutes": [
+        "猪排骨",
+        "猪肉末"
+      ],
+      "flavor_profile": [
+        "肉香",
+        "咸鲜"
+      ]
+    },
+    "猪里脊肉": {
+      "category": "肉类",
+      "aliases": [
+        "猪瘦肉",
+        "猪里脊",
+        "猪里脊肉",
+        "五花肉"
+      ],
+      "substitutes": [
+        "猪排骨",
+        "猪肉末"
+      ],
+      "flavor_profile": [
+        "肉香",
+        "咸鲜"
+      ]
+    },
+    "猪颊肉": {
+      "category": "肉类",
+      "aliases": [
+        "Guanciale"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "玉米糊": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "瑞典法鲁香肠": {
+      "category": "肉类",
+      "aliases": [
+        "Swedish Falukorv"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "瑞士奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Swiss Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "瑞士甜菜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Swiss Chard"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜味剂": {
+      "category": "基础调味",
+      "aliases": [
+        "Sweet"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜椒": {
+      "category": "蔬菜",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜椒粉": {
+      "category": "调味",
+      "aliases": [
+        "Sweet Paprika"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜洋葱": {
+      "category": "芳香基础",
+      "aliases": [
+        "Sweet Onion"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜玉米": {
+      "category": "蔬菜",
+      "aliases": [
+        "Sweetcorn"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜菜根": {
+      "category": "蔬菜",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "甜辣红椒": {
+      "category": "蔬菜",
+      "aliases": [
+        "Sweet And Spicy Red Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "生姜": {
+      "category": "芳香基础",
+      "aliases": [
+        "生姜"
+      ],
+      "substitutes": [],
+      "flavor_profile": [
+        "辛香",
+        "去腥"
+      ]
+    },
+    "生藜麦": {
+      "category": "谷物",
+      "aliases": [
+        "Raw Quinoa"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "番茄泥": {
+      "category": "复合调味",
+      "aliases": [
+        "Tomato Passata"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "番茄浓缩酱": {
+      "category": "复合调味",
+      "aliases": [
+        "Spoon Tomato Concentrate"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "瘦牛肉": {
+      "category": "肉类",
+      "aliases": [
+        "Lean Beef"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白小麦粉": {
+      "category": "主食",
+      "aliases": [
+        "White Wheat Flour"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白洋葱": {
+      "category": "芳香基础",
+      "aliases": [
+        "White Onion"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白砂糖": {
+      "category": "调味",
+      "aliases": [
+        "White Sugar"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白芸豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "White Cannelini Beans"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白葡萄酒": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "White Beans"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白酱": {
+      "category": "复合调味",
+      "aliases": [
+        "Béchamel"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "白面包": {
+      "category": "主食",
+      "aliases": [
+        "Loaf Of White Bread"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "百里香": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "百里香和迷迭香": {
+      "category": "芳香基础",
+      "aliases": [
+        "Spoon Thyme Rosemary"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "盐和黑胡椒": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "盐水": {
+      "category": "液体调味",
+      "aliases": [
+        "Salted Water"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "盐渍刺山柑": {
+      "category": "腌制菜",
+      "aliases": [
+        "Salted Capers"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "碎小麦": {
+      "category": "谷物",
+      "aliases": [
+        "Cracked Wheat"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "碳酸铵": {
+      "category": "基础调味",
+      "aliases": [
+        "Tsps Baker S Ammonium"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "碾碎小麦": {
+      "category": "谷物",
+      "aliases": [
+        "Bulghur Wheat"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "章鱼": {
+      "category": "水产",
+      "aliases": [
+        "Octopus"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "第戎芥末": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "简易披萨酱": {
+      "category": "调味",
+      "aliases": [
+        "Easy Pizza Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "粉质土豆": {
+      "category": "蔬菜",
+      "aliases": [
+        "Mealy Floury Potatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "粥米": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "糖粉": {
+      "category": "调味",
+      "aliases": [
+        "Powdered Sugar"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红咖喱酱": {
+      "category": "调味",
+      "aliases": [
+        "Red Curry Paste"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红扁豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Red Lentils"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红椒": {
+      "category": "蔬菜",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红洋葱": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红甜椒": {
+      "category": "蔬菜",
+      "aliases": [
+        "Red Bell Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红甜椒粉": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红甜菜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Red Beetroots"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红糖": {
+      "category": "基础调味",
+      "aliases": [
+        "白糖",
+        "冰糖",
+        "红糖"
+      ],
+      "substitutes": [
+        "白糖",
+        "冰糖",
+        "红糖"
+      ],
+      "flavor_profile": [
+        "甜"
+      ]
+    },
+    "红茶": {
+      "category": "液体调味",
+      "aliases": [
+        "Black Tea"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红葡萄酒": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红葡萄酒醋": {
+      "category": "调味",
+      "aliases": [
+        "Milliliters Red Wine Vinegar"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红葱头": {
+      "category": "芳香基础",
+      "aliases": [
+        "Shallot"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红薯": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红辣椒": {
+      "category": "蔬菜",
+      "aliases": [
+        "Red Chili Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "红辣椒碎": {
+      "category": "香料",
+      "aliases": [
+        "Red Paper Flakes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "纽扣蘑菇": {
+      "category": "菌菇",
+      "aliases": [
+        "Button"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "细香葱": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罂粟籽": {
+      "category": "坚果种子",
+      "aliases": [
+        "Poppy Seeds"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罗勒": {
+      "category": "芳香基础",
+      "aliases": [
+        "金不换",
+        "罗勒"
+      ],
+      "substitutes": [
+        "香菜"
+      ],
+      "flavor_profile": [
+        "草本香",
+        "辛香"
+      ]
+    },
+    "罗勒叶": {
+      "category": "芳香基础",
+      "aliases": [
+        "Basil Leaves"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罗勒和帕玛森干酪": {
+      "category": "芳香基础",
+      "aliases": [
+        "Basil And Parmesan"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罗望子酱": {
+      "category": "调味",
+      "aliases": [
+        "Tamarind Paste"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罗马生菜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Head Romaine Lettuce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罗马番茄": {
+      "category": "蔬菜",
+      "aliases": [
+        "Roma Tomatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "罗马羊奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Extra Pecorino Romano"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "肉豆蔻": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "肝酱": {
+      "category": "肉类",
+      "aliases": [
+        "Liver Spread"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "育空土豆": {
+      "category": "蔬菜",
+      "aliases": [
+        "Yukon Potatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "育空金土豆": {
+      "category": "蔬菜",
+      "aliases": [
+        "Yukon Gold Potatoes"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "胡桃南瓜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Butternut Squash"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "胡椒": {
+      "category": "调味",
+      "aliases": [
+        "Spoon Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "胡椒粒": {
+      "category": "香料",
+      "aliases": [
+        "Peppercorns"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "自选调味料、欧芹": {
+      "category": "芳香基础",
+      "aliases": [
+        "Condiments Of Your Choice Parsley"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "艾丹姆奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Edam Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "芜菁甘蓝": {
+      "category": "蔬菜",
+      "aliases": [
+        "Swede"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "芝麻": {
+      "category": "坚果种子",
+      "aliases": [
+        "芝麻"
+      ],
+      "substitutes": [],
+      "flavor_profile": [
+        "坚果香"
+      ]
+    },
+    "芝麻菜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Arugula Salad"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "芥末": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "芥菜籽": {
+      "category": "调味",
+      "aliases": [
+        "Mustard Seeds"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "花生酱": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "芸豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Kidney Beans"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "芹菜茎": {
+      "category": "蔬菜",
+      "aliases": [
+        "Celery Ribs"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "英式松饼": {
+      "category": "主食",
+      "aliases": [
+        "English Muffins"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "苹果": {
+      "category": "水果",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "苹果酱": {
+      "category": "调味",
+      "aliases": [
+        "Apple Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "茉莉香米": {
+      "category": "主食",
+      "aliases": [
+        "Jasmine Rice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "茴香籽": {
+      "category": "香料",
+      "aliases": [
+        "Herbs And Spices Fennel Seeds"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "莎莎酱": {
+      "category": "复合调味",
+      "aliases": [
+        "Salsa"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "莳萝": {
+      "category": "芳香基础",
+      "aliases": [
+        "Dill"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "菠萝块": {
+      "category": "水果",
+      "aliases": [
+        "Pineapple Chunks"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "菠萝汁": {
+      "category": "调味",
+      "aliases": [
+        "Pineapple Juice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "菲达奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "萨尔西恰香肠": {
+      "category": "肉类",
+      "aliases": [
+        "Salsiccia"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "萨拉米香肠": {
+      "category": "肉类",
+      "aliases": [
+        "Salami"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "萨松调味料": {
+      "category": "复合调味",
+      "aliases": [
+        "Sazon"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "葛缕子籽": {
+      "category": "香料",
+      "aliases": [
+        "Caraway Seeds"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "葡萄酒": {
+      "category": "调味",
+      "aliases": [
+        "Wine"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "葫芦巴叶": {
+      "category": "香料",
+      "aliases": [
+        "Fenugreek Leaves"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "葵花籽油": {
+      "category": "油脂",
+      "aliases": [
+        "Sunflower Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蒂尔西特奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Tilsitter Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蒜头": {
+      "category": "芳香基础",
+      "aliases": [
+        "Garlic Head"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蒜泥": {
+      "category": "芳香基础",
+      "aliases": [
+        "Garlic Puree"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蒜盐": {
+      "category": "调味",
+      "aliases": [
+        "Garlic Salt"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蒜粉": {
+      "category": "香料",
+      "aliases": [
+        "Powdered Garlic"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蔬菜": {
+      "category": "蔬菜",
+      "aliases": [
+        "Vegetable"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蔬菜高汤": {
+      "category": "液体调味",
+      "aliases": [
+        "Vegetable Broth"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "薄荷": {
+      "category": "芳香基础",
+      "aliases": [
+        "Mint"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "薄荷干": {
+      "category": "芳香基础",
+      "aliases": [
+        "Dried Mint"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "藏红花丝": {
+      "category": "香料",
+      "aliases": [
+        "Saffron Threads"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蛋黄": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蛋黄酱": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蛤蜊": {
+      "category": "水产",
+      "aliases": [
+        "蛤蜊",
+        "花蛤"
+      ],
+      "substitutes": [],
+      "flavor_profile": [
+        "鲜甜",
+        "海味"
+      ]
+    },
+    "蛤蜊汁": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蜗牛": {
+      "category": "水产",
+      "aliases": [
+        "Cleaned Snails"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "融化奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Melty Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "螺旋意面": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "蟹肉": {
+      "category": "水产",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "血肠": {
+      "category": "肉类",
+      "aliases": [
+        "Blood Sausages"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "西班牙辣香肠": {
+      "category": "肉类",
+      "aliases": [
+        "Chorizo Pork Sausage"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "西葫芦": {
+      "category": "蔬菜",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "豌豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "贝夏梅尔酱": {
+      "category": "复合调味",
+      "aliases": [
+        "Bechamel"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "辣味西班牙香肠": {
+      "category": "肉类",
+      "aliases": [
+        "Spicy Chorizo"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "辣根酱": {
+      "category": "复合调味",
+      "aliases": [
+        "Prepared Horseradish"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "辣椒碎": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "辣椒粉": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "迷迭香": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "通心粉": {
+      "category": "主食",
+      "aliases": [
+        "Macaroni"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "通用面粉": {
+      "category": "主食",
+      "aliases": [
+        "General Purpose Flour"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "邦巴米": {
+      "category": "主食",
+      "aliases": [
+        "Bomba Rice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "酥皮": {
+      "category": "主食",
+      "aliases": [
+        "Puff Pastry"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "酪乳牧场沙拉调味料混合粉": {
+      "category": "复合调味",
+      "aliases": [
+        "Buttermilk Ranch Salad Dressing Mix"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "酸奶": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "酸奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "长粒米": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "阿多波酱墨西哥烟熏辣椒": {
+      "category": "调味",
+      "aliases": [
+        "Chipotle Peppers In Adobo Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "阿彭策尔奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Soft Cheese Appenzeller"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "青柠": {
+      "category": "水果",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "青橄榄": {
+      "category": "蔬菜",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "青甜椒": {
+      "category": "蔬菜",
+      "aliases": [
+        "Green Bell Pepper"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "面包": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "面包糠": {
+      "category": "主食",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "韭葱": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香料": {
+      "category": "调味",
+      "aliases": [
+        "Overfilled Spice"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香肠": {
+      "category": "肉类",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香脂醋": {
+      "category": "调味",
+      "aliases": [
+        "Balsamic Vinegar"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香茅茎": {
+      "category": "芳香基础",
+      "aliases": [
+        "Lemongrass Stalks"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香草粉": {
+      "category": "调味",
+      "aliases": [
+        "Powder Vanilla"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香草精": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香草荚": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香菜叶": {
+      "category": "芳香基础",
+      "aliases": [
+        "Coriander Leaves Cilantro"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "香蒜酱": {
+      "category": "复合调味",
+      "aliases": [
+        "Pesto"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "马苏里拉奶酪": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Mozzarella Cheese"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "马萨曼咖喱酱": {
+      "category": "调味",
+      "aliases": [
+        "Massaman Curry Paste"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "马郁兰": {
+      "category": "芳香基础",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "马郁兰和孜然": {
+      "category": "调味",
+      "aliases": [
+        "Marjoram And Cumin"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "高汤块": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "高脂奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "High Fat Cream"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "高脂鲜奶油": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Heavy Whipping Cream"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鱼味蚝油": {
+      "category": "调味",
+      "aliases": [
+        "Fish Oyster Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鱼柳": {
+      "category": "水产",
+      "aliases": [
+        "Fish Fillet"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鱼汤": {
+      "category": "液体调味",
+      "aliases": [
+        "Fish Broth"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鱼露": {
+      "category": "调味",
+      "aliases": [
+        "Fish Sauce"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鸡汤": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鸡汤块": {
+      "category": "调味",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鹰嘴豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "麦芽醋": {
+      "category": "调味",
+      "aliases": [
+        "Malt Vinegar"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黄咖喱": {
+      "category": "复合调味",
+      "aliases": [
+        "Yellow Curry"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黄油和葵花籽油": {
+      "category": "油脂",
+      "aliases": [
+        "Butter And Sunflower Oil"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黄油饼干": {
+      "category": "主食",
+      "aliases": [
+        "Buttered Cookies"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黄洋葱": {
+      "category": "芳香基础",
+      "aliases": [
+        "Yellow Onion"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黄甜椒": {
+      "category": "蔬菜",
+      "aliases": [
+        "Yellow Peppers"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黄芥末": {
+      "category": "调味",
+      "aliases": [
+        "Yellow Mustard"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "黑豆": {
+      "category": "蛋奶豆制品",
+      "aliases": [
+        "Black Beans"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    },
+    "鼠尾草": {
+      "category": "芳香基础",
+      "aliases": [
+        "Rubbed Sage"
+      ],
+      "substitutes": [],
+      "flavor_profile": []
+    }
+  }
+}

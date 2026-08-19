@@ -1,0 +1,486 @@
+{
+  "mode": "dry_run",
+  "input": "data/recipe_seed_20.json",
+  "requested_count": 20,
+  "batch_size": 3,
+  "batch_count": 7,
+  "batches": [
+    {
+      "batch": 1,
+      "names": [
+        "番茄炒鸡蛋",
+        "红烧排骨",
+        "家烧黄鱼"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "番茄炒鸡蛋",
+          "红烧排骨",
+          "家烧黄鱼"
+        ],
+        "imported_count": 0,
+        "failed_count": 3,
+        "imported": [],
+        "failed": [
+          {
+            "name": "番茄炒鸡蛋",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "番茄炒鸡蛋",
+            "timestamp": "2026-08-18T10:39:41.784928+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "红烧排骨",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "红烧排骨",
+            "timestamp": "2026-08-18T10:39:41.784979+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "家烧黄鱼",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "家烧黄鱼",
+            "timestamp": "2026-08-18T10:39:41.784981+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 2,
+      "names": [
+        "青椒炒肉",
+        "家常豆腐",
+        "麻婆豆腐"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "青椒炒肉",
+          "家常豆腐",
+          "麻婆豆腐"
+        ],
+        "imported_count": 0,
+        "failed_count": 3,
+        "imported": [],
+        "failed": [
+          {
+            "name": "青椒炒肉",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "青椒炒肉",
+            "timestamp": "2026-08-18T10:39:41.787554+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "家常豆腐",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "家常豆腐",
+            "timestamp": "2026-08-18T10:39:41.787558+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "麻婆豆腐",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "麻婆豆腐",
+            "timestamp": "2026-08-18T10:39:41.787560+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 3,
+      "names": [
+        "紫菜蛋汤",
+        "肉末蒸蛋",
+        "清蒸鲈鱼"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "紫菜蛋汤",
+          "肉末蒸蛋",
+          "清蒸鲈鱼"
+        ],
+        "imported_count": 0,
+        "failed_count": 3,
+        "imported": [],
+        "failed": [
+          {
+            "name": "紫菜蛋汤",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "紫菜蛋汤",
+            "timestamp": "2026-08-18T10:39:41.789929+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "肉末蒸蛋",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "肉末蒸蛋",
+            "timestamp": "2026-08-18T10:39:41.789932+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "清蒸鲈鱼",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "清蒸鲈鱼",
+            "timestamp": "2026-08-18T10:39:41.789933+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 4,
+      "names": [
+        "番茄豆腐煲",
+        "蒜香西兰花",
+        "鱼香肉丝"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "番茄豆腐煲",
+          "蒜香西兰花",
+          "鱼香肉丝"
+        ],
+        "imported_count": 0,
+        "failed_count": 3,
+        "imported": [],
+        "failed": [
+          {
+            "name": "番茄豆腐煲",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "番茄豆腐煲",
+            "timestamp": "2026-08-18T10:39:41.792258+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "蒜香西兰花",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "蒜香西兰花",
+            "timestamp": "2026-08-18T10:39:41.792261+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "鱼香肉丝",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "鱼香肉丝",
+            "timestamp": "2026-08-18T10:39:41.792262+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 5,
+      "names": [
+        "宫保鸡丁",
+        "土豆炖牛腩",
+        "可乐鸡翅"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "宫保鸡丁",
+          "土豆炖牛腩",
+          "可乐鸡翅"
+        ],
+        "imported_count": 0,
+        "failed_count": 3,
+        "imported": [],
+        "failed": [
+          {
+            "name": "宫保鸡丁",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "宫保鸡丁",
+            "timestamp": "2026-08-18T10:39:41.794545+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "土豆炖牛腩",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "土豆炖牛腩",
+            "timestamp": "2026-08-18T10:39:41.794546+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "可乐鸡翅",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "可乐鸡翅",
+            "timestamp": "2026-08-18T10:39:41.794548+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 6,
+      "names": [
+        "蒜蓉粉丝虾",
+        "清炒菠菜",
+        "地三鲜"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "蒜蓉粉丝虾",
+          "清炒菠菜",
+          "地三鲜"
+        ],
+        "imported_count": 0,
+        "failed_count": 3,
+        "imported": [],
+        "failed": [
+          {
+            "name": "蒜蓉粉丝虾",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "蒜蓉粉丝虾",
+            "timestamp": "2026-08-18T10:39:41.797068+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "清炒菠菜",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "清炒菠菜",
+            "timestamp": "2026-08-18T10:39:41.797072+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "地三鲜",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "地三鲜",
+            "timestamp": "2026-08-18T10:39:41.797076+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 7,
+      "names": [
+        "糖醋里脊",
+        "葱油拌面"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "糖醋里脊",
+          "葱油拌面"
+        ],
+        "imported_count": 0,
+        "failed_count": 2,
+        "imported": [],
+        "failed": [
+          {
+            "name": "糖醋里脊",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "糖醋里脊",
+            "timestamp": "2026-08-18T10:39:41.799497+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "葱油拌面",
+            "recipe": null,
+            "error_type": "URLError",
+            "retry_count": 0,
+            "failed_recipe": "葱油拌面",
+            "timestamp": "2026-08-18T10:39:41.799500+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    }
+  ],
+  "imported_recipes": [],
+  "failed_recipes": [
+    "可乐鸡翅",
+    "土豆炖牛腩",
+    "地三鲜",
+    "宫保鸡丁",
+    "家常豆腐",
+    "家烧黄鱼",
+    "清炒菠菜",
+    "清蒸鲈鱼",
+    "番茄炒鸡蛋",
+    "番茄豆腐煲",
+    "糖醋里脊",
+    "紫菜蛋汤",
+    "红烧排骨",
+    "肉末蒸蛋",
+    "葱油拌面",
+    "蒜蓉粉丝虾",
+    "蒜香西兰花",
+    "青椒炒肉",
+    "鱼香肉丝",
+    "麻婆豆腐"
+  ],
+  "new_ingredients": [],
+  "updated_ontology": []
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "ca6b5561117d4fd4b6483f0b1ecd0764",
+  "timestamp": "2026-08-18T11:10:16.503806+00:00",
+  "recipes_total": 1,
+  "recipes_success": 1,
+  "recipes_failed": 0,
+  "retry_count": 0,
+  "timeout_count": 0,
+  "ontology_match_rate": 0.8333,
+  "validation_warning_count": 6,
+  "llm": {
+    "skeleton_latency": 47.2,
+    "enrichment_latency": 63.256,
+    "total_latency": 110.456,
+    "estimated_tokens": 2376,
+    "calls": [
+      {
+        "stage": "skeleton",
+        "latency_seconds": 47.2,
+        "total_tokens": 420,
+        "prompt_tokens": 197,
+        "completion_tokens": 223
+      },
+      {
+        "stage": "enrichment",
+        "latency_seconds": 63.256,
+        "total_tokens": 1956,
+        "prompt_tokens": 268,
+        "completion_tokens": 1688
+      }
+    ]
+  },
+  "retry_events": []
+}
