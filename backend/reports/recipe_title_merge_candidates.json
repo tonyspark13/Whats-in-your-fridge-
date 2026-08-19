@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-08-19T02:31:17.938256+00:00",
+  "version": "2026-08-19.title-synonyms.v1",
+  "approved": [
+    {
+      "canonical": "番茄炒蛋",
+      "synonyms": [
+        "番茄炒鸡蛋"
+      ],
+      "reason": "鸡蛋与蛋是标题中的同义表达，核心食材和步骤一致。"
+    },
+    {
+      "canonical": "紫菜蛋花汤",
+      "synonyms": [
+        "紫菜蛋汤"
+      ],
+      "reason": "两条记录均为紫菜蛋花汤，蛋花只是成品形态的明确写法。"
+    },
+    {
+      "canonical": "蒜蓉西兰花",
+      "synonyms": [
+        "蒜香西兰花"
+      ],
+      "reason": "核心食材、蒜味特征和烹调流程一致，蒜香是描述性标题变体。"
+    },
+    {
+      "canonical": "家烧黄鱼",
+      "synonyms": [
+        "家常烧黄鱼"
+      ],
+      "reason": "家烧与家常烧是同义命名，主料和红烧流程一致。"
+    }
+  ],
+  "manual_review": [
+    {
+      "names": [
+        "咕咾肉",
+        "菠萝咕咾肉"
+      ],
+      "reason": "当前数据高度相似，但菠萝既可能是传统组成，也可能是特指变体，保留独立记录。"
+    },
+    {
+      "names": [
+        "青椒炒肉",
+        "辣椒炒肉"
+      ],
+      "reason": "标题接近且当前主料重合，但辣椒品种、辣度和地域做法可能不同，不能自动视为同菜。"
+    }
+  ],
+  "policy": "Only explicitly reviewed, high-certainty title synonyms are auto-merged."
+}

@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-08-19T02:02:59.566448+00:00",
+  "maintenance_version": "2026-08-19.web-research-maintenance.v2",
+  "applied": true,
+  "sources": [
+    {
+      "name": "Chinese recipes 50k",
+      "url": "https://gitcode.com/Universal-Tool/b95dc",
+      "commit": "20e22f941fc83ba6f7119468eda1d20537b59e3",
+      "role": "Ingredient consensus and procedure evidence"
+    },
+    {
+      "name": "HowToCook",
+      "url": "https://github.com/Anduin2017/HowToCook",
+      "commit": "3172c7d88345e20a2d02636cc7caed69204c4845e",
+      "role": "Community-reviewed structured recipe cross-check"
+    },
+    {
+      "name": "DayDayCook three-cup chicken",
+      "url": "https://www.daydaycook.com/zh-Hans/recipe/chinese-three-cup-chicken",
+      "role": "Recipe-specific ingredient and sequence cross-check"
+    },
+    {
+      "name": "Holia three-cup chicken",
+      "url": "https://holia.com/zh/recipes/three-cup-chicken",
+      "role": "Recipe-specific ingredient and sequence cross-check"
+    },
+    {
+      "name": "Recipe-specific direct references",
+      "urls": [
+        "https://lunch.tn.edu.tw/uploads/%E8%8F%9C%E5%96%AE%E5%88%86%E4%BA%AB/%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C/%E6%9D%9C%E9%9B%85%E8%81%81-%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C%28%E8%9B%8B%29-%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B9%AF.pdf",
+        "https://www.jucanw.com/jccp/14274.html",
+        "https://www.marieclaire.com.tw/beauty/health-fitness/54189",
+        "https://www.xiachufang.com/recipe/107275867/",
+        "https://www.ytower.com.tw/recipe/iframe-recipe.asp?seq=D01-0599"
+      ],
+      "role": "Cross-check for remaining seed recipes without exact dataset titles"
+    }
+  ],
+  "target_confidence_below": 0.7,
+  "scope": "limited",
+  "target_names": [
+    "紫菜蛋汤"
+  ],
+  "total_targets": 1,
+  "patch_count": 1,
+  "failures": [],
+  "patches": [
+    {
+      "name": "紫菜蛋汤",
+      "source_match": "alias",
+      "matched_title": "西芹叶紫菜蛋汤",
+      "source_record_count": 1,
+      "selected_record_ids": [
+        "726803"
+      ],
+      "selected_record_titles": [
+        "西芹叶紫菜蛋汤"
+      ],
+      "ingredient_support": {
+        "橄榄油": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "726803"
+          ]
+        },
+        "盐": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "726803"
+          ]
+        },
+        "紫菜": {
+          "records": 1,
+          "selected_records": 1,
+          "ratio": 1.0,
+          "example_record_ids": [
+            "726803"
+          ]
+        }
+      },
+      "added_ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": []
+      },
+      "before_confidence": 0.8,
+      "after_confidence": 0.8,
+      "before_method_count": 5,
+      "after_method_count": 5,
+      "recipe": {
+        "name": "紫菜蛋汤",
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "汤羹",
+          "煮"
+        ],
+        "ingredients": {
+          "core": [
+            "鸡蛋",
+            "紫菜"
+          ],
+          "important": [
+            "小葱"
+          ],
+          "substitutable": {
+            "小葱": [
+              "葱",
+              "香菜"
+            ]
+          },
+          "seasoning": [
+            "盐",
+            "鸡精"
+          ],
+          "oil": [
+            "芝麻油"
+          ]
+        },
+        "methods": [
+          "将紫菜洗净切好，鸡蛋打散备用",
+          "锅中加入清水或高汤，放入紫菜煮至断生",
+          "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+          "蛋花刚定型时轻推一次使其舒展，避免持续搅动导致汤汁浑浊",
+          "用盐、鸡精调味，制成紫菜蛋花后撒葱花出锅"
+        ],
+        "actions": [
+          {
+            "name": "将紫菜洗净切好，鸡蛋打散备用",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅中加入清水或高汤，放入紫菜煮至断生",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "蛋花刚定型时轻推一次使其舒展，避免持续搅动导致汤汁浑浊",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "用盐、鸡精调味，制成紫菜蛋花后撒葱花出锅",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将紫菜洗净切好，鸡蛋打散备用",
+          "锅中加入清水或高汤，放入紫菜煮至断生",
+          "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+          "蛋花刚定型时轻推一次使其舒展，避免持续搅动导致汤汁浑浊",
+          "用盐、鸡精调味，制成紫菜蛋花后撒葱花出锅"
+        ],
+        "time_minutes": 16,
+        "difficulty": "easy",
+        "flavor_profile": [
+          "清鲜"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "confidence": 1.0,
+          "version": "2026-08-19.web-research-maintenance.v2",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://lunch.tn.edu.tw/uploads/%E8%8F%9C%E5%96%AE%E5%88%86%E4%BA%AB/%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C/%E6%9D%9C%E9%9B%85%E8%81%81-%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C%28%E8%9B%8B%29-%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B9%AF.pdf"
+          ],
+          "source_record_ids": [
+            "726803"
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.8,
+          "maintenance": {
+            "maintained_at": "2026-08-19T02:02:59.566448+00:00",
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "evidence_tier": "direct_cross_checked",
+            "ingredient_consensus_records": 1,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source_file": "backend/recipes_200_production_cleaned.json",
+  "timestamp": "2026-08-18T15:46:12.680851+00:00",
+  "total_recipes": 200,
+  "success": 198,
+  "failed": 2,
+  "ontology_coverage": {
+    "total_ingredients": 1439,
+    "mapped_ingredients": 1439,
+    "unmapped_ingredients": [],
+    "rate": 1.0
+  },
+  "imported_recipe_ontology_coverage": {
+    "total_ingredients": 1417,
+    "mapped_ingredients": 1417,
+    "unmapped_ingredients": [],
+    "rate": 1.0
+  },
+  "missing_ingredient_count": 0,
+  "missing_ingredients": []
+}

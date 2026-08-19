@@ -1,0 +1,1741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitchen Intelligence Toolbox</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2328;
+      --muted: #667085;
+      --line: #d8dee8;
+      --panel: #ffffff;
+      --soft: #f6f8fb;
+      --warm: #fff4e6;
+      --green: #e8f4ed;
+      --accent: #1f7a8c;
+      --accent-strong: #155e6d;
+      --orange: #b65c15;
+      --leaf: #2d7658;
+      --danger: #b42318;
+      --shadow: 0 16px 42px rgba(31, 35, 40, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(180deg, rgba(255, 244, 230, 0.95), rgba(232, 244, 237, 0.55) 280px, rgba(246, 248, 251, 0) 520px),
+        #fbfcfd;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .app {
+      width: min(1480px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 24px 0 42px;
+    }
+
+    .topbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: end;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    h2,
+    h3 {
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      max-width: 850px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    .status-strip {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 10px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 650;
+      white-space: nowrap;
+    }
+
+    .shell {
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .nav,
+    .panel,
+    .card,
+    .flow,
+    .toolbar {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .nav {
+      position: sticky;
+      top: 16px;
+      padding: 10px;
+    }
+
+    .nav-title {
+      padding: 10px 10px 12px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .nav button {
+      width: 100%;
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border: 0;
+      border-radius: 8px;
+      padding: 0 12px;
+      background: transparent;
+      color: var(--ink);
+      text-align: left;
+      font-weight: 650;
+    }
+
+    .nav button.active {
+      background: #eef7f8;
+      color: var(--accent-strong);
+    }
+
+    .workspace {
+      min-width: 0;
+    }
+
+    .tool {
+      display: none;
+    }
+
+    .tool.active {
+      display: block;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .span-3 { grid-column: span 3; }
+    .span-4 { grid-column: span 4; }
+    .span-5 { grid-column: span 5; }
+    .span-6 { grid-column: span 6; }
+    .span-7 { grid-column: span 7; }
+    .span-8 { grid-column: span 8; }
+    .span-12 { grid-column: span 12; }
+
+    .panel {
+      padding: 16px;
+      min-width: 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-head p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .segmented,
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0 11px;
+      background: #fff;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      user-select: none;
+    }
+
+    .chip input {
+      accent-color: var(--accent);
+    }
+
+    .chip.selected,
+    .seg-btn.active {
+      border-color: var(--accent);
+      background: #eef7f8;
+      color: var(--accent-strong);
+    }
+
+    .seg-btn,
+    .btn {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0 13px;
+      background: #fff;
+      color: var(--ink);
+      font-weight: 650;
+      white-space: nowrap;
+    }
+
+    .btn.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn.ghost {
+      background: var(--soft);
+    }
+
+    .btn.danger {
+      color: var(--danger);
+      border-color: #f1b8b3;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label,
+    .mini-label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px 10px;
+      background: #fff;
+      color: var(--ink);
+      outline: 0;
+    }
+
+    .field textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .category {
+      border-top: 1px solid var(--line);
+      padding-top: 13px;
+      margin-top: 13px;
+    }
+
+    .category:first-child {
+      border-top: 0;
+      padding-top: 0;
+      margin-top: 0;
+    }
+
+    .category h3 {
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+
+    .flow {
+      padding: 18px;
+      min-height: 260px;
+      overflow: auto;
+    }
+
+    .flow-list {
+      display: grid;
+      justify-items: center;
+      gap: 8px;
+      min-width: 230px;
+    }
+
+    .node {
+      min-width: 150px;
+      max-width: 280px;
+      min-height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #bed4da;
+      border-radius: 8px;
+      padding: 8px 12px;
+      background: linear-gradient(180deg, #ffffff, #eef7f8);
+      font-weight: 750;
+      text-align: center;
+      line-height: 1.35;
+    }
+
+    .arrow {
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .timeline li {
+      display: grid;
+      grid-template-columns: 64px minmax(0, 1fr) auto;
+      gap: 10px;
+      align-items: center;
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px 10px;
+      background: #fff;
+    }
+
+    .time {
+      color: var(--accent-strong);
+      font-weight: 850;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .heat {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .result-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .card {
+      padding: 13px;
+      box-shadow: none;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 850;
+    }
+
+    .score {
+      min-width: 64px;
+      text-align: right;
+      color: var(--accent-strong);
+      font-weight: 850;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      min-height: 24px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 0 8px;
+      background: var(--soft);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .tag.good {
+      background: var(--green);
+      color: var(--leaf);
+    }
+
+    .tag.miss {
+      background: var(--warm);
+      color: var(--orange);
+    }
+
+    .template-grid,
+    .history-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .template-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .kpi {
+      min-height: 88px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      background: #fff;
+    }
+
+    .kpi strong {
+      display: block;
+      font-size: 25px;
+      margin-bottom: 4px;
+    }
+
+    .kpi span {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .empty {
+      min-height: 120px;
+      display: grid;
+      place-items: center;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      color: var(--muted);
+      text-align: center;
+      padding: 18px;
+      background: #fff;
+    }
+
+    .small {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 1120px) {
+      .shell {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        position: static;
+      }
+
+      .nav-buttons {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+      }
+
+      .span-3,
+      .span-4,
+      .span-5,
+      .span-6,
+      .span-7,
+      .span-8 {
+        grid-column: span 12;
+      }
+
+      .template-grid,
+      .history-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .app {
+        width: min(100% - 20px, 1480px);
+        padding-top: 14px;
+      }
+
+      .topbar,
+      .form-row,
+      .two-col,
+      .kpi-row {
+        grid-template-columns: 1fr;
+      }
+
+      .status-strip {
+        justify-content: flex-start;
+      }
+
+      .nav-buttons,
+      .template-grid,
+      .history-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline li {
+        grid-template-columns: 58px 1fr;
+      }
+
+      .heat {
+        grid-column: 2;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>Kitchen Intelligence Toolbox</h1>
+        <p class="subtitle">把每次蒸、烤、炒、煎、炖、烧、煮变成可复用的厨房数据：选择记录、自动总结、生成 Flow Chart、匹配冰箱库存，并把个人偏好沉淀到本地。</p>
+      </div>
+      <div class="status-strip">
+        <span class="pill" id="recipeCount">0 recipes</span>
+        <span class="pill" id="memoryCount">0 records</span>
+        <span class="pill">Local-first</span>
+      </div>
+    </header>
+
+    <section class="shell">
+      <aside class="nav" aria-label="Kitchen Toolbox">
+        <div class="nav-title">Kitchen Toolbox</div>
+        <div class="nav-buttons" id="navButtons">
+          <button class="active" data-tool="recorder">New Cooking Record</button>
+          <button data-tool="ingredients">Ingredient Selector</button>
+          <button data-tool="flow">Cooking Flow Generator</button>
+          <button data-tool="templates">Dish Templates</button>
+          <button data-tool="explorer">Ingredient Explorer</button>
+          <button data-tool="seafood">Seafood Timer</button>
+          <button data-tool="history">Cooking History</button>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <section class="tool active" id="tool-recorder">
+          <div class="grid">
+            <div class="panel span-7">
+              <div class="section-head">
+                <div>
+                  <h2>Structured Cooking Recorder</h2>
+                  <p>少写字，多选择。先选方式，系统会生成流程模板和时间轴。</p>
+                </div>
+                <button class="btn ghost" id="resetRecord">清空</button>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="dishName">菜名</label>
+                  <input id="dishName" placeholder="例如 番茄炒鸡蛋">
+                </div>
+                <div class="field">
+                  <label for="servings">份量</label>
+                  <select id="servings">
+                    <option>1人</option>
+                    <option selected>2人</option>
+                    <option>3-4人</option>
+                    <option>家庭聚餐</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="flowMode">Flow Chart 模式</label>
+                  <select id="flowMode">
+                    <option value="minimal" selected>极简版</option>
+                    <option value="timeline">时间轴版</option>
+                    <option value="chef">厨师版</option>
+                    <option value="heat">火候版</option>
+                    <option value="beginner">新手教学版</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="category">
+                <h3>Step 1：烹饪方式</h3>
+                <div class="segmented" id="methodChoices"></div>
+              </div>
+
+              <div class="category">
+                <h3>Step 2：主食材</h3>
+                <div id="ingredientChoices"></div>
+              </div>
+
+              <div class="category">
+                <h3>Step 3：葱姜蒜、香料、复合香料</h3>
+                <div id="aromaticChoices"></div>
+              </div>
+
+              <div class="category">
+                <h3>Step 4：油脂与油温</h3>
+                <div class="two-col">
+                  <div>
+                    <div class="mini-label">使用油</div>
+                    <div class="chip-grid" id="oilChoices"></div>
+                  </div>
+                  <div>
+                    <div class="mini-label">油温</div>
+                    <div class="chip-grid" id="oilTempChoices"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="category">
+                <h3>Step 5：调味系统</h3>
+                <div id="seasoningChoices"></div>
+              </div>
+
+              <div class="category">
+                <h3>Step 6：烹饪动作节点</h3>
+                <div class="chip-grid" id="actionChoices"></div>
+              </div>
+
+              <div class="category">
+                <h3>做完后的个人反馈</h3>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="rating">评分</label>
+                    <select id="rating">
+                      <option value="10">10/10</option>
+                      <option value="9" selected>9/10</option>
+                      <option value="8">8/10</option>
+                      <option value="7">7/10</option>
+                      <option value="6">6/10</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="improve">下次改进</label>
+                    <input id="improve" placeholder="少糖，多葱">
+                  </div>
+                  <div class="field">
+                    <label for="photoNote">照片备注</label>
+                    <input id="photoNote" placeholder="可记录文件名或口感">
+                  </div>
+                </div>
+                <button class="btn primary" id="saveRecord">保存到 Kitchen Memory</button>
+              </div>
+            </div>
+
+            <div class="span-5">
+              <div class="panel">
+                <div class="section-head">
+                  <div>
+                    <h2>Cooking Timeline Engine</h2>
+                    <p>根据方式和动作自动估算节点。</p>
+                  </div>
+                </div>
+                <ul class="timeline" id="timeline"></ul>
+              </div>
+              <div style="height:16px"></div>
+              <div class="panel">
+                <div class="section-head">
+                  <div>
+                    <h2>Flow Chart</h2>
+                    <p>默认极简，避免长篇说明。</p>
+                  </div>
+                </div>
+                <div class="flow">
+                  <div class="flow-list" id="flowChart"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool" id="tool-ingredients">
+          <div class="grid">
+            <div class="panel span-5">
+              <div class="section-head">
+                <div>
+                  <h2>Ingredient Selector</h2>
+                  <p>输入冰箱已有食材，推荐引擎只做本地扫描，不依赖每次调用 LLM。</p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="pantryInput">快速添加</label>
+                <input id="pantryInput" placeholder="输入后回车，例如 鸡蛋">
+              </div>
+              <div class="category">
+                <h3>常用库存</h3>
+                <div class="chip-grid" id="pantryChoices"></div>
+              </div>
+              <div class="category">
+                <h3>已选择</h3>
+                <div class="chip-grid" id="selectedPantry"></div>
+              </div>
+              <div class="category">
+                <h3>模式</h3>
+                <div class="segmented" id="recommendMode">
+                  <button class="seg-btn active" data-mode="single">做一道菜</button>
+                  <button class="seg-btn" data-mode="meal">做一顿饭</button>
+                  <button class="seg-btn" data-mode="fridge">清空冰箱模式</button>
+                </div>
+              </div>
+            </div>
+            <div class="panel span-7">
+              <div class="section-head">
+                <div>
+                  <h2>Top Recommendations</h2>
+                  <p>Score = 食材匹配 50% + 缺料惩罚 20% + 个人历史 20% + 时间 10%。</p>
+                </div>
+                <button class="btn ghost" id="clearPantry">清空库存</button>
+              </div>
+              <div class="result-list" id="recommendations"></div>
+            </div>
+            <div class="panel span-12">
+              <div class="section-head">
+                <div>
+                  <h2>Meal Combination Generator</h2>
+                  <p>组合时考虑食材复用、味型平衡、营养和时间。</p>
+                </div>
+              </div>
+              <div class="result-list" id="mealCombos"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool" id="tool-flow">
+          <div class="grid">
+            <div class="panel span-4">
+              <div class="section-head">
+                <div>
+                  <h2>Cooking Flow Generator</h2>
+                  <p>选择模板或烹饪方式，立即生成简洁流程。</p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="flowTemplateSelect">模板</label>
+                <select id="flowTemplateSelect"></select>
+              </div>
+              <div class="category">
+                <h3>模式</h3>
+                <div class="chip-grid" id="standaloneFlowModes"></div>
+              </div>
+              <div class="category">
+                <h3>Mermaid</h3>
+                <textarea id="mermaidText" readonly></textarea>
+              </div>
+            </div>
+            <div class="panel span-8">
+              <div class="flow">
+                <div class="flow-list" id="standaloneFlow"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool" id="tool-templates">
+          <div class="panel">
+            <div class="section-head">
+              <div>
+                <h2>家庭菜模板库</h2>
+                <p>预置家常菜、江浙、川菜、粤菜、海鲜、汤羹、西餐和烘焙结构化模板。</p>
+              </div>
+            </div>
+            <div class="template-grid" id="templateGrid"></div>
+          </div>
+        </section>
+
+        <section class="tool" id="tool-explorer">
+          <div class="grid">
+            <div class="panel span-4">
+              <div class="section-head">
+                <div>
+                  <h2>Ingredient Explorer</h2>
+                  <p>Recipe Graph Database 的本地视图。</p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="ingredientSearch">食材</label>
+                <input id="ingredientSearch" placeholder="例如 鸡蛋、黄鱼、豆腐">
+              </div>
+              <div class="category">
+                <h3>食材图谱</h3>
+                <div class="chip-grid" id="graphIngredientChoices"></div>
+              </div>
+            </div>
+            <div class="panel span-8">
+              <div id="ingredientGraph"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool" id="tool-seafood">
+          <div class="grid">
+            <div class="panel span-4">
+              <div class="section-head">
+                <div>
+                  <h2>Seafood Timer</h2>
+                  <p>根据种类、重量和方法估算蒸、煎、烧制时间。</p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="seafoodType">种类</label>
+                <select id="seafoodType">
+                  <option>黄鱼</option>
+                  <option>带鱼</option>
+                  <option>鲈鱼</option>
+                  <option>虾</option>
+                  <option>螃蟹</option>
+                  <option>贝类</option>
+                  <option>海螺</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="seafoodWeight">重量 g</label>
+                <input id="seafoodWeight" type="number" value="600" min="50" step="50">
+              </div>
+              <div class="field">
+                <label for="seafoodMethod">方法</label>
+                <select id="seafoodMethod">
+                  <option>蒸</option>
+                  <option>煎</option>
+                  <option>红烧</option>
+                  <option>煮</option>
+                </select>
+              </div>
+            </div>
+            <div class="panel span-8">
+              <div id="seafoodResult"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool" id="tool-history">
+          <div class="panel">
+            <div class="section-head">
+              <div>
+                <h2>Kitchen Memory</h2>
+                <p>本地保存：Recipe、Cooking Method、Ingredients、Oil、Aromatics、Seasoning、Actions、Timeline、Flow Chart、Evaluation、Improvement Notes。</p>
+              </div>
+              <button class="btn danger" id="clearHistory">清空历史</button>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi"><strong id="kpiRecords">0</strong><span>烹饪记录</span></div>
+              <div class="kpi"><strong id="kpiAvg">0</strong><span>平均评分</span></div>
+              <div class="kpi"><strong id="kpiTopMethod">-</strong><span>最常用方式</span></div>
+              <div class="kpi"><strong id="kpiTopIngredient">-</strong><span>高频食材</span></div>
+            </div>
+            <div class="history-grid" id="historyGrid"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const cookingMethods = {
+      "炒": ["准备", "热锅", "放油", "加入香料", "加入主料", "调味", "出锅"],
+      "煎": ["准备", "擦干", "热锅", "放油", "下锅煎", "翻面", "调味", "出锅"],
+      "炸": ["准备", "腌制", "裹粉", "热油", "油炸", "复炸", "沥油"],
+      "蒸": ["准备", "调底味", "上锅", "蒸制", "焖2分钟", "淋油", "出锅"],
+      "烤": ["准备", "腌制", "预热", "入炉", "翻面", "上色", "静置"],
+      "红烧": ["准备", "焯水", "炒糖色", "煸炒主料", "加入香料", "加汤烧制", "收汁"],
+      "炖": ["准备", "焯水", "加汤", "加入香料", "小火炖", "调味", "出锅"],
+      "煮": ["准备", "烧水", "加入主料", "调味", "煮熟", "出锅"],
+      "凉拌": ["准备", "处理食材", "调汁", "混合", "静置", "装盘"],
+      "腌制": ["准备", "擦干", "加盐", "加香料", "冷藏腌制", "复查"]
+    };
+
+    const ingredientGroups = {
+      "肉类": ["猪肉", "五花肉", "排骨", "里脊", "肉末", "牛肉", "牛腩", "牛肉片", "鸡肉", "鸡腿", "鸡翅", "鸡胸", "羊肉"],
+      "水产": ["黄鱼", "带鱼", "鲈鱼", "虾", "螃蟹", "贝类", "海螺"],
+      "蛋奶豆制品": ["鸡蛋", "鸭蛋", "豆腐", "豆皮", "牛奶", "奶油"],
+      "蔬菜": ["番茄", "青椒", "茄子", "土豆", "白菜", "菠菜", "西兰花", "洋葱"]
+    };
+
+    const aromaticGroups = {
+      "芳香基础": ["葱", "姜", "蒜", "洋葱", "香菜", "小葱"],
+      "香料系统": ["八角", "桂皮", "香叶", "花椒", "干辣椒", "小茴香", "孜然", "白胡椒", "黑胡椒"],
+      "中式复合香料": ["十三香", "五香粉", "豆瓣酱", "火锅底料", "腐乳", "甜面酱"]
+    };
+
+    const seasoningGroups = {
+      "基础调味": ["盐", "糖", "白糖", "冰糖", "味精", "鸡精"],
+      "液体调味": ["生抽", "老抽", "陈醋", "米醋", "料酒", "黄酒", "蚝油"],
+      "辣味": ["小米椒", "辣椒油", "辣椒酱", "豆瓣酱"],
+      "西式调味": ["黄油", "奶油", "芝士", "黑胡椒酱", "番茄酱"]
+    };
+
+    const oils = ["花生油", "菜籽油", "玉米油", "橄榄油", "猪油", "黄油", "芝麻油"];
+    const oilTemps = ["冷油", "三成热", "五成热", "七成热", "高温爆香"];
+
+    const actionLibrary = {
+      "焯水": { time: 300, heat: "大火", note: "去腥去血沫" },
+      "油炸": { time: 240, heat: "中高火", note: "定型后再翻动" },
+      "煸炒": { time: 120, heat: "中火", note: "逼出香气和油脂" },
+      "爆香": { time: 30, heat: "中火", note: "20-40秒，别炒糊" },
+      "翻炒": { time: 180, heat: "大火", note: "快速均匀受热" },
+      "煎至金黄": { time: 240, heat: "中火", note: "表面干燥更易上色" },
+      "加水": { time: 20, heat: "大火", note: "没过或半没过主料" },
+      "小火炖": { time: 2700, heat: "小火", note: "保持微沸" },
+      "大火收汁": { time: 300, heat: "大火", note: "不断观察浓稠度" },
+      "勾芡": { time: 45, heat: "中火", note: "薄芡少量多次" },
+      "淋油": { time: 20, heat: "热油", note: "激发香气" },
+      "摆盘": { time: 60, heat: "离火", note: "整理形态" }
+    };
+
+    const recipes = [
+      {
+        name: "番茄炒鸡蛋",
+        category: ["家常菜", "炒"],
+        essential: ["番茄", "鸡蛋"],
+        important: ["葱"],
+        substitutes: { "葱": ["洋葱", "韭菜", "蒜苗"] },
+        seasoning: ["盐", "糖"],
+        oil: ["食用油"],
+        method: ["炒"],
+        time: 10,
+        difficulty: "easy",
+        flavor: ["酸甜", "鲜"],
+        flow: ["备料", "炒蛋", "炒番茄", "混合", "调味", "出锅"]
+      },
+      {
+        name: "红烧排骨",
+        category: ["家常菜", "红烧"],
+        essential: ["排骨"],
+        important: ["姜", "葱", "八角", "冰糖"],
+        substitutes: { "冰糖": ["白糖"], "八角": ["五香粉"] },
+        seasoning: ["生抽", "老抽", "料酒", "盐"],
+        oil: ["食用油"],
+        method: ["红烧"],
+        time: 65,
+        difficulty: "medium",
+        flavor: ["咸鲜", "酱香"],
+        flow: ["焯水", "炒糖色", "煸炒排骨", "加入香料", "炖煮", "收汁"]
+      },
+      {
+        name: "家烧黄鱼",
+        category: ["江浙菜", "海鲜", "红烧"],
+        essential: ["黄鱼"],
+        important: ["葱", "姜", "蒜"],
+        substitutes: { "黄鱼": ["鲈鱼", "带鱼"] },
+        seasoning: ["生抽", "料酒", "糖", "盐"],
+        oil: ["食用油"],
+        method: ["煎", "红烧"],
+        time: 22,
+        difficulty: "medium",
+        flavor: ["鲜", "咸鲜"],
+        flow: ["处理鱼", "擦干", "煎鱼", "葱姜爆香", "加汤烧制", "收汁"]
+      },
+      {
+        name: "青椒炒肉",
+        category: ["家常菜", "炒"],
+        essential: ["青椒", "猪肉"],
+        important: ["蒜", "生抽"],
+        substitutes: { "猪肉": ["里脊", "肉末", "牛肉片"] },
+        seasoning: ["盐", "生抽", "料酒"],
+        oil: ["食用油"],
+        method: ["炒"],
+        time: 12,
+        difficulty: "easy",
+        flavor: ["咸鲜", "清香"],
+        flow: ["切肉", "滑炒肉", "炒青椒", "混合", "调味", "出锅"]
+      },
+      {
+        name: "家常豆腐",
+        category: ["家常菜", "煎", "烧"],
+        essential: ["豆腐"],
+        important: ["青椒", "豆瓣酱", "蒜"],
+        substitutes: { "青椒": ["小米椒"], "豆瓣酱": ["生抽"] },
+        seasoning: ["生抽", "盐", "糖"],
+        oil: ["食用油"],
+        method: ["煎", "红烧"],
+        time: 18,
+        difficulty: "easy",
+        flavor: ["咸鲜", "微辣"],
+        flow: ["切豆腐", "煎豆腐", "炒料", "烧入味", "收汁"]
+      },
+      {
+        name: "麻婆豆腐",
+        category: ["川菜", "烧"],
+        essential: ["豆腐", "肉末"],
+        important: ["豆瓣酱", "花椒", "蒜"],
+        substitutes: { "肉末": ["猪肉"], "花椒": ["花椒粉"] },
+        seasoning: ["生抽", "盐", "辣椒油"],
+        oil: ["菜籽油"],
+        method: ["红烧"],
+        time: 18,
+        difficulty: "medium",
+        flavor: ["麻辣", "咸鲜"],
+        flow: ["焯豆腐", "炒肉末", "炒豆瓣", "烧豆腐", "勾芡", "撒花椒"]
+      },
+      {
+        name: "紫菜蛋汤",
+        category: ["汤羹", "煮"],
+        essential: ["鸡蛋"],
+        important: ["小葱"],
+        substitutes: { "小葱": ["葱", "香菜"] },
+        seasoning: ["盐", "鸡精", "芝麻油"],
+        oil: ["芝麻油"],
+        method: ["煮"],
+        time: 8,
+        difficulty: "easy",
+        flavor: ["清鲜"],
+        flow: ["烧水", "调味", "淋蛋液", "关火", "点香油"]
+      },
+      {
+        name: "肉末蒸蛋",
+        category: ["家常菜", "蒸"],
+        essential: ["鸡蛋", "肉末"],
+        important: ["小葱"],
+        substitutes: { "肉末": ["猪肉"] },
+        seasoning: ["盐", "生抽", "芝麻油"],
+        oil: ["芝麻油"],
+        method: ["蒸"],
+        time: 16,
+        difficulty: "easy",
+        flavor: ["嫩滑", "咸鲜"],
+        flow: ["打蛋", "过滤", "蒸蛋", "炒肉末", "浇汁"]
+      },
+      {
+        name: "清蒸鲈鱼",
+        category: ["粤菜", "海鲜", "蒸"],
+        essential: ["鲈鱼"],
+        important: ["葱", "姜"],
+        substitutes: { "鲈鱼": ["黄鱼"] },
+        seasoning: ["生抽", "料酒"],
+        oil: ["食用油"],
+        method: ["蒸"],
+        time: 15,
+        difficulty: "medium",
+        flavor: ["鲜", "清淡"],
+        flow: ["处理鱼", "腌底味", "蒸鱼", "倒汁", "铺葱姜", "淋热油"]
+      },
+      {
+        name: "番茄豆腐煲",
+        category: ["家常菜", "炖"],
+        essential: ["番茄", "豆腐"],
+        important: ["葱", "蒜"],
+        substitutes: { "葱": ["洋葱"] },
+        seasoning: ["盐", "生抽", "糖"],
+        oil: ["食用油"],
+        method: ["炖"],
+        time: 20,
+        difficulty: "easy",
+        flavor: ["酸甜", "清鲜"],
+        flow: ["炒番茄", "加汤", "下豆腐", "小炖", "调味"]
+      },
+      {
+        name: "黑椒牛肉意面",
+        category: ["Pasta", "西餐"],
+        essential: ["牛肉片"],
+        important: ["洋葱", "黑胡椒"],
+        substitutes: { "牛肉片": ["牛肉"], "黑胡椒": ["黑胡椒酱"] },
+        seasoning: ["盐", "黑胡椒酱", "黄油"],
+        oil: ["橄榄油", "黄油"],
+        method: ["炒", "煮"],
+        time: 25,
+        difficulty: "medium",
+        flavor: ["黑椒", "奶香"],
+        flow: ["煮面", "炒牛肉", "炒洋葱", "混合", "调味"]
+      },
+      {
+        name: "蒜香西兰花",
+        category: ["家常菜", "炒"],
+        essential: ["西兰花"],
+        important: ["蒜"],
+        substitutes: { "西兰花": ["菠菜", "白菜"] },
+        seasoning: ["盐", "蚝油"],
+        oil: ["食用油"],
+        method: ["炒"],
+        time: 10,
+        difficulty: "easy",
+        flavor: ["清香", "咸鲜"],
+        flow: ["焯水", "爆香蒜", "翻炒", "调味", "出锅"]
+      }
+    ];
+
+    const state = {
+      record: {
+        method: "炒",
+        ingredients: new Set(["番茄", "鸡蛋"]),
+        aromatics: new Set(["葱"]),
+        oils: new Set(["花生油"]),
+        oilTemp: new Set(["五成热"]),
+        seasoning: new Set(["盐", "糖"]),
+        actions: new Set(["爆香", "翻炒"])
+      },
+      pantry: new Set(["鸡蛋", "番茄", "豆腐", "青椒", "猪肉"]),
+      recommendationMode: "single",
+      standaloneFlowMode: "minimal",
+      selectedGraphIngredient: "鸡蛋",
+      history: JSON.parse(localStorage.getItem("kitchenMemory") || "[]")
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function secondsToClock(seconds) {
+      const m = Math.floor(seconds / 60).toString().padStart(2, "0");
+      const s = Math.floor(seconds % 60).toString().padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function normalizeOil(oil) {
+      return oil === "食用油" ? ["花生油", "菜籽油", "玉米油"] : [oil];
+    }
+
+    function buildChip(label, selected, onChange) {
+      const chip = document.createElement("label");
+      chip.className = `chip${selected ? " selected" : ""}`;
+      const input = document.createElement("input");
+      input.type = "checkbox";
+      input.checked = selected;
+      input.addEventListener("change", () => onChange(input.checked));
+      chip.append(input, document.createTextNode(label));
+      return chip;
+    }
+
+    function renderGroupedChoices(target, groups, selectedSet, callback) {
+      target.innerHTML = "";
+      Object.entries(groups).forEach(([group, items]) => {
+        const block = document.createElement("div");
+        block.className = "category";
+        const title = document.createElement("h3");
+        title.textContent = group;
+        const chips = document.createElement("div");
+        chips.className = "chip-grid";
+        items.forEach((item) => {
+          chips.appendChild(buildChip(item, selectedSet.has(item), (checked) => {
+            checked ? selectedSet.add(item) : selectedSet.delete(item);
+            callback();
+          }));
+        });
+        block.append(title, chips);
+        target.appendChild(block);
+      });
+    }
+
+    function renderMethodChoices() {
+      const target = $("methodChoices");
+      target.innerHTML = "";
+      Object.keys(cookingMethods).forEach((method) => {
+        const btn = document.createElement("button");
+        btn.className = `seg-btn${state.record.method === method ? " active" : ""}`;
+        btn.textContent = method;
+        btn.addEventListener("click", () => {
+          state.record.method = method;
+          renderAll();
+        });
+        target.appendChild(btn);
+      });
+    }
+
+    function renderFlatChoices(target, items, selectedSet, callback) {
+      target.innerHTML = "";
+      items.forEach((item) => {
+        target.appendChild(buildChip(item, selectedSet.has(item), (checked) => {
+          checked ? selectedSet.add(item) : selectedSet.delete(item);
+          callback();
+        }));
+      });
+    }
+
+    function getActiveRecipe() {
+      const name = $("dishName").value.trim();
+      return recipes.find((recipe) => recipe.name === name);
+    }
+
+    function getFlowNodes(mode = $("flowMode").value) {
+      const matched = getActiveRecipe();
+      const base = matched ? matched.flow : cookingMethods[state.record.method];
+      if (mode === "minimal") return base;
+      if (mode === "timeline") {
+        return buildTimeline().map((item) => `${secondsToClock(item.at)} ${item.name}`);
+      }
+      if (mode === "chef") {
+        return base.map((node) => {
+          if (node.includes("爆香")) return `${node}：闻香不焦`;
+          if (node.includes("收汁")) return `${node}：挂勺发亮`;
+          if (node.includes("煎")) return `${node}：先定型再翻`;
+          return node;
+        });
+      }
+      if (mode === "heat") {
+        return buildTimeline().map((item) => `${item.name}｜${item.heat || "中火"}`);
+      }
+      return base.map((node, index) => `${index + 1}. ${node}`);
+    }
+
+    function buildTimeline() {
+      const methodBase = {
+        "准备": { time: 120, heat: "离火" },
+        "热锅": { time: 60, heat: "中火" },
+        "放油": { time: 20, heat: [...state.record.oilTemp][0] || "五成热" },
+        "加入香料": { time: 40, heat: "中火" },
+        "加入主料": { time: 240, heat: "大火" },
+        "调味": { time: 60, heat: "中火" },
+        "出锅": { time: 30, heat: "离火" },
+        "焯水": { time: 300, heat: "大火" },
+        "炒糖色": { time: 180, heat: "小火" },
+        "煸炒主料": { time: 240, heat: "中火" },
+        "加入香料": { time: 60, heat: "中火" },
+        "加汤烧制": { time: 1200, heat: "小火" },
+        "收汁": { time: 300, heat: "大火" },
+        "蒸制": { time: 720, heat: "大火转中火" },
+        "小火炖": { time: 2700, heat: "小火" }
+      };
+      const nodes = getActiveRecipe() ? getActiveRecipe().flow : cookingMethods[state.record.method];
+      const actions = [...state.record.actions];
+      const expanded = nodes.map((node) => {
+        const action = actionLibrary[node] || methodBase[node] || {};
+        return { name: node, seconds: action.time || 90, heat: action.heat || "中火" };
+      });
+      actions.forEach((name) => {
+        if (!expanded.some((item) => item.name.includes(name))) {
+          const action = actionLibrary[name];
+          expanded.splice(Math.min(3, expanded.length), 0, { name, seconds: action.time, heat: action.heat });
+        }
+      });
+      let cursor = 0;
+      return expanded.map((item) => {
+        const row = { ...item, at: cursor };
+        cursor += item.seconds;
+        return row;
+      });
+    }
+
+    function renderTimeline() {
+      const target = $("timeline");
+      target.innerHTML = "";
+      buildTimeline().forEach((item) => {
+        const li = document.createElement("li");
+        li.innerHTML = `<span class="time">${secondsToClock(item.at)}</span><strong>${item.name}</strong><span class="heat">${item.heat}</span>`;
+        target.appendChild(li);
+      });
+    }
+
+    function renderFlow(target, nodes) {
+      target.innerHTML = "";
+      nodes.forEach((node, index) => {
+        const box = document.createElement("div");
+        box.className = "node";
+        box.textContent = `[${node}]`;
+        target.appendChild(box);
+        if (index < nodes.length - 1) {
+          const arrow = document.createElement("div");
+          arrow.className = "arrow";
+          arrow.textContent = "↓";
+          target.appendChild(arrow);
+        }
+      });
+    }
+
+    function getHistoryPreference(recipe) {
+      const hits = state.history.filter((item) => item.name === recipe.name);
+      if (!hits.length) return 0;
+      const avg = hits.reduce((sum, item) => sum + Number(item.rating || 8), 0) / hits.length;
+      return Math.min(20, Math.round((avg / 10) * 14 + hits.length * 2));
+    }
+
+    function scoreRecipe(recipe, pantryItems) {
+      const pantry = new Set(pantryItems);
+      const essentialHit = recipe.essential.filter((item) => pantry.has(item) || (recipe.substitutes[item] || []).some((sub) => pantry.has(sub)));
+      const importantHit = recipe.important.filter((item) => pantry.has(item) || (recipe.substitutes[item] || []).some((sub) => pantry.has(sub)));
+      const missingEssential = recipe.essential.filter((item) => !essentialHit.includes(item));
+      const missingImportant = recipe.important.filter((item) => !importantHit.includes(item));
+      const ingredientMatch = ((essentialHit.length * 2 + importantHit.length) / Math.max(1, recipe.essential.length * 2 + recipe.important.length)) * 50;
+      const missingPenalty = Math.max(0, 20 - missingEssential.length * 12 - missingImportant.length * 3);
+      const historyPreference = getHistoryPreference(recipe);
+      const timeMatch = recipe.time <= 20 ? 10 : recipe.time <= 45 ? 7 : 4;
+      const score = Math.max(0, Math.min(100, Math.round(ingredientMatch + missingPenalty + historyPreference + timeMatch)));
+      return { score, essentialHit, importantHit, missingEssential, missingImportant };
+    }
+
+    function renderRecommendations() {
+      const target = $("recommendations");
+      const pantry = [...state.pantry];
+      const ranked = recipes
+        .map((recipe) => ({ recipe, match: scoreRecipe(recipe, pantry) }))
+        .sort((a, b) => b.match.score - a.match.score)
+        .slice(0, 10);
+      target.innerHTML = "";
+      ranked.forEach(({ recipe, match }, index) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        const rank = ["1", "2", "3"][index] || String(index + 1);
+        const existing = [...match.essentialHit, ...match.importantHit];
+        const missing = [...match.missingEssential, ...match.missingImportant];
+        card.innerHTML = `
+          <div class="card-head">
+            <div>
+              <div class="card-title">${rank}. ${recipe.name}</div>
+              <div class="meta">${recipe.category.join(" / ")} · ${recipe.time}min · ${recipe.difficulty}</div>
+            </div>
+            <div class="score">${match.score}%</div>
+          </div>
+          <div class="tags">
+            ${existing.map((item) => `<span class="tag good">✓ ${item}</span>`).join("")}
+            ${missing.map((item) => `<span class="tag miss">缺 ${item}</span>`).join("")}
+          </div>
+        `;
+        target.appendChild(card);
+      });
+    }
+
+    function generateMealCombos() {
+      const ranked = recipes
+        .map((recipe) => ({ recipe, match: scoreRecipe(recipe, [...state.pantry]) }))
+        .filter((item) => item.match.score >= 45)
+        .sort((a, b) => b.match.score - a.match.score);
+      const mains = ranked.filter((item) => !item.recipe.category.includes("汤羹"));
+      const soups = ranked.filter((item) => item.recipe.category.includes("汤羹"));
+      const comboA = [...mains.slice(0, 3), soups[0] || ranked[3]].filter(Boolean);
+      const flavorSeen = new Set();
+      const comboB = [];
+      ranked.forEach((item) => {
+        const key = item.recipe.flavor[0];
+        if (!flavorSeen.has(key) && comboB.length < 4) {
+          comboB.push(item);
+          flavorSeen.add(key);
+        }
+      });
+      return [comboA, comboB].filter((combo) => combo.length);
+    }
+
+    function renderMealCombos() {
+      const target = $("mealCombos");
+      target.innerHTML = "";
+      generateMealCombos().forEach((combo, index) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        const names = combo.map((item) => item.recipe.name).join(" + ");
+        const minutes = Math.max(...combo.map((item) => item.recipe.time));
+        const flavors = [...new Set(combo.flatMap((item) => item.recipe.flavor))].slice(0, 5).join(" / ");
+        card.innerHTML = `
+          <div class="card-head">
+            <div>
+              <div class="card-title">方案${index === 0 ? "A" : "B"}</div>
+              <div class="meta">${names}</div>
+            </div>
+            <div class="score">${minutes}min</div>
+          </div>
+          <div class="tags">
+            <span class="tag good">食材复用</span>
+            <span class="tag">${flavors}</span>
+            <span class="tag">3菜1汤候选</span>
+          </div>
+        `;
+        target.appendChild(card);
+      });
+    }
+
+    function renderPantry() {
+      const common = [...new Set(Object.values(ingredientGroups).flat().concat(Object.values(aromaticGroups).flat()).concat(Object.values(seasoningGroups).flat()))].slice(0, 80);
+      renderFlatChoices($("pantryChoices"), common, state.pantry, () => {
+        renderPantry();
+        renderRecommendations();
+        renderMealCombos();
+      });
+      $("selectedPantry").innerHTML = "";
+      [...state.pantry].forEach((item) => {
+        const button = document.createElement("button");
+        button.className = "chip selected";
+        button.textContent = `${item} ×`;
+        button.addEventListener("click", () => {
+          state.pantry.delete(item);
+          renderPantry();
+          renderRecommendations();
+          renderMealCombos();
+        });
+        $("selectedPantry").appendChild(button);
+      });
+      if (!state.pantry.size) $("selectedPantry").innerHTML = `<div class="empty">还没有选择库存食材</div>`;
+    }
+
+    function renderTemplates() {
+      const target = $("templateGrid");
+      target.innerHTML = "";
+      recipes.forEach((recipe) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="card-head">
+            <div>
+              <div class="card-title">${recipe.name}</div>
+              <div class="meta">${recipe.category.join(" / ")} · ${recipe.time}min · ${recipe.difficulty}</div>
+            </div>
+          </div>
+          <div class="tags">
+            ${recipe.essential.map((item) => `<span class="tag good">核心 ${item}</span>`).join("")}
+            ${recipe.important.slice(0, 4).map((item) => `<span class="tag">辅助 ${item}</span>`).join("")}
+          </div>
+          <div class="template-actions">
+            <button class="btn primary" data-load="${recipe.name}">载入记录器</button>
+            <button class="btn ghost" data-flow="${recipe.name}">看流程</button>
+          </div>
+        `;
+        target.appendChild(card);
+      });
+      target.querySelectorAll("[data-load]").forEach((button) => {
+        button.addEventListener("click", () => loadRecipe(button.dataset.load, true));
+      });
+      target.querySelectorAll("[data-flow]").forEach((button) => {
+        button.addEventListener("click", () => {
+          $("flowTemplateSelect").value = button.dataset.flow;
+          switchTool("flow");
+          renderStandaloneFlow();
+        });
+      });
+    }
+
+    function loadRecipe(name, goRecorder = false) {
+      const recipe = recipes.find((item) => item.name === name);
+      if (!recipe) return;
+      $("dishName").value = recipe.name;
+      state.record.method = recipe.method[0];
+      state.record.ingredients = new Set(recipe.essential);
+      state.record.aromatics = new Set(recipe.important.filter((item) => Object.values(aromaticGroups).flat().includes(item)));
+      state.record.seasoning = new Set(recipe.seasoning);
+      state.record.oils = new Set(normalizeOil(recipe.oil[0]).slice(0, 1));
+      state.record.actions = new Set(recipe.flow.filter((node) => actionLibrary[node]));
+      if (goRecorder) switchTool("recorder");
+      renderAll();
+    }
+
+    function renderStandaloneFlow() {
+      const recipe = recipes.find((item) => item.name === $("flowTemplateSelect").value) || recipes[0];
+      const mode = state.standaloneFlowMode;
+      let nodes = recipe.flow;
+      if (mode === "timeline") nodes = recipe.flow.map((node, index) => `${secondsToClock(index * 90)} ${node}`);
+      if (mode === "chef") nodes = recipe.flow.map((node) => `${node} · ${recipe.flavor[0]}`);
+      if (mode === "heat") nodes = recipe.flow.map((node, index) => `${node}｜${index < 2 ? "中火" : "视状态"}`);
+      if (mode === "beginner") nodes = recipe.flow.map((node, index) => `${index + 1}. ${node}`);
+      renderFlow($("standaloneFlow"), nodes);
+      $("mermaidText").value = `flowchart TD\n${recipe.flow.map((node, index) => `  A${index}[${node}]${index < recipe.flow.length - 1 ? ` --> A${index + 1}` : ""}`).join("\n")}`;
+    }
+
+    function renderFlowControls() {
+      $("flowTemplateSelect").innerHTML = recipes.map((recipe) => `<option>${recipe.name}</option>`).join("");
+      $("standaloneFlowModes").innerHTML = "";
+      [
+        ["minimal", "极简版"],
+        ["timeline", "时间轴版"],
+        ["chef", "厨师版"],
+        ["heat", "火候版"],
+        ["beginner", "新手教学版"]
+      ].forEach(([mode, label]) => {
+        const button = document.createElement("button");
+        button.className = `seg-btn${state.standaloneFlowMode === mode ? " active" : ""}`;
+        button.textContent = label;
+        button.addEventListener("click", () => {
+          state.standaloneFlowMode = mode;
+          renderFlowControls();
+          renderStandaloneFlow();
+        });
+        $("standaloneFlowModes").appendChild(button);
+      });
+      $("flowTemplateSelect").addEventListener("change", renderStandaloneFlow);
+    }
+
+    function renderGraphChoices() {
+      const all = [...new Set(recipes.flatMap((recipe) => recipe.essential.concat(recipe.important)))].sort((a, b) => a.localeCompare(b, "zh-CN"));
+      renderFlatChoices($("graphIngredientChoices"), all, new Set([state.selectedGraphIngredient]), () => {});
+      $("graphIngredientChoices").querySelectorAll("input").forEach((input) => {
+        input.type = "radio";
+        input.name = "graphIngredient";
+        input.addEventListener("change", () => {
+          state.selectedGraphIngredient = input.parentElement.textContent.trim();
+          renderIngredientGraph();
+          renderGraphChoices();
+        });
+      });
+    }
+
+    function renderIngredientGraph() {
+      const query = $("ingredientSearch").value.trim() || state.selectedGraphIngredient;
+      const related = recipes.filter((recipe) => recipe.essential.includes(query) || recipe.important.includes(query) || Object.values(recipe.substitutes).flat().includes(query));
+      const methods = [...new Set(related.flatMap((recipe) => recipe.method))];
+      const flavors = [...new Set(related.flatMap((recipe) => recipe.flavor))];
+      const compatible = [...new Set(related.flatMap((recipe) => recipe.essential.concat(recipe.important)).filter((item) => item !== query))].slice(0, 12);
+      $("ingredientGraph").innerHTML = related.length ? `
+        <div class="kpi-row">
+          <div class="kpi"><strong>${query}</strong><span>Ingredient</span></div>
+          <div class="kpi"><strong>${related.length}</strong><span>连接菜谱</span></div>
+          <div class="kpi"><strong>${methods.join(" / ") || "-"}</strong><span>适合方式</span></div>
+          <div class="kpi"><strong>${flavors.slice(0, 2).join(" / ") || "-"}</strong><span>味型</span></div>
+        </div>
+        <div class="two-col">
+          <div class="card"><div class="card-title">Recipe</div><div class="tags">${related.map((recipe) => `<span class="tag good">${recipe.name}</span>`).join("")}</div></div>
+          <div class="card"><div class="card-title">Compatible Ingredients</div><div class="tags">${compatible.map((item) => `<span class="tag">${item}</span>`).join("")}</div></div>
+        </div>
+        <div style="height:12px"></div>
+        <div class="card"><div class="card-title">Knowledge Note</div><div class="meta">${query === "鸡蛋" ? "鸡蛋适合炒、蒸、煮；不适合长时间炖煮，容易老化和出蜂窝。" : "此处会随着个人记录增长，沉淀适配方式、替代材料和失败经验。"}</div></div>
+      ` : `<div class="empty">没有找到 ${query} 的图谱连接</div>`;
+    }
+
+    function renderSeafood() {
+      const type = $("seafoodType").value;
+      const weight = Number($("seafoodWeight").value || 600);
+      const method = $("seafoodMethod").value;
+      const base = {
+        "黄鱼": { steam: 12, pan: 8, braise: 14, boil: 8 },
+        "带鱼": { steam: 10, pan: 7, braise: 12, boil: 7 },
+        "鲈鱼": { steam: 11, pan: 9, braise: 14, boil: 8 },
+        "虾": { steam: 5, pan: 4, braise: 6, boil: 3 },
+        "螃蟹": { steam: 15, pan: 10, braise: 14, boil: 12 },
+        "贝类": { steam: 6, pan: 5, braise: 7, boil: 4 },
+        "海螺": { steam: 10, pan: 8, braise: 12, boil: 8 }
+      };
+      const key = { "蒸": "steam", "煎": "pan", "红烧": "braise", "煮": "boil" }[method];
+      const factor = Math.max(0.7, Math.min(1.7, weight / 600));
+      const low = Math.round(base[type][key] * factor);
+      const high = low + (method === "蒸" ? 2 : 3);
+      $("seafoodResult").innerHTML = `
+        <div class="kpi-row">
+          <div class="kpi"><strong>${type}</strong><span>种类</span></div>
+          <div class="kpi"><strong>${weight}g</strong><span>重量</span></div>
+          <div class="kpi"><strong>${method}</strong><span>方法</span></div>
+          <div class="kpi"><strong>${low}-${high}分</strong><span>建议时间</span></div>
+        </div>
+        <div class="flow"><div class="flow-list">
+          <div class="node">[处理]</div><div class="arrow">↓</div>
+          <div class="node">[擦干/控水]</div><div class="arrow">↓</div>
+          <div class="node">[${method} ${low}-${high}分钟]</div><div class="arrow">↓</div>
+          <div class="node">[观察熟度]</div><div class="arrow">↓</div>
+          <div class="node">[出锅]</div>
+        </div></div>
+      `;
+    }
+
+    function saveRecord() {
+      const name = $("dishName").value.trim() || `${[...state.record.ingredients].slice(0, 2).join("")}${state.record.method}`;
+      const record = {
+        id: Date.now(),
+        date: new Date().toLocaleString("zh-CN"),
+        name,
+        servings: $("servings").value,
+        method: state.record.method,
+        ingredients: [...state.record.ingredients],
+        oil: [...state.record.oils],
+        oilTemp: [...state.record.oilTemp],
+        aromatics: [...state.record.aromatics],
+        seasoning: [...state.record.seasoning],
+        actions: [...state.record.actions],
+        timeline: buildTimeline(),
+        flowChart: getFlowNodes("minimal"),
+        rating: $("rating").value,
+        photos: $("photoNote").value.trim(),
+        improvement: $("improve").value.trim()
+      };
+      state.history.unshift(record);
+      localStorage.setItem("kitchenMemory", JSON.stringify(state.history));
+      renderHistory();
+      renderStats();
+      switchTool("history");
+    }
+
+    function renderHistory() {
+      const target = $("historyGrid");
+      target.innerHTML = "";
+      if (!state.history.length) {
+        target.innerHTML = `<div class="empty">还没有 Kitchen Memory。完成一次记录后会出现在这里。</div>`;
+        return;
+      }
+      state.history.forEach((item) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="card-head">
+            <div>
+              <div class="card-title">${item.name}</div>
+              <div class="meta">${item.date} · ${item.method} · ${item.servings}</div>
+            </div>
+            <div class="score">${item.rating}/10</div>
+          </div>
+          <div class="tags">
+            ${item.ingredients.map((ingredient) => `<span class="tag good">${ingredient}</span>`).join("")}
+            ${item.seasoning.slice(0, 4).map((seasoning) => `<span class="tag">${seasoning}</span>`).join("")}
+          </div>
+          <div class="meta" style="margin-top:8px">下次：${item.improvement || "保持当前做法"}</div>
+        `;
+        target.appendChild(card);
+      });
+    }
+
+    function mostFrequent(items) {
+      if (!items.length) return "-";
+      const counts = items.reduce((map, item) => (map[item] = (map[item] || 0) + 1, map), {});
+      return Object.entries(counts).sort((a, b) => b[1] - a[1])[0][0];
+    }
+
+    function renderStats() {
+      $("recipeCount").textContent = `${recipes.length} recipes`;
+      $("memoryCount").textContent = `${state.history.length} records`;
+      $("kpiRecords").textContent = state.history.length;
+      const avg = state.history.length ? (state.history.reduce((sum, item) => sum + Number(item.rating), 0) / state.history.length).toFixed(1) : "0";
+      $("kpiAvg").textContent = avg;
+      $("kpiTopMethod").textContent = mostFrequent(state.history.map((item) => item.method));
+      $("kpiTopIngredient").textContent = mostFrequent(state.history.flatMap((item) => item.ingredients));
+    }
+
+    function switchTool(tool) {
+      document.querySelectorAll(".nav button").forEach((button) => button.classList.toggle("active", button.dataset.tool === tool));
+      document.querySelectorAll(".tool").forEach((panel) => panel.classList.toggle("active", panel.id === `tool-${tool}`));
+    }
+
+    function renderAll() {
+      renderMethodChoices();
+      renderGroupedChoices($("ingredientChoices"), ingredientGroups, state.record.ingredients, renderAll);
+      renderGroupedChoices($("aromaticChoices"), aromaticGroups, state.record.aromatics, renderAll);
+      renderFlatChoices($("oilChoices"), oils, state.record.oils, renderAll);
+      renderFlatChoices($("oilTempChoices"), oilTemps, state.record.oilTemp, renderAll);
+      renderGroupedChoices($("seasoningChoices"), seasoningGroups, state.record.seasoning, renderAll);
+      renderFlatChoices($("actionChoices"), Object.keys(actionLibrary), state.record.actions, renderAll);
+      renderTimeline();
+      renderFlow($("flowChart"), getFlowNodes());
+      renderStats();
+    }
+
+    function bindEvents() {
+      $("navButtons").addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-tool]");
+        if (button) switchTool(button.dataset.tool);
+      });
+      $("flowMode").addEventListener("change", () => renderFlow($("flowChart"), getFlowNodes()));
+      $("saveRecord").addEventListener("click", saveRecord);
+      $("resetRecord").addEventListener("click", () => {
+        $("dishName").value = "";
+        state.record.method = "炒";
+        state.record.ingredients = new Set();
+        state.record.aromatics = new Set();
+        state.record.oils = new Set();
+        state.record.oilTemp = new Set(["五成热"]);
+        state.record.seasoning = new Set();
+        state.record.actions = new Set();
+        renderAll();
+      });
+      $("pantryInput").addEventListener("keydown", (event) => {
+        if (event.key === "Enter" && event.target.value.trim()) {
+          state.pantry.add(event.target.value.trim());
+          event.target.value = "";
+          renderPantry();
+          renderRecommendations();
+          renderMealCombos();
+        }
+      });
+      $("clearPantry").addEventListener("click", () => {
+        state.pantry.clear();
+        renderPantry();
+        renderRecommendations();
+        renderMealCombos();
+      });
+      $("recommendMode").addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-mode]");
+        if (!button) return;
+        state.recommendationMode = button.dataset.mode;
+        document.querySelectorAll("#recommendMode .seg-btn").forEach((btn) => btn.classList.toggle("active", btn === button));
+      });
+      $("ingredientSearch").addEventListener("input", renderIngredientGraph);
+      ["seafoodType", "seafoodWeight", "seafoodMethod"].forEach((id) => $(id).addEventListener("input", renderSeafood));
+      $("clearHistory").addEventListener("click", () => {
+        state.history = [];
+        localStorage.removeItem("kitchenMemory");
+        renderHistory();
+        renderStats();
+      });
+    }
+
+    bindEvents();
+    renderAll();
+    renderPantry();
+    renderRecommendations();
+    renderMealCombos();
+    renderTemplates();
+    renderFlowControls();
+    renderStandaloneFlow();
+    renderGraphChoices();
+    renderIngredientGraph();
+    renderSeafood();
+    renderHistory();
+  </script>
+</body>
+</html>

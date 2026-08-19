@@ -1,0 +1,40 @@
+name: 菜谱数据质量
+description: 跟踪菜谱、食材本体、动作或来源可靠性问题
+title: "[Data] "
+labels: [data-quality]
+body:
+  - type: input
+    id: recipe
+    attributes:
+      label: 菜谱或数据集
+      placeholder: 例如：宫保鸡丁 / recipes_200_production_cleaned.json
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 重复或别名冲突
+        - 食材分类或本体
+        - 烹饪动作或流程
+        - 来源与可靠性
+        - Schema 或验证失败
+        - 翻译问题
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据与当前结果
+      description: 请附报告路径、失败信息或来源链接。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+      description: 修复后应通过哪些检查或达到什么指标？
+    validations:
+      required: true

@@ -1,0 +1,60 @@
+{
+  "run_id": "109edcbf3c1f40c28c7321495698066c",
+  "timestamp": "2026-08-18T11:16:27.332286+00:00",
+  "recipes_total": 5,
+  "recipes_success": 2,
+  "recipes_failed": 3,
+  "retry_count": 2,
+  "timeout_count": 1,
+  "ontology_match_rate": 1.0,
+  "validation_warning_count": 12,
+  "llm": {
+    "skeleton_latency": 36.345,
+    "enrichment_latency": 70.719,
+    "total_latency": 107.064,
+    "estimated_tokens": 4795,
+    "calls": [
+      {
+        "stage": "skeleton",
+        "latency_seconds": 16.976,
+        "total_tokens": 1293,
+        "prompt_tokens": 499,
+        "completion_tokens": 794
+      },
+      {
+        "stage": "skeleton",
+        "latency_seconds": 19.369,
+        "total_tokens": 507,
+        "prompt_tokens": 201,
+        "completion_tokens": 306
+      },
+      {
+        "stage": "enrichment",
+        "latency_seconds": 70.719,
+        "total_tokens": 2995,
+        "prompt_tokens": 436,
+        "completion_tokens": 2559
+      }
+    ]
+  },
+  "retry_events": [
+    {
+      "names": [
+        "家常豆腐"
+      ],
+      "error_type": "HTTP_524",
+      "retry_count": 1,
+      "strategy": "retry_original_batch",
+      "timestamp": "2026-08-18T11:14:18.677552+00:00"
+    },
+    {
+      "names": [
+        "家常豆腐"
+      ],
+      "error_type": "HTTP_524",
+      "retry_count": 2,
+      "strategy": "split_half_batches",
+      "timestamp": "2026-08-18T11:16:27.292903+00:00"
+    }
+  ]
+}

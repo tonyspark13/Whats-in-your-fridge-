@@ -1,0 +1,982 @@
+{
+  "mode": "dry_run",
+  "input": "/tmp/phase9_five_seed.json",
+  "requested_count": 5,
+  "batch_size": 2,
+  "batch_count": 3,
+  "batches": [
+    {
+      "batch": 1,
+      "names": [
+        "番茄炒鸡蛋",
+        "红烧排骨"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "番茄炒鸡蛋",
+          "红烧排骨"
+        ],
+        "imported_count": 0,
+        "failed_count": 2,
+        "imported": [],
+        "failed": [
+          {
+            "name": "番茄炒鸡蛋",
+            "recipe": null,
+            "error_type": "ValueError",
+            "retry_count": 0,
+            "failed_recipe": "番茄炒鸡蛋",
+            "timestamp": "2026-08-18T11:10:42.495376+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: ValueError: LLM response must be a JSON array or an object containing recipes"
+              ],
+              "warnings": []
+            }
+          },
+          {
+            "name": "红烧排骨",
+            "recipe": null,
+            "error_type": "ValueError",
+            "retry_count": 0,
+            "failed_recipe": "红烧排骨",
+            "timestamp": "2026-08-18T11:10:42.495415+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: ValueError: LLM response must be a JSON array or an object containing recipes"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    },
+    {
+      "batch": 2,
+      "names": [
+        "家烧黄鱼",
+        "青椒炒肉"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "家烧黄鱼",
+          "青椒炒肉"
+        ],
+        "imported_count": 2,
+        "failed_count": 0,
+        "imported": [
+          {
+            "name": "家烧黄鱼",
+            "recipe": {
+              "name": "家烧黄鱼",
+              "cuisines": [
+                "浙菜"
+              ],
+              "categories": [
+                "家常菜",
+                "红烧"
+              ],
+              "ingredients": {
+                "core": [
+                  "黄鱼"
+                ],
+                "important": [
+                  "姜",
+                  "葱",
+                  "蒜"
+                ],
+                "substitutable": {
+                  "黄鱼": [
+                    "鲈鱼",
+                    "鲳鱼"
+                  ]
+                },
+                "seasoning": [
+                  "盐",
+                  "生抽",
+                  "老抽",
+                  "料酒",
+                  "糖"
+                ],
+                "oil": [
+                  "食用油"
+                ]
+              },
+              "methods": [
+                "煎",
+                "红烧"
+              ],
+              "difficulty": "medium",
+              "time_minutes": 19,
+              "actions": [
+                {
+                  "name": "处理黄鱼并控干水分",
+                  "time_seconds": 180,
+                  "heat": "none"
+                },
+                {
+                  "name": "煎黄鱼至两面定型",
+                  "time_seconds": 240,
+                  "heat": "medium"
+                },
+                {
+                  "name": "爆香姜葱蒜",
+                  "time_seconds": 60,
+                  "heat": "medium"
+                },
+                {
+                  "name": "加入调料红烧",
+                  "time_seconds": 540,
+                  "heat": "medium_low"
+                },
+                {
+                  "name": "大火收汁出锅",
+                  "time_seconds": 120,
+                  "heat": "high"
+                }
+              ],
+              "flow": [
+                "处理黄鱼并控干水分",
+                "煎黄鱼至两面定型",
+                "爆香姜葱蒜",
+                "加入调料红烧",
+                "大火收汁出锅"
+              ],
+              "flavor_profile": [
+                "咸鲜",
+                "酱香",
+                "微甜"
+              ],
+              "ingredient_ontology": {
+                "黄鱼": {
+                  "category": "水产",
+                  "aliases": [
+                    "黄花鱼"
+                  ],
+                  "substitutes": [
+                    "鲈鱼",
+                    "带鱼"
+                  ],
+                  "flavor_profile": [
+                    "鲜",
+                    "海味"
+                  ]
+                },
+                "姜": {
+                  "category": "芳香基础",
+                  "aliases": [
+                    "生姜"
+                  ],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "辛香",
+                    "去腥"
+                  ]
+                },
+                "葱": {
+                  "category": "芳香基础",
+                  "aliases": [
+                    "大葱"
+                  ],
+                  "substitutes": [
+                    "小葱",
+                    "洋葱"
+                  ],
+                  "flavor_profile": [
+                    "葱香",
+                    "辛香"
+                  ]
+                },
+                "蒜": {
+                  "category": "芳香基础",
+                  "aliases": [
+                    "大蒜"
+                  ],
+                  "substitutes": [
+                    "蒜苗"
+                  ],
+                  "flavor_profile": [
+                    "蒜香",
+                    "辛香"
+                  ]
+                },
+                "盐": {
+                  "category": "基础调味",
+                  "aliases": [],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "咸"
+                  ]
+                },
+                "生抽": {
+                  "category": "液体调味",
+                  "aliases": [],
+                  "substitutes": [
+                    "酱油"
+                  ],
+                  "flavor_profile": [
+                    "咸鲜",
+                    "酱香"
+                  ]
+                },
+                "老抽": {
+                  "category": "液体调味",
+                  "aliases": [],
+                  "substitutes": [
+                    "生抽"
+                  ],
+                  "flavor_profile": [
+                    "酱香",
+                    "上色"
+                  ]
+                },
+                "料酒": {
+                  "category": "液体调味",
+                  "aliases": [
+                    "黄酒"
+                  ],
+                  "substitutes": [
+                    "黄酒"
+                  ],
+                  "flavor_profile": [
+                    "酒香",
+                    "去腥"
+                  ]
+                },
+                "白糖": {
+                  "category": "调味料",
+                  "aliases": [],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "甜"
+                  ]
+                },
+                "食用油": {
+                  "category": "油脂",
+                  "aliases": [],
+                  "substitutes": [
+                    "花生油",
+                    "菜籽油",
+                    "玉米油"
+                  ],
+                  "flavor_profile": [
+                    "油润"
+                  ]
+                },
+                "糖": {
+                  "category": "基础调味",
+                  "aliases": [
+                    "白糖",
+                    "冰糖",
+                    "红糖"
+                  ],
+                  "substitutes": [
+                    "白糖",
+                    "冰糖",
+                    "红糖"
+                  ],
+                  "flavor_profile": [
+                    "甜"
+                  ]
+                }
+              },
+              "source": {
+                "type": "llm_import_two_stage",
+                "confidence": 0.8
+              }
+            },
+            "validation": {
+              "valid": true,
+              "errors": [],
+              "warnings": [
+                "normalized heat '无火' to 'none'",
+                "normalized heat '中火' to 'medium'",
+                "normalized heat '中火' to 'medium'",
+                "normalized heat '中小火' to 'medium_low'",
+                "normalized heat '大火' to 'high'",
+                "corrected time_minutes from 30 to 19"
+              ],
+              "recipe": {
+                "name": "家烧黄鱼",
+                "cuisines": [
+                  "浙菜"
+                ],
+                "categories": [
+                  "家常菜",
+                  "红烧"
+                ],
+                "ingredients": {
+                  "core": [
+                    "黄鱼"
+                  ],
+                  "important": [
+                    "姜",
+                    "葱",
+                    "蒜"
+                  ],
+                  "substitutable": {
+                    "黄鱼": [
+                      "鲈鱼",
+                      "鲳鱼"
+                    ]
+                  },
+                  "seasoning": [
+                    "盐",
+                    "生抽",
+                    "老抽",
+                    "料酒",
+                    "糖"
+                  ],
+                  "oil": [
+                    "食用油"
+                  ]
+                },
+                "methods": [
+                  "煎",
+                  "红烧"
+                ],
+                "difficulty": "medium",
+                "time_minutes": 19,
+                "actions": [
+                  {
+                    "name": "处理黄鱼并控干水分",
+                    "time_seconds": 180,
+                    "heat": "none"
+                  },
+                  {
+                    "name": "煎黄鱼至两面定型",
+                    "time_seconds": 240,
+                    "heat": "medium"
+                  },
+                  {
+                    "name": "爆香姜葱蒜",
+                    "time_seconds": 60,
+                    "heat": "medium"
+                  },
+                  {
+                    "name": "加入调料红烧",
+                    "time_seconds": 540,
+                    "heat": "medium_low"
+                  },
+                  {
+                    "name": "大火收汁出锅",
+                    "time_seconds": 120,
+                    "heat": "high"
+                  }
+                ],
+                "flow": [
+                  "处理黄鱼并控干水分",
+                  "煎黄鱼至两面定型",
+                  "爆香姜葱蒜",
+                  "加入调料红烧",
+                  "大火收汁出锅"
+                ],
+                "flavor_profile": [
+                  "咸鲜",
+                  "酱香",
+                  "微甜"
+                ],
+                "ingredient_ontology": {
+                  "黄鱼": {
+                    "category": "水产",
+                    "aliases": [
+                      "黄花鱼"
+                    ],
+                    "substitutes": [
+                      "鲈鱼",
+                      "带鱼"
+                    ],
+                    "flavor_profile": [
+                      "鲜",
+                      "海味"
+                    ]
+                  },
+                  "姜": {
+                    "category": "芳香基础",
+                    "aliases": [
+                      "生姜"
+                    ],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "辛香",
+                      "去腥"
+                    ]
+                  },
+                  "葱": {
+                    "category": "芳香基础",
+                    "aliases": [
+                      "大葱"
+                    ],
+                    "substitutes": [
+                      "小葱",
+                      "洋葱"
+                    ],
+                    "flavor_profile": [
+                      "葱香",
+                      "辛香"
+                    ]
+                  },
+                  "蒜": {
+                    "category": "芳香基础",
+                    "aliases": [
+                      "大蒜"
+                    ],
+                    "substitutes": [
+                      "蒜苗"
+                    ],
+                    "flavor_profile": [
+                      "蒜香",
+                      "辛香"
+                    ]
+                  },
+                  "盐": {
+                    "category": "基础调味",
+                    "aliases": [],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "咸"
+                    ]
+                  },
+                  "生抽": {
+                    "category": "液体调味",
+                    "aliases": [],
+                    "substitutes": [
+                      "酱油"
+                    ],
+                    "flavor_profile": [
+                      "咸鲜",
+                      "酱香"
+                    ]
+                  },
+                  "老抽": {
+                    "category": "液体调味",
+                    "aliases": [],
+                    "substitutes": [
+                      "生抽"
+                    ],
+                    "flavor_profile": [
+                      "酱香",
+                      "上色"
+                    ]
+                  },
+                  "料酒": {
+                    "category": "液体调味",
+                    "aliases": [
+                      "黄酒"
+                    ],
+                    "substitutes": [
+                      "黄酒"
+                    ],
+                    "flavor_profile": [
+                      "酒香",
+                      "去腥"
+                    ]
+                  },
+                  "白糖": {
+                    "category": "调味料",
+                    "aliases": [],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "甜"
+                    ]
+                  },
+                  "食用油": {
+                    "category": "油脂",
+                    "aliases": [],
+                    "substitutes": [
+                      "花生油",
+                      "菜籽油",
+                      "玉米油"
+                    ],
+                    "flavor_profile": [
+                      "油润"
+                    ]
+                  },
+                  "糖": {
+                    "category": "基础调味",
+                    "aliases": [
+                      "白糖",
+                      "冰糖",
+                      "红糖"
+                    ],
+                    "substitutes": [
+                      "白糖",
+                      "冰糖",
+                      "红糖"
+                    ],
+                    "flavor_profile": [
+                      "甜"
+                    ]
+                  }
+                },
+                "source": {
+                  "type": "llm_import_two_stage",
+                  "confidence": 0.8
+                }
+              }
+            }
+          },
+          {
+            "name": "青椒炒肉",
+            "recipe": {
+              "name": "青椒炒肉",
+              "cuisines": [
+                "湘菜"
+              ],
+              "categories": [
+                "家常菜",
+                "炒"
+              ],
+              "ingredients": {
+                "core": [
+                  "猪肉",
+                  "青椒"
+                ],
+                "important": [
+                  "蒜",
+                  "姜"
+                ],
+                "substitutable": {
+                  "猪肉": [
+                    "牛肉",
+                    "鸡肉"
+                  ],
+                  "青椒": [
+                    "螺丝椒",
+                    "彩椒"
+                  ]
+                },
+                "seasoning": [
+                  "盐",
+                  "生抽",
+                  "料酒",
+                  "蚝油"
+                ],
+                "oil": [
+                  "食用油"
+                ]
+              },
+              "methods": [
+                "炒"
+              ],
+              "difficulty": "easy",
+              "time_minutes": 11,
+              "actions": [
+                {
+                  "name": "切配猪肉和青椒并简单腌制",
+                  "time_seconds": 180,
+                  "heat": "none"
+                },
+                {
+                  "name": "爆香姜蒜",
+                  "time_seconds": 60,
+                  "heat": "medium"
+                },
+                {
+                  "name": "翻炒猪肉至变色",
+                  "time_seconds": 180,
+                  "heat": "high"
+                },
+                {
+                  "name": "下青椒快速翻炒调味",
+                  "time_seconds": 180,
+                  "heat": "high"
+                },
+                {
+                  "name": "收味出锅",
+                  "time_seconds": 60,
+                  "heat": "medium"
+                }
+              ],
+              "flow": [
+                "切配猪肉和青椒并简单腌制",
+                "爆香姜蒜",
+                "翻炒猪肉至变色",
+                "下青椒快速翻炒调味",
+                "收味出锅"
+              ],
+              "flavor_profile": [
+                "香辣",
+                "咸鲜",
+                "微辣"
+              ],
+              "ingredient_ontology": {
+                "猪肉": {
+                  "category": "肉类",
+                  "aliases": [
+                    "猪瘦肉",
+                    "猪里脊",
+                    "猪里脊肉",
+                    "五花肉"
+                  ],
+                  "substitutes": [
+                    "猪排骨",
+                    "猪肉末"
+                  ],
+                  "flavor_profile": [
+                    "肉香",
+                    "咸鲜"
+                  ]
+                },
+                "青椒": {
+                  "category": "蔬菜",
+                  "aliases": [
+                    "小青椒"
+                  ],
+                  "substitutes": [
+                    "小米椒"
+                  ],
+                  "flavor_profile": [
+                    "清香",
+                    "微辣"
+                  ]
+                },
+                "蒜": {
+                  "category": "芳香基础",
+                  "aliases": [
+                    "大蒜"
+                  ],
+                  "substitutes": [
+                    "蒜苗"
+                  ],
+                  "flavor_profile": [
+                    "蒜香",
+                    "辛香"
+                  ]
+                },
+                "姜": {
+                  "category": "芳香基础",
+                  "aliases": [
+                    "生姜"
+                  ],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "辛香",
+                    "去腥"
+                  ]
+                },
+                "盐": {
+                  "category": "基础调味",
+                  "aliases": [],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "咸"
+                  ]
+                },
+                "生抽": {
+                  "category": "液体调味",
+                  "aliases": [],
+                  "substitutes": [
+                    "酱油"
+                  ],
+                  "flavor_profile": [
+                    "咸鲜",
+                    "酱香"
+                  ]
+                },
+                "料酒": {
+                  "category": "液体调味",
+                  "aliases": [
+                    "黄酒"
+                  ],
+                  "substitutes": [
+                    "黄酒"
+                  ],
+                  "flavor_profile": [
+                    "酒香",
+                    "去腥"
+                  ]
+                },
+                "蚝油": {
+                  "category": "液体调味",
+                  "aliases": [],
+                  "substitutes": [
+                    "生抽"
+                  ],
+                  "flavor_profile": [
+                    "咸鲜",
+                    "鲜甜"
+                  ]
+                },
+                "食用油": {
+                  "category": "油脂",
+                  "aliases": [],
+                  "substitutes": [
+                    "花生油",
+                    "菜籽油",
+                    "玉米油"
+                  ],
+                  "flavor_profile": [
+                    "油润"
+                  ]
+                }
+              },
+              "source": {
+                "type": "llm_import_two_stage",
+                "confidence": 0.8
+              }
+            },
+            "validation": {
+              "valid": true,
+              "errors": [],
+              "warnings": [
+                "normalized heat '无火' to 'none'",
+                "normalized heat '中火' to 'medium'",
+                "normalized heat '大火' to 'high'",
+                "normalized heat '大火' to 'high'",
+                "normalized heat '中火' to 'medium'",
+                "corrected time_minutes from 15 to 11"
+              ],
+              "recipe": {
+                "name": "青椒炒肉",
+                "cuisines": [
+                  "湘菜"
+                ],
+                "categories": [
+                  "家常菜",
+                  "炒"
+                ],
+                "ingredients": {
+                  "core": [
+                    "猪肉",
+                    "青椒"
+                  ],
+                  "important": [
+                    "蒜",
+                    "姜"
+                  ],
+                  "substitutable": {
+                    "猪肉": [
+                      "牛肉",
+                      "鸡肉"
+                    ],
+                    "青椒": [
+                      "螺丝椒",
+                      "彩椒"
+                    ]
+                  },
+                  "seasoning": [
+                    "盐",
+                    "生抽",
+                    "料酒",
+                    "蚝油"
+                  ],
+                  "oil": [
+                    "食用油"
+                  ]
+                },
+                "methods": [
+                  "炒"
+                ],
+                "difficulty": "easy",
+                "time_minutes": 11,
+                "actions": [
+                  {
+                    "name": "切配猪肉和青椒并简单腌制",
+                    "time_seconds": 180,
+                    "heat": "none"
+                  },
+                  {
+                    "name": "爆香姜蒜",
+                    "time_seconds": 60,
+                    "heat": "medium"
+                  },
+                  {
+                    "name": "翻炒猪肉至变色",
+                    "time_seconds": 180,
+                    "heat": "high"
+                  },
+                  {
+                    "name": "下青椒快速翻炒调味",
+                    "time_seconds": 180,
+                    "heat": "high"
+                  },
+                  {
+                    "name": "收味出锅",
+                    "time_seconds": 60,
+                    "heat": "medium"
+                  }
+                ],
+                "flow": [
+                  "切配猪肉和青椒并简单腌制",
+                  "爆香姜蒜",
+                  "翻炒猪肉至变色",
+                  "下青椒快速翻炒调味",
+                  "收味出锅"
+                ],
+                "flavor_profile": [
+                  "香辣",
+                  "咸鲜",
+                  "微辣"
+                ],
+                "ingredient_ontology": {
+                  "猪肉": {
+                    "category": "肉类",
+                    "aliases": [
+                      "猪瘦肉",
+                      "猪里脊",
+                      "猪里脊肉",
+                      "五花肉"
+                    ],
+                    "substitutes": [
+                      "猪排骨",
+                      "猪肉末"
+                    ],
+                    "flavor_profile": [
+                      "肉香",
+                      "咸鲜"
+                    ]
+                  },
+                  "青椒": {
+                    "category": "蔬菜",
+                    "aliases": [
+                      "小青椒"
+                    ],
+                    "substitutes": [
+                      "小米椒"
+                    ],
+                    "flavor_profile": [
+                      "清香",
+                      "微辣"
+                    ]
+                  },
+                  "蒜": {
+                    "category": "芳香基础",
+                    "aliases": [
+                      "大蒜"
+                    ],
+                    "substitutes": [
+                      "蒜苗"
+                    ],
+                    "flavor_profile": [
+                      "蒜香",
+                      "辛香"
+                    ]
+                  },
+                  "姜": {
+                    "category": "芳香基础",
+                    "aliases": [
+                      "生姜"
+                    ],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "辛香",
+                      "去腥"
+                    ]
+                  },
+                  "盐": {
+                    "category": "基础调味",
+                    "aliases": [],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "咸"
+                    ]
+                  },
+                  "生抽": {
+                    "category": "液体调味",
+                    "aliases": [],
+                    "substitutes": [
+                      "酱油"
+                    ],
+                    "flavor_profile": [
+                      "咸鲜",
+                      "酱香"
+                    ]
+                  },
+                  "料酒": {
+                    "category": "液体调味",
+                    "aliases": [
+                      "黄酒"
+                    ],
+                    "substitutes": [
+                      "黄酒"
+                    ],
+                    "flavor_profile": [
+                      "酒香",
+                      "去腥"
+                    ]
+                  },
+                  "蚝油": {
+                    "category": "液体调味",
+                    "aliases": [],
+                    "substitutes": [
+                      "生抽"
+                    ],
+                    "flavor_profile": [
+                      "咸鲜",
+                      "鲜甜"
+                    ]
+                  },
+                  "食用油": {
+                    "category": "油脂",
+                    "aliases": [],
+                    "substitutes": [
+                      "花生油",
+                      "菜籽油",
+                      "玉米油"
+                    ],
+                    "flavor_profile": [
+                      "油润"
+                    ]
+                  }
+                },
+                "source": {
+                  "type": "llm_import_two_stage",
+                  "confidence": 0.8
+                }
+              }
+            }
+          }
+        ],
+        "failed": []
+      },
+      "import_result": null
+    },
+    {
+      "batch": 3,
+      "names": [
+        "家常豆腐"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "家常豆腐"
+        ],
+        "imported_count": 0,
+        "failed_count": 1,
+        "imported": [],
+        "failed": [
+          {
+            "name": "家常豆腐",
+            "recipe": null,
+            "error_type": "HTTP_524",
+            "retry_count": 2,
+            "failed_recipe": "家常豆腐",
+            "timestamp": "2026-08-18T11:16:27.292933+00:00",
+            "validation": {
+              "valid": false,
+              "errors": [
+                "LLM generation failed: HTTPError: HTTP Error 524: status code 524"
+              ],
+              "warnings": []
+            }
+          }
+        ]
+      },
+      "import_result": null
+    }
+  ],
+  "imported_recipes": [],
+  "failed_recipes": [
+    "家常豆腐",
+    "番茄炒鸡蛋",
+    "红烧排骨"
+  ],
+  "new_ingredients": [],
+  "updated_ontology": []
+}

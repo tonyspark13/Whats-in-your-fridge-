@@ -1,0 +1,13 @@
+{
+  "source_file": "backend/recipes_200_production_cleaned.json",
+  "timestamp": "2026-08-18T15:46:05.402222+00:00",
+  "total_ingredients": 1439,
+  "matched_canonical_ingredients": 1439,
+  "unmatched_ingredients": [],
+  "coverage_percentage": 100.0,
+  "comparison": {
+    "before_coverage_percentage": 89.02,
+    "after_coverage_percentage": 100.0,
+    "percentage_point_change": 10.98
+  }
+}

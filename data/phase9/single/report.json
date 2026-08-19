@@ -1,0 +1,402 @@
+{
+  "mode": "dry_run",
+  "input": "/tmp/phase9_single_seed.json",
+  "requested_count": 1,
+  "batch_size": 2,
+  "batch_count": 1,
+  "batches": [
+    {
+      "batch": 1,
+      "names": [
+        "番茄炒鸡蛋"
+      ],
+      "dry_run_review": {
+        "dry_run": true,
+        "requested": [
+          "番茄炒鸡蛋"
+        ],
+        "imported_count": 1,
+        "failed_count": 0,
+        "imported": [
+          {
+            "name": "番茄炒鸡蛋",
+            "recipe": {
+              "name": "番茄炒鸡蛋",
+              "cuisines": [
+                "中式家常菜"
+              ],
+              "categories": [
+                "炒"
+              ],
+              "ingredients": {
+                "core": [
+                  "番茄",
+                  "鸡蛋"
+                ],
+                "important": [
+                  "葱花"
+                ],
+                "substitutable": {
+                  "番茄": [
+                    "番茄"
+                  ],
+                  "鸡蛋": [
+                    "鸭蛋"
+                  ],
+                  "葱花": [
+                    "香葱末"
+                  ],
+                  "盐": [
+                    "低钠盐"
+                  ],
+                  "糖": [
+                    "糖"
+                  ],
+                  "食用油": [
+                    "花生油",
+                    "菜籽油"
+                  ]
+                },
+                "seasoning": [
+                  "盐",
+                  "糖"
+                ],
+                "oil": [
+                  "食用油"
+                ]
+              },
+              "methods": [
+                "炒"
+              ],
+              "difficulty": "easy",
+              "time_minutes": 8,
+              "actions": [
+                {
+                  "name": "打散鸡蛋",
+                  "time_seconds": 60,
+                  "heat": "none"
+                },
+                {
+                  "name": "炒鸡蛋",
+                  "time_seconds": 90,
+                  "heat": "medium"
+                },
+                {
+                  "name": "炒番茄",
+                  "time_seconds": 180,
+                  "heat": "medium"
+                },
+                {
+                  "name": "回锅调味",
+                  "time_seconds": 120,
+                  "heat": "medium"
+                },
+                {
+                  "name": "撒葱花出锅",
+                  "time_seconds": 30,
+                  "heat": "关火"
+                }
+              ],
+              "flow": [
+                "打散鸡蛋",
+                "炒鸡蛋",
+                "炒番茄",
+                "回锅调味",
+                "撒葱花出锅"
+              ],
+              "flavor_profile": [
+                "酸甜",
+                "咸鲜"
+              ],
+              "ingredient_ontology": {
+                "番茄": {
+                  "category": "蔬菜",
+                  "aliases": [
+                    "西红柿",
+                    "蕃茄"
+                  ],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "酸甜",
+                    "鲜"
+                  ]
+                },
+                "鸡蛋": {
+                  "category": "蛋奶豆制品",
+                  "aliases": [
+                    "蛋"
+                  ],
+                  "substitutes": [
+                    "鸭蛋"
+                  ],
+                  "flavor_profile": [
+                    "鲜",
+                    "蛋香"
+                  ]
+                },
+                "葱花": {
+                  "category": "香辛料",
+                  "aliases": [
+                    "香葱末"
+                  ],
+                  "substitutes": [
+                    "香菜末"
+                  ],
+                  "flavor_profile": [
+                    "辛香"
+                  ]
+                },
+                "盐": {
+                  "category": "基础调味",
+                  "aliases": [],
+                  "substitutes": [],
+                  "flavor_profile": [
+                    "咸"
+                  ]
+                },
+                "白糖": {
+                  "category": "调味料",
+                  "aliases": [],
+                  "substitutes": [
+                    "冰糖"
+                  ],
+                  "flavor_profile": [
+                    "甜"
+                  ]
+                },
+                "食用油": {
+                  "category": "油脂",
+                  "aliases": [],
+                  "substitutes": [
+                    "花生油",
+                    "菜籽油",
+                    "玉米油"
+                  ],
+                  "flavor_profile": [
+                    "油润"
+                  ]
+                },
+                "糖": {
+                  "category": "基础调味",
+                  "aliases": [
+                    "白糖",
+                    "冰糖",
+                    "红糖"
+                  ],
+                  "substitutes": [
+                    "白糖",
+                    "冰糖",
+                    "红糖"
+                  ],
+                  "flavor_profile": [
+                    "甜"
+                  ]
+                }
+              },
+              "source": {
+                "type": "llm_import_two_stage",
+                "confidence": 0.8
+              }
+            },
+            "validation": {
+              "valid": true,
+              "errors": [],
+              "warnings": [
+                "normalized heat '无火' to 'none'",
+                "normalized heat '中火' to 'medium'",
+                "normalized heat '中火' to 'medium'",
+                "normalized heat '中火' to 'medium'",
+                "corrected time_minutes from 15 to 8",
+                "uncategorized ingredients: 葱花"
+              ],
+              "recipe": {
+                "name": "番茄炒鸡蛋",
+                "cuisines": [
+                  "中式家常菜"
+                ],
+                "categories": [
+                  "炒"
+                ],
+                "ingredients": {
+                  "core": [
+                    "番茄",
+                    "鸡蛋"
+                  ],
+                  "important": [
+                    "葱花"
+                  ],
+                  "substitutable": {
+                    "番茄": [
+                      "番茄"
+                    ],
+                    "鸡蛋": [
+                      "鸭蛋"
+                    ],
+                    "葱花": [
+                      "香葱末"
+                    ],
+                    "盐": [
+                      "低钠盐"
+                    ],
+                    "糖": [
+                      "糖"
+                    ],
+                    "食用油": [
+                      "花生油",
+                      "菜籽油"
+                    ]
+                  },
+                  "seasoning": [
+                    "盐",
+                    "糖"
+                  ],
+                  "oil": [
+                    "食用油"
+                  ]
+                },
+                "methods": [
+                  "炒"
+                ],
+                "difficulty": "easy",
+                "time_minutes": 8,
+                "actions": [
+                  {
+                    "name": "打散鸡蛋",
+                    "time_seconds": 60,
+                    "heat": "none"
+                  },
+                  {
+                    "name": "炒鸡蛋",
+                    "time_seconds": 90,
+                    "heat": "medium"
+                  },
+                  {
+                    "name": "炒番茄",
+                    "time_seconds": 180,
+                    "heat": "medium"
+                  },
+                  {
+                    "name": "回锅调味",
+                    "time_seconds": 120,
+                    "heat": "medium"
+                  },
+                  {
+                    "name": "撒葱花出锅",
+                    "time_seconds": 30,
+                    "heat": "关火"
+                  }
+                ],
+                "flow": [
+                  "打散鸡蛋",
+                  "炒鸡蛋",
+                  "炒番茄",
+                  "回锅调味",
+                  "撒葱花出锅"
+                ],
+                "flavor_profile": [
+                  "酸甜",
+                  "咸鲜"
+                ],
+                "ingredient_ontology": {
+                  "番茄": {
+                    "category": "蔬菜",
+                    "aliases": [
+                      "西红柿",
+                      "蕃茄"
+                    ],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "酸甜",
+                      "鲜"
+                    ]
+                  },
+                  "鸡蛋": {
+                    "category": "蛋奶豆制品",
+                    "aliases": [
+                      "蛋"
+                    ],
+                    "substitutes": [
+                      "鸭蛋"
+                    ],
+                    "flavor_profile": [
+                      "鲜",
+                      "蛋香"
+                    ]
+                  },
+                  "葱花": {
+                    "category": "香辛料",
+                    "aliases": [
+                      "香葱末"
+                    ],
+                    "substitutes": [
+                      "香菜末"
+                    ],
+                    "flavor_profile": [
+                      "辛香"
+                    ]
+                  },
+                  "盐": {
+                    "category": "基础调味",
+                    "aliases": [],
+                    "substitutes": [],
+                    "flavor_profile": [
+                      "咸"
+                    ]
+                  },
+                  "白糖": {
+                    "category": "调味料",
+                    "aliases": [],
+                    "substitutes": [
+                      "冰糖"
+                    ],
+                    "flavor_profile": [
+                      "甜"
+                    ]
+                  },
+                  "食用油": {
+                    "category": "油脂",
+                    "aliases": [],
+                    "substitutes": [
+                      "花生油",
+                      "菜籽油",
+                      "玉米油"
+                    ],
+                    "flavor_profile": [
+                      "油润"
+                    ]
+                  },
+                  "糖": {
+                    "category": "基础调味",
+                    "aliases": [
+                      "白糖",
+                      "冰糖",
+                      "红糖"
+                    ],
+                    "substitutes": [
+                      "白糖",
+                      "冰糖",
+                      "红糖"
+                    ],
+                    "flavor_profile": [
+                      "甜"
+                    ]
+                  }
+                },
+                "source": {
+                  "type": "llm_import_two_stage",
+                  "confidence": 0.8
+                }
+              }
+            }
+          }
+        ],
+        "failed": []
+      },
+      "import_result": null
+    }
+  ],
+  "imported_recipes": [],
+  "failed_recipes": [],
+  "new_ingredients": [],
+  "updated_ontology": []
+}

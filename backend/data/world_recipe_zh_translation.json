@@ -1,0 +1,2553 @@
+{
+  "generated_at": "2026-08-19T03:32:14.421843+00:00",
+  "version": "2026-08-19.world-recipes-zh.v1",
+  "model": "gpt-5.5",
+  "policy": "Dish names and source evidence stay original; visible ingredients and cooking instructions are faithfully translated.",
+  "ingredients": {
+    "Alum": {
+      "zh": "明矾",
+      "category": "蔬菜",
+      "source_alias": "Alum"
+    },
+    "Anchovies In Oil": {
+      "zh": "油浸鳀鱼",
+      "category": "油脂",
+      "source_alias": "Anchovies In Oil"
+    },
+    "Andouille": {
+      "zh": "安杜伊香肠",
+      "category": "蔬菜",
+      "source_alias": "Andouille"
+    },
+    "Any Other Vegetables You Want": {
+      "zh": "其他任意蔬菜",
+      "category": "蔬菜",
+      "source_alias": "Any Other Vegetables You Want"
+    },
+    "Apple": {
+      "zh": "苹果",
+      "category": "水果",
+      "source_alias": "Apple"
+    },
+    "Apple Sauce": {
+      "zh": "苹果酱",
+      "category": "调味",
+      "source_alias": "Apple Sauce"
+    },
+    "Artichokes": {
+      "zh": "朝鲜蓟",
+      "category": "蔬菜",
+      "source_alias": "Artichokes"
+    },
+    "Arugula Salad": {
+      "zh": "芝麻菜",
+      "category": "蔬菜",
+      "source_alias": "Arugula Salad"
+    },
+    "Baby Spinach": {
+      "zh": "菠菜",
+      "category": "蔬菜",
+      "source_alias": "Baby Spinach"
+    },
+    "Bacon Cubes": {
+      "zh": "培根丁",
+      "category": "肉类",
+      "source_alias": "Bacon Cubes"
+    },
+    "Bacon Lardon": {
+      "zh": "培根条",
+      "category": "肉类",
+      "source_alias": "Bacon Lardon"
+    },
+    "Bacon Strips": {
+      "zh": "培根条",
+      "category": "肉类",
+      "source_alias": "Bacon Strips"
+    },
+    "Baguette Loaf": {
+      "zh": "法棍面包",
+      "category": "蔬菜",
+      "source_alias": "Baguette Loaf"
+    },
+    "Balsamic Vinegar": {
+      "zh": "香脂醋",
+      "category": "调味",
+      "source_alias": "Balsamic Vinegar"
+    },
+    "Basil And Parmesan": {
+      "zh": "罗勒和帕玛森干酪",
+      "category": "芳香基础",
+      "source_alias": "Basil And Parmesan"
+    },
+    "Basil Leaves": {
+      "zh": "罗勒叶",
+      "category": "芳香基础",
+      "source_alias": "Basil Leaves"
+    },
+    "Bayleaf": {
+      "zh": "月桂叶",
+      "category": "蔬菜",
+      "source_alias": "Bayleaf"
+    },
+    "Bechamel": {
+      "zh": "贝夏梅尔酱",
+      "category": "蔬菜",
+      "source_alias": "Bechamel"
+    },
+    "Beef Bones": {
+      "zh": "牛骨",
+      "category": "肉类",
+      "source_alias": "Beef Bones"
+    },
+    "Beef Bouillon Cubes": {
+      "zh": "牛肉汤块",
+      "category": "肉类",
+      "source_alias": "Beef Bouillon Cubes"
+    },
+    "Beef Gravy Granules": {
+      "zh": "牛肉肉汁粉",
+      "category": "肉类",
+      "source_alias": "Beef Gravy Granules"
+    },
+    "Beef Mince": {
+      "zh": "牛肉末",
+      "category": "肉类",
+      "source_alias": "Beef Mince"
+    },
+    "Beef Stock Pint": {
+      "zh": "牛肉高汤",
+      "category": "调味",
+      "source_alias": "Beef Stock Pint"
+    },
+    "Black Beans": {
+      "zh": "黑豆",
+      "category": "蔬菜",
+      "source_alias": "Black Beans"
+    },
+    "Black Tea": {
+      "zh": "红茶",
+      "category": "蔬菜",
+      "source_alias": "Black Tea"
+    },
+    "Blood Sausages": {
+      "zh": "血肠",
+      "category": "肉类",
+      "source_alias": "Blood Sausages"
+    },
+    "Bolognese Sauce": {
+      "zh": "博洛尼亚肉酱",
+      "category": "调味",
+      "source_alias": "Bolognese Sauce"
+    },
+    "Bomba Rice": {
+      "zh": "邦巴米",
+      "category": "主食",
+      "source_alias": "Bomba Rice"
+    },
+    "Boursin Garlic And Fine Herbs": {
+      "zh": "波辛大蒜香草奶酪",
+      "category": "蔬菜",
+      "source_alias": "Boursin Garlic And Fine Herbs"
+    },
+    "Branches Of Epazote": {
+      "zh": "埃帕索特",
+      "category": "蔬菜",
+      "source_alias": "Branches Of Epazote"
+    },
+    "Broccli": {
+      "zh": "西兰花",
+      "category": "蔬菜",
+      "source_alias": "Broccli"
+    },
+    "Broth": {
+      "zh": "高汤",
+      "category": "蔬菜",
+      "source_alias": "Broth"
+    },
+    "Bulghur Wheat": {
+      "zh": "碾碎小麦",
+      "category": "蔬菜",
+      "source_alias": "Bulghur Wheat"
+    },
+    "Burrito Sized Tortilla": {
+      "zh": "墨西哥薄饼",
+      "category": "蔬菜",
+      "source_alias": "Burrito Sized Tortilla"
+    },
+    "Butter And Sunflower Oil": {
+      "zh": "黄油和葵花籽油",
+      "category": "油脂",
+      "source_alias": "Butter And Sunflower Oil"
+    },
+    "Buttered Cookies": {
+      "zh": "黄油饼干",
+      "category": "蔬菜",
+      "source_alias": "Buttered Cookies"
+    },
+    "Buttermilk Ranch Salad Dressing Mix": {
+      "zh": "酪乳牧场沙拉调味料混合粉",
+      "category": "蔬菜",
+      "source_alias": "Buttermilk Ranch Salad Dressing Mix"
+    },
+    "Butternut Squash": {
+      "zh": "胡桃南瓜",
+      "category": "蔬菜",
+      "source_alias": "Butternut Squash"
+    },
+    "Button": {
+      "zh": "纽扣蘑菇",
+      "category": "蔬菜",
+      "source_alias": "Button"
+    },
+    "Button Mushrooms": {
+      "zh": "口蘑",
+      "category": "蔬菜",
+      "source_alias": "Button Mushrooms"
+    },
+    "Béchamel": {
+      "zh": "白酱",
+      "category": "蔬菜",
+      "source_alias": "Béchamel"
+    },
+    "Béchamel Sauce": {
+      "zh": "白酱",
+      "category": "调味",
+      "source_alias": "Béchamel Sauce"
+    },
+    "Canadian Bacon": {
+      "zh": "加拿大培根",
+      "category": "肉类",
+      "source_alias": "Canadian Bacon"
+    },
+    "Caraway Seeds": {
+      "zh": "葛缕子籽",
+      "category": "坚果种子",
+      "source_alias": "Caraway Seeds"
+    },
+    "Cardamom Seeds": {
+      "zh": "小豆蔻籽",
+      "category": "坚果种子",
+      "source_alias": "Cardamom Seeds"
+    },
+    "Celeriac": {
+      "zh": "根芹",
+      "category": "蔬菜",
+      "source_alias": "Celeriac"
+    },
+    "Celery Ribs": {
+      "zh": "芹菜茎",
+      "category": "蔬菜",
+      "source_alias": "Celery Ribs"
+    },
+    "Cherry Tomatoes": {
+      "zh": "樱桃番茄",
+      "category": "蔬菜",
+      "source_alias": "Cherry Tomatoes"
+    },
+    "Chicken Broth Water": {
+      "zh": "鸡汤",
+      "category": "肉类",
+      "source_alias": "Chicken Broth Water"
+    },
+    "Chili Pepper": {
+      "zh": "辣椒",
+      "category": "调味",
+      "source_alias": "Chili Pepper"
+    },
+    "Chilli Powder Hint Of Sugar": {
+      "zh": "辣椒粉",
+      "category": "调味",
+      "source_alias": "Chilli Powder Hint Of Sugar"
+    },
+    "Chillies": {
+      "zh": "辣椒",
+      "category": "蔬菜",
+      "source_alias": "Chillies"
+    },
+    "Chinese Five Spice": {
+      "zh": "五香粉",
+      "category": "调味",
+      "source_alias": "Chinese Five Spice"
+    },
+    "Chinese Spice": {
+      "zh": "中国香料",
+      "category": "调味",
+      "source_alias": "Chinese Spice"
+    },
+    "Chipotle Peppers In Adobo Sauce": {
+      "zh": "阿多波酱墨西哥烟熏辣椒",
+      "category": "调味",
+      "source_alias": "Chipotle Peppers In Adobo Sauce"
+    },
+    "Chorizo Pork Sausage": {
+      "zh": "西班牙辣香肠",
+      "category": "肉类",
+      "source_alias": "Chorizo Pork Sausage"
+    },
+    "Chorizo Sausage": {
+      "zh": "西班牙辣香肠",
+      "category": "肉类",
+      "source_alias": "Chorizo Sausage"
+    },
+    "Cleaned Snails": {
+      "zh": "蜗牛",
+      "category": "蔬菜",
+      "source_alias": "Cleaned Snails"
+    },
+    "Cm Ginger": {
+      "zh": "姜",
+      "category": "蔬菜",
+      "source_alias": "Cm Ginger"
+    },
+    "Coconut": {
+      "zh": "椰子",
+      "category": "水果",
+      "source_alias": "Coconut"
+    },
+    "Condensed Milk": {
+      "zh": "炼乳",
+      "category": "蛋奶豆制品",
+      "source_alias": "Condensed Milk"
+    },
+    "Condiments Of Your Choice Parsley": {
+      "zh": "自选调味料、欧芹",
+      "category": "芳香基础",
+      "source_alias": "Condiments Of Your Choice Parsley"
+    },
+    "Cooking Oil": {
+      "zh": "食用油",
+      "category": "油脂",
+      "source_alias": "Cooking Oil"
+    },
+    "Cooking Spray": {
+      "zh": "烹饪喷雾油",
+      "category": "蔬菜",
+      "source_alias": "Cooking Spray"
+    },
+    "Coriander Leaves Cilantro": {
+      "zh": "香菜叶",
+      "category": "芳香基础",
+      "source_alias": "Coriander Leaves Cilantro"
+    },
+    "Cracked Wheat": {
+      "zh": "碎小麦",
+      "category": "蔬菜",
+      "source_alias": "Cracked Wheat"
+    },
+    "Creme Fraiche": {
+      "zh": "法式酸奶油",
+      "category": "蔬菜",
+      "source_alias": "Creme Fraiche"
+    },
+    "Creole Cajun Seasoning": {
+      "zh": "克里奥尔卡真调味料",
+      "category": "蔬菜",
+      "source_alias": "Creole Cajun Seasoning"
+    },
+    "Cubed Stewing Beef": {
+      "zh": "炖牛肉块",
+      "category": "肉类",
+      "source_alias": "Cubed Stewing Beef"
+    },
+    "Cubes Chicken Bouillon": {
+      "zh": "鸡汤块",
+      "category": "肉类",
+      "source_alias": "Cubes Chicken Bouillon"
+    },
+    "Cucumber": {
+      "zh": "黄瓜",
+      "category": "蔬菜",
+      "source_alias": "Cucumber"
+    },
+    "Curry Powder": {
+      "zh": "咖喱粉",
+      "category": "调味",
+      "source_alias": "Curry Powder"
+    },
+    "Dash Of Honey": {
+      "zh": "蜂蜜",
+      "category": "调味",
+      "source_alias": "Dash Of Honey"
+    },
+    "Dates": {
+      "zh": "椰枣",
+      "category": "蔬菜",
+      "source_alias": "Dates"
+    },
+    "Deli Chicken": {
+      "zh": "鸡肉",
+      "category": "肉类",
+      "source_alias": "Deli Chicken"
+    },
+    "Dill": {
+      "zh": "莳萝",
+      "category": "蔬菜",
+      "source_alias": "Dill"
+    },
+    "Dill To Garnish": {
+      "zh": "莳萝",
+      "category": "蔬菜",
+      "source_alias": "Dill To Garnish"
+    },
+    "Dried Mint": {
+      "zh": "薄荷干",
+      "category": "芳香基础",
+      "source_alias": "Dried Mint"
+    },
+    "Dried Nori": {
+      "zh": "紫菜",
+      "category": "蔬菜",
+      "source_alias": "Dried Nori"
+    },
+    "Dried Oregano": {
+      "zh": "干牛至",
+      "category": "芳香基础",
+      "source_alias": "Dried Oregano"
+    },
+    "Dried Red Chili'S": {
+      "zh": "干红辣椒",
+      "category": "蔬菜",
+      "source_alias": "Dried Red Chili'S"
+    },
+    "Dried Red Lentils": {
+      "zh": "干红扁豆",
+      "category": "蔬菜",
+      "source_alias": "Dried Red Lentils"
+    },
+    "Dry Active Baking Yeast": {
+      "zh": "活性干酵母",
+      "category": "蔬菜",
+      "source_alias": "Dry Active Baking Yeast"
+    },
+    "Dry Adobo Seasoning": {
+      "zh": "干阿多波调味料",
+      "category": "蔬菜",
+      "source_alias": "Dry Adobo Seasoning"
+    },
+    "Dry Brown Lentils": {
+      "zh": "干棕扁豆",
+      "category": "蔬菜",
+      "source_alias": "Dry Brown Lentils"
+    },
+    "Dry Mozzarella Cheese": {
+      "zh": "干马苏里拉奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Dry Mozzarella Cheese"
+    },
+    "Dry Oregano": {
+      "zh": "干牛至",
+      "category": "芳香基础",
+      "source_alias": "Dry Oregano"
+    },
+    "Dry Yeast": {
+      "zh": "干酵母",
+      "category": "蔬菜",
+      "source_alias": "Dry Yeast"
+    },
+    "Duck": {
+      "zh": "鸭肉",
+      "category": "蔬菜",
+      "source_alias": "Duck"
+    },
+    "Easy Pizza Sauce": {
+      "zh": "简易披萨酱",
+      "category": "调味",
+      "source_alias": "Easy Pizza Sauce"
+    },
+    "Edam Cheese": {
+      "zh": "艾丹姆奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Edam Cheese"
+    },
+    "Egg Yolk": {
+      "zh": "蛋黄",
+      "category": "蛋奶豆制品",
+      "source_alias": "Egg Yolk"
+    },
+    "Emental Cheese": {
+      "zh": "埃门塔尔奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Emental Cheese"
+    },
+    "English Muffins": {
+      "zh": "英式松饼",
+      "category": "蔬菜",
+      "source_alias": "English Muffins"
+    },
+    "Extra Broad Egg Noodles": {
+      "zh": "特宽鸡蛋面",
+      "category": "主食",
+      "source_alias": "Extra Broad Egg Noodles"
+    },
+    "Extra Pecorino Romano": {
+      "zh": "罗马羊奶酪",
+      "category": "蔬菜",
+      "source_alias": "Extra Pecorino Romano"
+    },
+    "Extra Virgin Olive Oil": {
+      "zh": "特级初榨橄榄油",
+      "category": "油脂",
+      "source_alias": "Extra Virgin Olive Oil"
+    },
+    "Extra-Virgin Olive Oil": {
+      "zh": "特级初榨橄榄油",
+      "category": "油脂",
+      "source_alias": "Extra-Virgin Olive Oil"
+    },
+    "Fenugreek Leaves": {
+      "zh": "葫芦巴叶",
+      "category": "蔬菜",
+      "source_alias": "Fenugreek Leaves"
+    },
+    "Feta Cheese": {
+      "zh": "菲达奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Feta Cheese"
+    },
+    "Fillet Beef": {
+      "zh": "牛柳",
+      "category": "肉类",
+      "source_alias": "Fillet Beef"
+    },
+    "Fish Broth": {
+      "zh": "鱼汤",
+      "category": "水产",
+      "source_alias": "Fish Broth"
+    },
+    "Fish Fillet": {
+      "zh": "鱼柳",
+      "category": "水产",
+      "source_alias": "Fish Fillet"
+    },
+    "Fish Oyster Sauce": {
+      "zh": "鱼味蚝油",
+      "category": "调味",
+      "source_alias": "Fish Oyster Sauce"
+    },
+    "Fish Sauce": {
+      "zh": "鱼露",
+      "category": "调味",
+      "source_alias": "Fish Sauce"
+    },
+    "Flat Green Beans": {
+      "zh": "扁四季豆",
+      "category": "蔬菜",
+      "source_alias": "Flat Green Beans"
+    },
+    "Free-Range Chicken": {
+      "zh": "散养鸡",
+      "category": "肉类",
+      "source_alias": "Free-Range Chicken"
+    },
+    "Frozen Peas": {
+      "zh": "冷冻豌豆",
+      "category": "蔬菜",
+      "source_alias": "Frozen Peas"
+    },
+    "Gaeta Olives": {
+      "zh": "加埃塔橄榄",
+      "category": "蔬菜",
+      "source_alias": "Gaeta Olives"
+    },
+    "Garam Masala": {
+      "zh": "印度综合香料",
+      "category": "香料",
+      "source_alias": "Garam Masala"
+    },
+    "Garam Masala Chicken Masala": {
+      "zh": "印度综合香料",
+      "category": "香料",
+      "source_alias": "Garam Masala Chicken Masala"
+    },
+    "Garlic Head": {
+      "zh": "蒜头",
+      "category": "蔬菜",
+      "source_alias": "Garlic Head"
+    },
+    "Garlic Powder": {
+      "zh": "大蒜粉",
+      "category": "调味",
+      "source_alias": "Garlic Powder"
+    },
+    "Garlic Puree": {
+      "zh": "蒜泥",
+      "category": "蔬菜",
+      "source_alias": "Garlic Puree"
+    },
+    "Garlic Salt": {
+      "zh": "蒜盐",
+      "category": "调味",
+      "source_alias": "Garlic Salt"
+    },
+    "General Purpose Flour": {
+      "zh": "通用面粉",
+      "category": "主食",
+      "source_alias": "General Purpose Flour"
+    },
+    "Gingerroot": {
+      "zh": "生姜",
+      "category": "蔬菜",
+      "source_alias": "Gingerroot"
+    },
+    "Greek Yogurt": {
+      "zh": "希腊酸奶",
+      "category": "蛋奶豆制品",
+      "source_alias": "Greek Yogurt"
+    },
+    "Green Bell Pepper": {
+      "zh": "青甜椒",
+      "category": "调味",
+      "source_alias": "Green Bell Pepper"
+    },
+    "Gruyere Cheese": {
+      "zh": "格吕耶尔奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Gruyere Cheese"
+    },
+    "Guanciale": {
+      "zh": "猪颊肉",
+      "category": "蔬菜",
+      "source_alias": "Guanciale"
+    },
+    "Handfull Of Parsley": {
+      "zh": "欧芹",
+      "category": "芳香基础",
+      "source_alias": "Handfull Of Parsley"
+    },
+    "Head Romaine Lettuce": {
+      "zh": "罗马生菜",
+      "category": "蔬菜",
+      "source_alias": "Head Romaine Lettuce"
+    },
+    "Heaped Set Honey": {
+      "zh": "凝固蜂蜜",
+      "category": "调味",
+      "source_alias": "Heaped Set Honey"
+    },
+    "Heavy Whipping Cream": {
+      "zh": "高脂鲜奶油",
+      "category": "蛋奶豆制品",
+      "source_alias": "Heavy Whipping Cream"
+    },
+    "Herbes De Provence": {
+      "zh": "普罗旺斯香草",
+      "category": "蔬菜",
+      "source_alias": "Herbes De Provence"
+    },
+    "Herbs And Spices Fennel Seeds": {
+      "zh": "茴香籽",
+      "category": "坚果种子",
+      "source_alias": "Herbs And Spices Fennel Seeds"
+    },
+    "High Fat Cream": {
+      "zh": "高脂奶油",
+      "category": "蛋奶豆制品",
+      "source_alias": "High Fat Cream"
+    },
+    "High Quality Olive Oil": {
+      "zh": "优质橄榄油",
+      "category": "油脂",
+      "source_alias": "High Quality Olive Oil"
+    },
+    "Hungarian Paprika": {
+      "zh": "匈牙利红椒粉",
+      "category": "调味",
+      "source_alias": "Hungarian Paprika"
+    },
+    "Italian Breadcrumbs": {
+      "zh": "意式面包糠",
+      "category": "蔬菜",
+      "source_alias": "Italian Breadcrumbs"
+    },
+    "Italian Seasoning": {
+      "zh": "意式综合香料",
+      "category": "蔬菜",
+      "source_alias": "Italian Seasoning"
+    },
+    "Italian Spaghetti": {
+      "zh": "意大利细面",
+      "category": "蔬菜",
+      "source_alias": "Italian Spaghetti"
+    },
+    "Jalapeno Pepper": {
+      "zh": "墨西哥辣椒",
+      "category": "调味",
+      "source_alias": "Jalapeno Pepper"
+    },
+    "Jasmine Rice": {
+      "zh": "茉莉香米",
+      "category": "主食",
+      "source_alias": "Jasmine Rice"
+    },
+    "Juice From Lemon": {
+      "zh": "柠檬汁",
+      "category": "调味",
+      "source_alias": "Juice From Lemon"
+    },
+    "Juice Of Lemon": {
+      "zh": "柠檬汁",
+      "category": "调味",
+      "source_alias": "Juice Of Lemon"
+    },
+    "Kaffir Lime Leaves": {
+      "zh": "卡菲尔酸橙叶",
+      "category": "水果",
+      "source_alias": "Kaffir Lime Leaves"
+    },
+    "Kalamon Kalamata Olives": {
+      "zh": "卡拉蒙卡拉马塔橄榄",
+      "category": "蔬菜",
+      "source_alias": "Kalamon Kalamata Olives"
+    },
+    "Ketchup": {
+      "zh": "番茄酱",
+      "category": "蔬菜",
+      "source_alias": "Ketchup"
+    },
+    "Kidney Beans": {
+      "zh": "芸豆",
+      "category": "蔬菜",
+      "source_alias": "Kidney Beans"
+    },
+    "L Milk": {
+      "zh": "牛奶",
+      "category": "蛋奶豆制品",
+      "source_alias": "L Milk"
+    },
+    "Lasagna Pasta": {
+      "zh": "千层面",
+      "category": "主食",
+      "source_alias": "Lasagna Pasta"
+    },
+    "Lean Beef": {
+      "zh": "瘦牛肉",
+      "category": "肉类",
+      "source_alias": "Lean Beef"
+    },
+    "Lemon Peel": {
+      "zh": "柠檬皮",
+      "category": "水果",
+      "source_alias": "Lemon Peel"
+    },
+    "Lemon Rind": {
+      "zh": "柠檬皮",
+      "category": "水果",
+      "source_alias": "Lemon Rind"
+    },
+    "Lemongrass Stalks": {
+      "zh": "香茅茎",
+      "category": "蔬菜",
+      "source_alias": "Lemongrass Stalks"
+    },
+    "Liver Spread": {
+      "zh": "肝酱",
+      "category": "蔬菜",
+      "source_alias": "Liver Spread"
+    },
+    "Loaf Of White Bread": {
+      "zh": "白面包",
+      "category": "主食",
+      "source_alias": "Loaf Of White Bread"
+    },
+    "Loorber Leaves": {
+      "zh": "月桂叶",
+      "category": "蔬菜",
+      "source_alias": "Loorber Leaves"
+    },
+    "Lovage": {
+      "zh": "欧当归",
+      "category": "蔬菜",
+      "source_alias": "Lovage"
+    },
+    "Low Sodium Chicken Broth": {
+      "zh": "低钠鸡汤",
+      "category": "肉类",
+      "source_alias": "Low Sodium Chicken Broth"
+    },
+    "Macaroni": {
+      "zh": "通心粉",
+      "category": "蔬菜",
+      "source_alias": "Macaroni"
+    },
+    "Malt Vinegar": {
+      "zh": "麦芽醋",
+      "category": "调味",
+      "source_alias": "Malt Vinegar"
+    },
+    "Maple Syrup": {
+      "zh": "枫糖浆",
+      "category": "调味",
+      "source_alias": "Maple Syrup"
+    },
+    "Margarine": {
+      "zh": "人造黄油",
+      "category": "油脂",
+      "source_alias": "Margarine"
+    },
+    "Marjoram And Cumin": {
+      "zh": "马郁兰和孜然",
+      "category": "调味",
+      "source_alias": "Marjoram And Cumin"
+    },
+    "Massaman Curry Paste": {
+      "zh": "马萨曼咖喱酱",
+      "category": "调味",
+      "source_alias": "Massaman Curry Paste"
+    },
+    "Mealy Floury Potatoes": {
+      "zh": "粉质土豆",
+      "category": "蔬菜",
+      "source_alias": "Mealy Floury Potatoes"
+    },
+    "Melty Cheese": {
+      "zh": "融化奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Melty Cheese"
+    },
+    "Mexican Avocado": {
+      "zh": "墨西哥牛油果",
+      "category": "水果",
+      "source_alias": "Mexican Avocado"
+    },
+    "Mexican Cornbread Mix": {
+      "zh": "墨西哥玉米面包预拌粉",
+      "category": "蔬菜",
+      "source_alias": "Mexican Cornbread Mix"
+    },
+    "Mexican Four-Cheese Blend": {
+      "zh": "墨西哥四种奶酪混合物",
+      "category": "蛋奶豆制品",
+      "source_alias": "Mexican Four-Cheese Blend"
+    },
+    "Mexican Tortillas": {
+      "zh": "墨西哥玉米饼",
+      "category": "蔬菜",
+      "source_alias": "Mexican Tortillas"
+    },
+    "Mild Curry Paste": {
+      "zh": "温和咖喱酱",
+      "category": "调味",
+      "source_alias": "Mild Curry Paste"
+    },
+    "Milliliters Beef Stock": {
+      "zh": "牛肉高汤",
+      "category": "调味",
+      "source_alias": "Milliliters Beef Stock"
+    },
+    "Milliliters Crème Fraîche": {
+      "zh": "法式鲜奶油",
+      "category": "蔬菜",
+      "source_alias": "Milliliters Crème Fraîche"
+    },
+    "Milliliters Extra-Virgin Olive Oil": {
+      "zh": "特级初榨橄榄油",
+      "category": "油脂",
+      "source_alias": "Milliliters Extra-Virgin Olive Oil"
+    },
+    "Milliliters Red Wine Vinegar": {
+      "zh": "红葡萄酒醋",
+      "category": "调味",
+      "source_alias": "Milliliters Red Wine Vinegar"
+    },
+    "Mint": {
+      "zh": "薄荷",
+      "category": "芳香基础",
+      "source_alias": "Mint"
+    },
+    "Miso Paste": {
+      "zh": "味噌酱",
+      "category": "调味",
+      "source_alias": "Miso Paste"
+    },
+    "Mozzarella Cheese": {
+      "zh": "马苏里拉奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Mozzarella Cheese"
+    },
+    "Mug Milk": {
+      "zh": "牛奶",
+      "category": "蛋奶豆制品",
+      "source_alias": "Mug Milk"
+    },
+    "Mustard Seeds": {
+      "zh": "芥菜籽",
+      "category": "调味",
+      "source_alias": "Mustard Seeds"
+    },
+    "New Potato": {
+      "zh": "新土豆",
+      "category": "蔬菜",
+      "source_alias": "New Potato"
+    },
+    "Norwegian Mackerel Fillets": {
+      "zh": "挪威鲭鱼片",
+      "category": "蔬菜",
+      "source_alias": "Norwegian Mackerel Fillets"
+    },
+    "Nuez Moscada": {
+      "zh": "肉豆蔻",
+      "category": "蔬菜",
+      "source_alias": "Nuez Moscada"
+    },
+    "Octopus": {
+      "zh": "章鱼",
+      "category": "蔬菜",
+      "source_alias": "Octopus"
+    },
+    "Oil - Little To Grease": {
+      "zh": "食用油",
+      "category": "油脂",
+      "source_alias": "Oil - Little To Grease"
+    },
+    "Old Bay 调味料": {
+      "zh": "奥尔德贝调味料",
+      "category": "调味",
+      "source_alias": "Old Bay 调味料"
+    },
+    "Olives": {
+      "zh": "橄榄",
+      "category": "蔬菜",
+      "source_alias": "Olives"
+    },
+    "Onions Medium-Sized": {
+      "zh": "中等大小的洋葱",
+      "category": "蔬菜",
+      "source_alias": "Onions Medium-Sized"
+    },
+    "Or Big Mushrooms": {
+      "zh": "大蘑菇",
+      "category": "蔬菜",
+      "source_alias": "Or Big Mushrooms"
+    },
+    "Or Onions": {
+      "zh": "洋葱",
+      "category": "蔬菜",
+      "source_alias": "Or Onions"
+    },
+    "Orange Juice": {
+      "zh": "橙汁",
+      "category": "调味",
+      "source_alias": "Orange Juice"
+    },
+    "Oregano": {
+      "zh": "牛至",
+      "category": "芳香基础",
+      "source_alias": "Oregano"
+    },
+    "Overfilled Creme Cheese": {
+      "zh": "奶油奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Overfilled Creme Cheese"
+    },
+    "Overfilled Spice": {
+      "zh": "香料",
+      "category": "调味",
+      "source_alias": "Overfilled Spice"
+    },
+    "Oyster Sauce": {
+      "zh": "蚝油",
+      "category": "调味",
+      "source_alias": "Oyster Sauce"
+    },
+    "Pancetta": {
+      "zh": "意式培根",
+      "category": "蔬菜",
+      "source_alias": "Pancetta"
+    },
+    "Parmesan Cheese": {
+      "zh": "帕玛森奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Parmesan Cheese"
+    },
+    "Parsely": {
+      "zh": "欧芹",
+      "category": "蔬菜",
+      "source_alias": "Parsely"
+    },
+    "Parsnips": {
+      "zh": "欧洲防风草",
+      "category": "蔬菜",
+      "source_alias": "Parsnips"
+    },
+    "Pecorino": {
+      "zh": "佩科里诺奶酪",
+      "category": "蔬菜",
+      "source_alias": "Pecorino"
+    },
+    "Pecorino Romano": {
+      "zh": "罗马羊奶酪",
+      "category": "蔬菜",
+      "source_alias": "Pecorino Romano"
+    },
+    "Pecorino Romano Cheese": {
+      "zh": "罗马羊奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Pecorino Romano Cheese"
+    },
+    "Peels Of Five Onions": {
+      "zh": "洋葱皮",
+      "category": "蔬菜",
+      "source_alias": "Peels Of Five Onions"
+    },
+    "Penne Rigate": {
+      "zh": "斜管面",
+      "category": "蔬菜",
+      "source_alias": "Penne Rigate"
+    },
+    "Peppercorns": {
+      "zh": "胡椒粒",
+      "category": "蔬菜",
+      "source_alias": "Peppercorns"
+    },
+    "Pesto": {
+      "zh": "香蒜酱",
+      "category": "蔬菜",
+      "source_alias": "Pesto"
+    },
+    "Pineapple Chunks": {
+      "zh": "菠萝块",
+      "category": "蔬菜",
+      "source_alias": "Pineapple Chunks"
+    },
+    "Pineapple Juice": {
+      "zh": "菠萝汁",
+      "category": "调味",
+      "source_alias": "Pineapple Juice"
+    },
+    "Plain Greek Yogurt": {
+      "zh": "原味希腊酸奶",
+      "category": "蛋奶豆制品",
+      "source_alias": "Plain Greek Yogurt"
+    },
+    "Poppy Seeds": {
+      "zh": "罂粟籽",
+      "category": "坚果种子",
+      "source_alias": "Poppy Seeds"
+    },
+    "Pork Loin": {
+      "zh": "猪里脊肉",
+      "category": "肉类",
+      "source_alias": "Pork Loin"
+    },
+    "Pork Mince": {
+      "zh": "猪肉末",
+      "category": "肉类",
+      "source_alias": "Pork Mince"
+    },
+    "Pork Ribs": {
+      "zh": "猪肋排",
+      "category": "肉类",
+      "source_alias": "Pork Ribs"
+    },
+    "Pork Roast": {
+      "zh": "烤猪肉",
+      "category": "肉类",
+      "source_alias": "Pork Roast"
+    },
+    "Pork Shoulder": {
+      "zh": "猪肩肉",
+      "category": "肉类",
+      "source_alias": "Pork Shoulder"
+    },
+    "Pork Tenderloin": {
+      "zh": "猪里脊",
+      "category": "肉类",
+      "source_alias": "Pork Tenderloin"
+    },
+    "Powder Vanilla": {
+      "zh": "香草粉",
+      "category": "调味",
+      "source_alias": "Powder Vanilla"
+    },
+    "Powdered Garlic": {
+      "zh": "蒜粉",
+      "category": "蔬菜",
+      "source_alias": "Powdered Garlic"
+    },
+    "Powdered Sugar": {
+      "zh": "糖粉",
+      "category": "调味",
+      "source_alias": "Powdered Sugar"
+    },
+    "Prepared Horseradish": {
+      "zh": "辣根酱",
+      "category": "蔬菜",
+      "source_alias": "Prepared Horseradish"
+    },
+    "Pressed Garlic": {
+      "zh": "大蒜",
+      "category": "蔬菜",
+      "source_alias": "Pressed Garlic"
+    },
+    "Puff Pastry": {
+      "zh": "酥皮",
+      "category": "蔬菜",
+      "source_alias": "Puff Pastry"
+    },
+    "Rabbit": {
+      "zh": "兔肉",
+      "category": "蔬菜",
+      "source_alias": "Rabbit"
+    },
+    "Radish": {
+      "zh": "小萝卜",
+      "category": "蔬菜",
+      "source_alias": "Radish"
+    },
+    "Radishes": {
+      "zh": "小萝卜",
+      "category": "蔬菜",
+      "source_alias": "Radishes"
+    },
+    "Ramen Noodles": {
+      "zh": "拉面",
+      "category": "主食",
+      "source_alias": "Ramen Noodles"
+    },
+    "Raw Quinoa": {
+      "zh": "生藜麦",
+      "category": "蔬菜",
+      "source_alias": "Raw Quinoa"
+    },
+    "Red Beetroots": {
+      "zh": "红甜菜",
+      "category": "蔬菜",
+      "source_alias": "Red Beetroots"
+    },
+    "Red Bell Pepper": {
+      "zh": "红甜椒",
+      "category": "调味",
+      "source_alias": "Red Bell Pepper"
+    },
+    "Red Chili Pepper": {
+      "zh": "红辣椒",
+      "category": "调味",
+      "source_alias": "Red Chili Pepper"
+    },
+    "Red Chilies": {
+      "zh": "红辣椒",
+      "category": "蔬菜",
+      "source_alias": "Red Chilies"
+    },
+    "Red Chilli": {
+      "zh": "红辣椒",
+      "category": "蔬菜",
+      "source_alias": "Red Chilli"
+    },
+    "Red Curry Paste": {
+      "zh": "红咖喱酱",
+      "category": "调味",
+      "source_alias": "Red Curry Paste"
+    },
+    "Red Lentils": {
+      "zh": "红扁豆",
+      "category": "蔬菜",
+      "source_alias": "Red Lentils"
+    },
+    "Red Paper Flakes": {
+      "zh": "红辣椒碎",
+      "category": "蔬菜",
+      "source_alias": "Red Paper Flakes"
+    },
+    "Red Pepper Flakes": {
+      "zh": "红辣椒碎",
+      "category": "调味",
+      "source_alias": "Red Pepper Flakes"
+    },
+    "Ribs Celery": {
+      "zh": "芹菜茎",
+      "category": "蔬菜",
+      "source_alias": "Ribs Celery"
+    },
+    "Rice Noodles": {
+      "zh": "米粉",
+      "category": "主食",
+      "source_alias": "Rice Noodles"
+    },
+    "Ripe Tomatoes": {
+      "zh": "熟番茄",
+      "category": "蔬菜",
+      "source_alias": "Ripe Tomatoes"
+    },
+    "Risotto Rice": {
+      "zh": "烩饭米",
+      "category": "主食",
+      "source_alias": "Risotto Rice"
+    },
+    "Roma Tomatoes": {
+      "zh": "罗马番茄",
+      "category": "蔬菜",
+      "source_alias": "Roma Tomatoes"
+    },
+    "Rubbed Sage": {
+      "zh": "鼠尾草",
+      "category": "蔬菜",
+      "source_alias": "Rubbed Sage"
+    },
+    "Saffron Threads": {
+      "zh": "藏红花丝",
+      "category": "蔬菜",
+      "source_alias": "Saffron Threads"
+    },
+    "Sage": {
+      "zh": "鼠尾草",
+      "category": "蔬菜",
+      "source_alias": "Sage"
+    },
+    "Sake": {
+      "zh": "清酒",
+      "category": "蔬菜",
+      "source_alias": "Sake"
+    },
+    "Salad Leaves": {
+      "zh": "沙拉菜叶",
+      "category": "蔬菜",
+      "source_alias": "Salad Leaves"
+    },
+    "Salami": {
+      "zh": "萨拉米香肠",
+      "category": "蔬菜",
+      "source_alias": "Salami"
+    },
+    "Salsa": {
+      "zh": "莎莎酱",
+      "category": "蔬菜",
+      "source_alias": "Salsa"
+    },
+    "Salsiccia": {
+      "zh": "萨尔西恰香肠",
+      "category": "蔬菜",
+      "source_alias": "Salsiccia"
+    },
+    "Salted Capers": {
+      "zh": "盐渍刺山柑",
+      "category": "蔬菜",
+      "source_alias": "Salted Capers"
+    },
+    "Salted Water": {
+      "zh": "盐水",
+      "category": "蔬菜",
+      "source_alias": "Salted Water"
+    },
+    "San Marzano Plum Tomatoes": {
+      "zh": "圣马扎诺李形番茄",
+      "category": "蔬菜",
+      "source_alias": "San Marzano Plum Tomatoes"
+    },
+    "Sazon": {
+      "zh": "萨松调味料",
+      "category": "蔬菜",
+      "source_alias": "Sazon"
+    },
+    "Sazón": {
+      "zh": "萨松调味料",
+      "category": "蔬菜",
+      "source_alias": "Sazón"
+    },
+    "Scamorza Cheese": {
+      "zh": "斯卡莫扎奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Scamorza Cheese"
+    },
+    "Sea Salt": {
+      "zh": "海盐",
+      "category": "调味",
+      "source_alias": "Sea Salt"
+    },
+    "Sesame Seeds": {
+      "zh": "芝麻",
+      "category": "坚果种子",
+      "source_alias": "Sesame Seeds"
+    },
+    "Set Honey": {
+      "zh": "凝固蜂蜜",
+      "category": "调味",
+      "source_alias": "Set Honey"
+    },
+    "Shallot": {
+      "zh": "红葱头",
+      "category": "蔬菜",
+      "source_alias": "Shallot"
+    },
+    "Shallots": {
+      "zh": "红葱头",
+      "category": "蔬菜",
+      "source_alias": "Shallots"
+    },
+    "Sharp Cheddar Cheese": {
+      "zh": "浓味切达奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Sharp Cheddar Cheese"
+    },
+    "Shot Of Kirsch": {
+      "zh": "樱桃白兰地",
+      "category": "蔬菜",
+      "source_alias": "Shot Of Kirsch"
+    },
+    "Small Courgette": {
+      "zh": "西葫芦",
+      "category": "蔬菜",
+      "source_alias": "Small Courgette"
+    },
+    "Soft Cheese Appenzeller": {
+      "zh": "阿彭策尔奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Soft Cheese Appenzeller"
+    },
+    "Spicy Chorizo": {
+      "zh": "辣味西班牙香肠",
+      "category": "蔬菜",
+      "source_alias": "Spicy Chorizo"
+    },
+    "Spoon Basil": {
+      "zh": "罗勒",
+      "category": "芳香基础",
+      "source_alias": "Spoon Basil"
+    },
+    "Spoon Oregano": {
+      "zh": "牛至",
+      "category": "芳香基础",
+      "source_alias": "Spoon Oregano"
+    },
+    "Spoon Pepper": {
+      "zh": "胡椒",
+      "category": "调味",
+      "source_alias": "Spoon Pepper"
+    },
+    "Spoon Salt": {
+      "zh": "盐",
+      "category": "调味",
+      "source_alias": "Spoon Salt"
+    },
+    "Spoon Sugar": {
+      "zh": "糖",
+      "category": "调味",
+      "source_alias": "Spoon Sugar"
+    },
+    "Spoon Thyme Rosemary": {
+      "zh": "百里香和迷迭香",
+      "category": "芳香基础",
+      "source_alias": "Spoon Thyme Rosemary"
+    },
+    "Spoon Tomato Concentrate": {
+      "zh": "番茄浓缩酱",
+      "category": "蔬菜",
+      "source_alias": "Spoon Tomato Concentrate"
+    },
+    "Spring Onion": {
+      "zh": "葱",
+      "category": "蔬菜",
+      "source_alias": "Spring Onion"
+    },
+    "Squash": {
+      "zh": "南瓜",
+      "category": "蔬菜",
+      "source_alias": "Squash"
+    },
+    "St Augur Blue Cheese": {
+      "zh": "圣阿古尔蓝纹奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "St Augur Blue Cheese"
+    },
+    "Stalks Celery": {
+      "zh": "芹菜",
+      "category": "蔬菜",
+      "source_alias": "Stalks Celery"
+    },
+    "Star Anise": {
+      "zh": "八角",
+      "category": "蔬菜",
+      "source_alias": "Star Anise"
+    },
+    "Starch Flour": {
+      "zh": "淀粉",
+      "category": "主食",
+      "source_alias": "Starch Flour"
+    },
+    "Starchy Pasta Water": {
+      "zh": "意大利面淀粉水",
+      "category": "主食",
+      "source_alias": "Starchy Pasta Water"
+    },
+    "Sugar For The Top Crust": {
+      "zh": "糖",
+      "category": "调味",
+      "source_alias": "Sugar For The Top Crust"
+    },
+    "Summer Squash": {
+      "zh": "西葫芦",
+      "category": "蔬菜",
+      "source_alias": "Summer Squash"
+    },
+    "Sunflower Oil": {
+      "zh": "葵花籽油",
+      "category": "油脂",
+      "source_alias": "Sunflower Oil"
+    },
+    "Swede": {
+      "zh": "芜菁甘蓝",
+      "category": "蔬菜",
+      "source_alias": "Swede"
+    },
+    "Swedish Falukorv": {
+      "zh": "瑞典法鲁香肠",
+      "category": "蔬菜",
+      "source_alias": "Swedish Falukorv"
+    },
+    "Sweet": {
+      "zh": "甜味剂",
+      "category": "蔬菜",
+      "source_alias": "Sweet"
+    },
+    "Sweet And Spicy Red Pepper": {
+      "zh": "甜辣红椒",
+      "category": "调味",
+      "source_alias": "Sweet And Spicy Red Pepper"
+    },
+    "Sweet Bell Pepper": {
+      "zh": "甜椒",
+      "category": "调味",
+      "source_alias": "Sweet Bell Pepper"
+    },
+    "Sweet Onion": {
+      "zh": "甜洋葱",
+      "category": "蔬菜",
+      "source_alias": "Sweet Onion"
+    },
+    "Sweet Paprika": {
+      "zh": "甜椒粉",
+      "category": "调味",
+      "source_alias": "Sweet Paprika"
+    },
+    "Sweetcorn": {
+      "zh": "甜玉米",
+      "category": "蔬菜",
+      "source_alias": "Sweetcorn"
+    },
+    "Swiss Chard": {
+      "zh": "瑞士甜菜",
+      "category": "蔬菜",
+      "source_alias": "Swiss Chard"
+    },
+    "Swiss Cheese": {
+      "zh": "瑞士奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Swiss Cheese"
+    },
+    "Szechuan Pepper": {
+      "zh": "四川花椒",
+      "category": "调味",
+      "source_alias": "Szechuan Pepper"
+    },
+    "T Curry Powder": {
+      "zh": "咖喱粉",
+      "category": "调味",
+      "source_alias": "T Curry Powder"
+    },
+    "T Neutral Oil": {
+      "zh": "中性油",
+      "category": "油脂",
+      "source_alias": "T Neutral Oil"
+    },
+    "T Salt": {
+      "zh": "盐",
+      "category": "调味",
+      "source_alias": "T Salt"
+    },
+    "Tamarind Paste": {
+      "zh": "罗望子酱",
+      "category": "调味",
+      "source_alias": "Tamarind Paste"
+    },
+    "Teapsoon Nutmeg": {
+      "zh": "肉豆蔻",
+      "category": "蔬菜",
+      "source_alias": "Teapsoon Nutmeg"
+    },
+    "Thinly Of Ham": {
+      "zh": "火腿",
+      "category": "蔬菜",
+      "source_alias": "Thinly Of Ham"
+    },
+    "Tilsitter Cheese": {
+      "zh": "蒂尔西特奶酪",
+      "category": "蛋奶豆制品",
+      "source_alias": "Tilsitter Cheese"
+    },
+    "Tomato Medium-Sized": {
+      "zh": "番茄",
+      "category": "蔬菜",
+      "source_alias": "Tomato Medium-Sized"
+    },
+    "Tomato Passata": {
+      "zh": "番茄泥",
+      "category": "蔬菜",
+      "source_alias": "Tomato Passata"
+    },
+    "Tomato Paste Puree": {
+      "zh": "番茄泥",
+      "category": "调味",
+      "source_alias": "Tomato Paste Puree"
+    },
+    "Tomato Purée": {
+      "zh": "番茄泥",
+      "category": "蔬菜",
+      "source_alias": "Tomato Purée"
+    },
+    "Tomatoes Sugo": {
+      "zh": "番茄酱",
+      "category": "蔬菜",
+      "source_alias": "Tomatoes Sugo"
+    },
+    "Total Of Beef Chuck": {
+      "zh": "牛肩胛肉",
+      "category": "肉类",
+      "source_alias": "Total Of Beef Chuck"
+    },
+    "Tsps Baker S Ammonium": {
+      "zh": "碳酸铵",
+      "category": "蔬菜",
+      "source_alias": "Tsps Baker S Ammonium"
+    },
+    "Tsps Baking Powder": {
+      "zh": "泡打粉",
+      "category": "调味",
+      "source_alias": "Tsps Baking Powder"
+    },
+    "Tumeric": {
+      "zh": "姜黄",
+      "category": "蔬菜",
+      "source_alias": "Tumeric"
+    },
+    "Turkish Spice Blend": {
+      "zh": "土耳其香料混合物",
+      "category": "调味",
+      "source_alias": "Turkish Spice Blend"
+    },
+    "Turmeric": {
+      "zh": "姜黄",
+      "category": "蔬菜",
+      "source_alias": "Turmeric"
+    },
+    "Turmeric Powder": {
+      "zh": "姜黄粉",
+      "category": "调味",
+      "source_alias": "Turmeric Powder"
+    },
+    "Up To Water": {
+      "zh": "水",
+      "category": "蔬菜",
+      "source_alias": "Up To Water"
+    },
+    "Vegetable": {
+      "zh": "蔬菜",
+      "category": "蔬菜",
+      "source_alias": "Vegetable"
+    },
+    "Vegetable Broth": {
+      "zh": "蔬菜高汤",
+      "category": "蔬菜",
+      "source_alias": "Vegetable Broth"
+    },
+    "Very Water": {
+      "zh": "水",
+      "category": "蔬菜",
+      "source_alias": "Very Water"
+    },
+    "Virgin Olive Oil": {
+      "zh": "初榨橄榄油",
+      "category": "油脂",
+      "source_alias": "Virgin Olive Oil"
+    },
+    "Warmed Milk": {
+      "zh": "温牛奶",
+      "category": "蛋奶豆制品",
+      "source_alias": "Warmed Milk"
+    },
+    "Water To Thin Peanut Sauce": {
+      "zh": "水",
+      "category": "调味",
+      "source_alias": "Water To Thin Peanut Sauce"
+    },
+    "Welsh Onion": {
+      "zh": "大葱",
+      "category": "蔬菜",
+      "source_alias": "Welsh Onion"
+    },
+    "Wheat Flour": {
+      "zh": "小麦粉",
+      "category": "主食",
+      "source_alias": "Wheat Flour"
+    },
+    "Whipping Cream": {
+      "zh": "淡奶油",
+      "category": "蛋奶豆制品",
+      "source_alias": "Whipping Cream"
+    },
+    "White Beans": {
+      "zh": "白豆",
+      "category": "蔬菜",
+      "source_alias": "White Beans"
+    },
+    "White Cannelini Beans": {
+      "zh": "白芸豆",
+      "category": "蔬菜",
+      "source_alias": "White Cannelini Beans"
+    },
+    "White Onion": {
+      "zh": "白洋葱",
+      "category": "蔬菜",
+      "source_alias": "White Onion"
+    },
+    "White Onion Without Skin": {
+      "zh": "去皮白洋葱",
+      "category": "蔬菜",
+      "source_alias": "White Onion Without Skin"
+    },
+    "White Onions": {
+      "zh": "白洋葱",
+      "category": "蔬菜",
+      "source_alias": "White Onions"
+    },
+    "White Sugar": {
+      "zh": "白砂糖",
+      "category": "调味",
+      "source_alias": "White Sugar"
+    },
+    "White Wheat Flour": {
+      "zh": "白小麦粉",
+      "category": "主食",
+      "source_alias": "White Wheat Flour"
+    },
+    "White Whine": {
+      "zh": "白葡萄酒",
+      "category": "蔬菜",
+      "source_alias": "White Whine"
+    },
+    "Wholemeal Wheat Flour Pizza Dough": {
+      "zh": "全麦披萨面团",
+      "category": "主食",
+      "source_alias": "Wholemeal Wheat Flour Pizza Dough"
+    },
+    "Wine": {
+      "zh": "葡萄酒",
+      "category": "调味",
+      "source_alias": "Wine"
+    },
+    "X Tinned Tomatoes": {
+      "zh": "番茄",
+      "category": "蔬菜",
+      "source_alias": "X Tinned Tomatoes"
+    },
+    "Yellow Curry": {
+      "zh": "黄咖喱",
+      "category": "蔬菜",
+      "source_alias": "Yellow Curry"
+    },
+    "Yellow Mustard": {
+      "zh": "黄芥末",
+      "category": "调味",
+      "source_alias": "Yellow Mustard"
+    },
+    "Yellow Onion": {
+      "zh": "黄洋葱",
+      "category": "蔬菜",
+      "source_alias": "Yellow Onion"
+    },
+    "Yellow Peppers": {
+      "zh": "黄甜椒",
+      "category": "蔬菜",
+      "source_alias": "Yellow Peppers"
+    },
+    "Yucatan Style Tomato Sauce": {
+      "zh": "尤卡坦风味番茄酱",
+      "category": "调味",
+      "source_alias": "Yucatan Style Tomato Sauce"
+    },
+    "Yukon Gold Potatoes": {
+      "zh": "育空金土豆",
+      "category": "蔬菜",
+      "source_alias": "Yukon Gold Potatoes"
+    },
+    "Yukon Potatoes": {
+      "zh": "育空土豆",
+      "category": "蔬菜",
+      "source_alias": "Yukon Potatoes"
+    },
+    "Za'Atar Spice Blend": {
+      "zh": "扎阿塔尔香料混合物",
+      "category": "调味",
+      "source_alias": "Za'Atar Spice Blend"
+    },
+    "Zest Of Lemons": {
+      "zh": "柠檬皮屑",
+      "category": "蔬菜",
+      "source_alias": "Zest Of Lemons"
+    },
+    "Zest Of Oranges": {
+      "zh": "橙皮屑",
+      "category": "蔬菜",
+      "source_alias": "Zest Of Oranges"
+    }
+  },
+  "methods": {
+    "(Optional) Let the residual heat cook the egg. If it breaks just scramble it, the recipe doesn't call for anything fancy": "（可选）让余热把鸡蛋煮熟。如果鸡蛋破了，就把它炒散；这道食谱不要求特别复杂的做法",
+    "(Optional) Serve with fruit salad and ice cream.": "（可选）与水果沙拉和冰淇淋一起食用。",
+    "(Optional) Turn off the heat and crack open an egg on top": "（可选）关火，在上面敲入一个鸡蛋",
+    "A minute or two before the macaroni are done, add the shredded cheese into the pot. It should appear a bit too runny in the pot. While cooling it will increase in viscosity quite a bit. If the final texture is not creamy enough, it is most likely due to using the wrong cheese.": "通心粉煮好前一两分钟，将擦碎的奶酪加入锅中。此时在锅中看起来应该会有点过于稀。冷却过程中，它的黏稠度会明显增加。如果最终的质地不够绵滑，很可能是因为使用了不合适的奶酪。",
+    "Add 1-2 tbsp of oil to the skillet (enough to evenly coat the skillet), and bring to heat": "向煎锅中加入一至两汤匙油（足以均匀覆盖煎锅），加热。",
+    "Add 1/2 of the Holy Trinity, cook until the vegetables are tender.": "加入一半的“神圣三合一”蔬菜，煮至蔬菜变软。",
+    "Add 3/4 of tomato sauce": "加入四分之三份番茄酱。",
+    "Add 4 Tbsp Ketchup and stir fry for 30 seconds then transfer to the soup pot to continue cooking with the potatoes.": "加入四汤匙番茄酱，翻炒三十秒，然后转移到汤锅中，与土豆继续烹煮。",
+    "Add 4 cups of water and stir. Add tomatoes and lentils. Bring to a boil and then lower the heat a bit and simmer for 20 minutes.": "加入四杯水并搅拌。加入番茄和小扁豆。煮沸后稍微调低火力，炖煮二十分钟。",
+    "Add 8 cups broth and 2 cups water.": "加入八杯高汤和两杯水。",
+    "Add Creole seasoning, lemon juice, Worcestershire Sauce, garlic and toss.": "加入克里奥尔调味料、柠檬汁、伍斯特沙司和大蒜，翻拌均匀。",
+    "Add Hungarian paprika and stir another minute.": "加入匈牙利红椒粉，再搅拌一分钟。",
+    "Add a pinch of sugar and more soy sauce to taste": "加入一小撮糖，并按口味加入更多酱油。",
+    "Add about a glass of your whole milk and stir until combined, repeat this process until you have a thick sauce in your pan and new milk you add easily combines. Never stop stirring.": "加入约一杯全脂牛奶，搅拌至混合均匀；重复此过程，直到锅中形成浓稠酱汁，并且之后加入的新牛奶能轻松混合进去。切勿停止搅拌。",
+    "Add ammonium to the warmed milk and add to the butter, sugar, and egg mixture.": "将铵粉加入温热的牛奶中，再加入黄油、糖和鸡蛋的混合物中。",
+    "Add and cook flour.": "加入面粉并烹煮。",
+    "Add and stir the rest of the ingredients, except eggs.": "加入除鸡蛋外的其余食材并搅拌。",
+    "Add any fresh ingredients now.": "现在加入所有新鲜食材。",
+    "Add any ingredients you want to add on top of the sauce (cheese last).": "加入你想放在酱汁上面的任何食材（最后加入奶酪）。",
+    "Add bacon to hot pan. Meanwhile, in separate pot , bring chicken broth to a boil.": "将培根加入烧热的锅中。同时，在另一口锅中将鸡高汤煮沸。",
+    "Add bay leaves and chipotle peppers.": "加入月桂叶和墨西哥烟熏辣椒。",
+    "Add beans, tomato, broth and spices and boil for 6 minutes": "加入豆子、番茄、高汤和香料，煮沸六分钟。",
+    "Add beef bouillon cubes, diced beef, fish/oyster sauce, and honey/sugar, then simmer for a couple hours with the lid on.": "加入牛肉高汤块、切丁牛肉、鱼露或蚝油以及蜂蜜或糖，然后盖上锅盖炖煮几小时。",
+    "Add bell peppers and season with salt and pepper.": "加入甜椒，用盐和胡椒调味。",
+    "Add butter and cook onions and garlic: Season as desired.": "加入黄油，烹煮洋葱和大蒜：按需要调味。",
+    "Add carrots and pineapple chunks, then continue cooking until vegetables soften.": "加入胡萝卜和菠萝块，然后继续烹煮，直到蔬菜变软。",
+    "Add cheese. Stir until combined.": "加入奶酪，搅拌至混合均匀。",
+    "Add chicken or beef broth and bring it to a medium temperature.": "加入鸡高汤或牛肉高汤，加热至中等温度。",
+    "Add chicken pieces and cook until lightly browned.": "加入鸡肉块，烹煮至表面略呈金黄色。",
+    "Add chilies and chorizo": "加入辣椒和西班牙辣香肠。",
+    "Add chopped onion, celery and bell pepper. Saute stirring occasionally until softened and lightly golden (7-8 minutes).": "加入切碎的洋葱、芹菜和甜椒。翻炒，偶尔搅拌，直到变软并略呈金黄色（七至八分钟）。",
+    "Add chopped onions to the pan with the chicken fat and sauce until the onions are golden.": "将切碎的洋葱加入盛有鸡油和酱汁的锅中，烹煮至洋葱呈金黄色。",
+    "Add clams, cook for about 5 minutes.": "加入蛤蜊，烹煮约五分钟。",
+    "Add coconut milk to the pan. Cook, stirring often, until curry thickens slightly (2-3 mins).": "将椰奶加入锅中。经常搅拌，烹煮至咖喱略微变稠（二至三分钟）。",
+    "Add coconut milk, fish and pepper (whole) and boil for an additional 6 minutes.": "加入椰奶、鱼和整粒胡椒，再煮沸六分钟。",
+    "Add cream, boil until the sauce is very creamy.": "加入奶油，煮沸至酱汁变得十分顺滑浓稠。",
+    "Add crushed olives and chopped parsley": "加入捣碎的橄榄和切碎的欧芹。",
+    "Add dashi or clam juice, bring to gentle boil and simmer for 20 minutes.": "加入日式高汤或蛤蜊汁，温和煮沸后炖煮二十分钟。",
+    "Add diced salmon fillet and heavy cream. Cook for additional 5-10 minutes to cook the salmon.": "加入切丁的三文鱼片和浓奶油。再烹煮五至十分钟，将三文鱼煮熟。",
+    "Add dried peas, bell pepper and grated cheese and let it cook for a minute.": "加入干豌豆、甜椒和磨碎的奶酪，烹煮一分钟。",
+    "Add evaporated milk, butter, sugar, and olives.": "加入淡炼乳、黄油、糖和橄榄。",
+    "Add fish sauce before adding water and let the chicken boil for a few minutes and then add tomato sauce.": "加水前加入鱼露，让鸡肉沸煮几分钟，然后加入番茄酱。",
+    "Add flour to bowl in small amounts, beating/whisking after each addition.": "将面粉少量多次加入碗中，每次加入后都要打匀或搅拌均匀。",
+    "Add garlic and bulghur to the boiling water. Stir to combine, remove pot from heat, cover, and let stand until bulghur is tender and liquid is absorbed (15 mins).": "将大蒜和碾碎小麦加入沸水中。搅拌混合，移锅离火，盖上盖子，静置至碾碎小麦变软且液体被吸收（十五分钟）。",
+    "Add garlic and cook for another 30 seconds.": "加入大蒜，再烹煮三十秒。",
+    "Add garlic and ginger and saute 5 more minutes.": "加入大蒜和姜，再翻炒五分钟。",
+    "Add garlic-ginger and sauté for a minute, then add garam masala. Cook for a few seconds making sure not to burn the paste.": "加入蒜姜混合物，翻炒一分钟，然后加入印度综合香料。烹煮几秒钟，注意不要把糊状物烧焦。",
+    "Add garnishes, but it is not essential, due to how rich and filling the dish is.": "加入装饰配料，但由于这道菜味道浓郁且十分顶饱，这并非必要。",
+    "Add ginger, cardamom seeds, black tea and milk to the water and cover the pot.": "将姜、豆蔻籽、红茶和牛奶加入水中，然后盖上锅盖。",
+    "Add grated beets and sauté 10 minutes, stirring occasionally until beets are softened.": "加入磨碎的甜菜根，翻炒十分钟，偶尔搅拌，直到甜菜根变软。",
+    "Add grits to chicken broth and stir. Cover and simmer per instructions on box.": "将玉米糊加入鸡汤中并搅拌。盖上盖子，按照包装盒上的说明用小火煨煮。",
+    "Add in meat. Season and cook until browned or fully cooked through": "加入肉。调味并烹煮至表面变褐或完全熟透。",
+    "Add in the sliced onion, sliced garlic, and ginger.": "加入切片洋葱、切片大蒜和姜。",
+    "Add lemon juice and cumin before serving.": "上桌前加入柠檬汁和孜然。",
+    "Add lentils and water (water should be about an inch deeper than the level of the lentils).": "加入扁豆和水（水面应比扁豆高约一英寸）。",
+    "Add macaroni and the remaining milk to cover everything. Most of the milk will be absorbed by the macaroni.": "加入通心粉和剩余的牛奶，直到完全没过所有食材。大部分牛奶会被通心粉吸收。",
+    "Add mayonnaise": "加入蛋黄酱。",
+    "Add melted butter while stirring batter.": "搅拌面糊时加入融化的黄油。",
+    "Add milk and bring the concoction to a boil. Boil the pot at low heat, still with active stirring for approximately 10 minutes.": "加入牛奶，将混合物煮沸。继续搅拌，用小火煮约10分钟。",
+    "Add milk and eggs to dry ingredients and mix with a hand mixer.": "将牛奶和鸡蛋加入干性材料中，用手持搅拌器混合。",
+    "Add milk to bowl in small amounts, beating/whisking after each addition. Until there are no lumps in the batter. You may season with salt & pepper.": "少量多次将牛奶加入碗中，每次加入后都要搅打或打发，直到面糊中没有结块。可以用盐和胡椒调味。",
+    "Add mushrooms and cook until all water evaporates and mushrooms are slightly browned, about 7 minutes.": "加入蘑菇，烹煮至水分全部蒸发且蘑菇略微变褐，约7分钟。",
+    "Add noodles, reduce heat to a low boil. Stirring constantly and around edges of pan, cook until pasta is tender, about 7 minutes.": "加入面条，调低火力使其保持微沸。一边持续搅拌并刮拌锅边，一边煮至面条变软，约7分钟。",
+    "Add oil of your choice to the hotplate then add the onions": "在炉盘上加入你选择的油，然后加入洋葱。",
+    "Add oil to a pan (not a shallow one, wide and a bit deep is ideal if you have one) until it barely covers the vegetables": "在锅中加入油（不要用浅锅；如果有的话，宽且略深的锅最理想），加油至刚好没过蔬菜。",
+    "Add olive oil to cast iron skillet and heat on high until ripping hot. Cut remaining lemon in half. Brown all sides of pork roast and lemon using tongs.": "将橄榄油加入铸铁煎锅中，用大火加热至滚烫。将剩余的柠檬切成两半。用夹子将猪肉烤肉和柠檬的各面煎至变褐。",
+    "Add pancetta/bacon(4 oz) to food processor. Pulse a few times before adding the garlic/rosemary mixture. Process until a smooth paste forms.": "将意式培根或培根（4盎司）加入食品加工机中。在加入大蒜和迷迭香混合物前间歇搅打几次。加工至形成顺滑的糊状物。",
+    "Add parsley, and serve. Serve with Rösti or other traditional Swiss dish.": "加入欧芹后上桌。搭配瑞士土豆饼或其他传统瑞士菜肴食用。",
+    "Add peppers and onions to the pan with beef. Cook, stirring occasionally until softened (2-3 mins). Add mild curry paste, red curry base, soy sauce, peanut butter, and the minced chili pepper. Cook, stirring often, until fragrant (1 min).": "将甜椒和洋葱加入牛肉所在的锅中。偶尔搅拌，烹煮至变软（2至3分钟）。加入温和咖喱酱、红咖喱酱底、酱油、花生酱和剁碎的辣椒。经常搅拌，烹煮至散发香味（1分钟）。",
+    "Add pineapple juice and simmer for 15–20 minutes until the chicken becomes tender.": "加入菠萝汁，用小火煨煮15至20分钟，直到鸡肉变嫩。",
+    "Add pork and bacon and bake until crispy.": "加入猪肉和培根，烘烤至酥脆。",
+    "Add pork and season with cumin, adobo, sazon, and oregano.": "加入猪肉，用孜然、阿多波调味料、萨宗调味料和牛至调味。",
+    "Add potatoes and simmer till cooked, usually around 25 minutes.": "加入土豆，煨煮至熟，通常约需25分钟。",
+    "Add potatoes, carrots, and liver spread. Mix the liver spread and let it boil until broth thickens, let it boil until carrots and potatoes are soft. Add more salt and pepper if needed.": "加入土豆、胡萝卜和肝酱。将肝酱搅匀并煮沸，直到汤汁变浓；继续煮至胡萝卜和土豆变软。如有需要，再加盐和胡椒。",
+    "Add powdered garlic and tomato paste. Stir this another 5 minutes to create a tomato-roux.": "加入蒜粉和番茄酱。继续搅拌5分钟，制成番茄面糊。",
+    "Add remainder of sauce": "加入剩余的酱汁。",
+    "Add rice noodles to bowl, followed by the broth and its contents, followed by the garnish. This can be made and eaten within 1 hour if you want it quickly, but typically with broths the longer you simmer the tastier it'll be.": "将米粉加入碗中，然后加入汤及其中的食材，最后加入装饰物。如果想快速食用，可以在1小时内做好并吃完；但通常汤煨煮得越久，味道越好。",
+    "Add rice to boiling water. Reduce heat to low, cover and cook until rice is tender and absorbed, about 12-14 minutes. Remove from heat and keep covered.": "将米加入沸水中。调低火力，盖上盖子煮至米饭变软并吸收水分，约12至14分钟。离火并保持盖盖状态。",
+    "Add sage leafs on top (optional).": "在顶部放上鼠尾草叶（可选）。",
+    "Add salt and pepper to taste at the end. Serve with dill as garnish.": "最后根据口味加入盐和胡椒。用莳萝装饰后上桌。",
+    "Add salt and pepper to taste.": "根据口味加入盐和胡椒。",
+    "Add salt and pepper.": "加入盐和胡椒。",
+    "Add salt.": "加入盐。",
+    "Add seasonings and black pepper to taste. Mix until well combined.": "根据口味加入调味料和黑胡椒。混合至充分均匀。",
+    "Add sliced potatoes and sliced carrots then cook for 10-15 minutes or until easily pierced with a fork.": "加入切片土豆和切片胡萝卜，然后烹煮10至15分钟，或直到能轻易用叉子刺穿。",
+    "Add some more butter flakes around the inside of the pan to get it under the Rösti.": "在锅内边缘再加一些黄油薄片，使其进入瑞士土豆饼底部。",
+    "Add some of the grated cheese of your choice and stir it in.": "加入一些你选择的磨碎奶酪，并将其搅拌进去。",
+    "Add spaghetti and toss into the sauce.": "加入意大利面并与酱汁拌匀。",
+    "Add spices and beans. Then wait until audible spitting of sauce has lasted for around 40 min": "加入香料和豆类。然后等待酱汁发出噼啪飞溅声持续约40分钟。",
+    "Add spices and salt, saute 5 minutes more.": "加入香料和盐，再炒5分钟。",
+    "Add spices, eggs and sour cream to bowl and stir.": "将香料、鸡蛋和酸奶油加入碗中并搅拌。",
+    "Add sugar, vanilla and lemon.": "加入糖、香草和柠檬。",
+    "Add the anchovy fillets and capers": "加入凤尾鱼片和刺山柑。",
+    "Add the cantaloupe and cook for 15 minutes.": "加入哈密瓜，烹煮15分钟。",
+    "Add the celery, carrots, potato, onion, leek, and celeriac to the soup.": "将芹菜、胡萝卜、土豆、洋葱、韭葱和根芹加入汤中。",
+    "Add the chicken and lower the heat.": "加入鸡肉并调低火力。",
+    "Add the chicken thighs skin-side down. Brown the thighs for five minutes on each side then remove each thigh and place them aside once browned.": "将鸡腿带皮的一面朝下放入。每面将鸡腿煎至变褐五分钟，然后逐只取出，煎好后放在一旁。",
+    "Add the chicken, stir well and put the pot in the preheated oven. Bake uncovered for 25 minutes.": "加入鸡肉，充分搅拌，然后将锅放入预热好的烤箱中。敞口烘烤25分钟。",
+    "Add the chopped cilantro. Stir and cook for about 5 minutes.": "加入切碎的香菜。搅拌并烹煮约5分钟。",
+    "Add the cornflour and water.": "加入玉米淀粉和水。",
+    "Add the curry powder, turmeric, vinegar, and star anise.": "加入咖喱粉、姜黄、醋和八角。",
+    "Add the diced tomatoes and cook for one minute. Add the tomato sauce and cook for another minute.": "加入切丁的番茄，烹煮一分钟。加入番茄酱，再烹煮一分钟。",
+    "Add the eggplant and zucchini to the pot.": "将茄子和西葫芦加入锅中。",
+    "Add the flour on a bowl, and the grease in ambient temperature in the middle.": "将面粉放入碗中，并在中间加入室温油脂。",
+    "Add the green beans and garrofó to the pan. Sauté the vegetables with the meats for a few minutes so they absorb the flavors.": "将四季豆和加罗福豆加入锅中。将蔬菜与肉一起翻炒几分钟，使其吸收风味。",
+    "Add the lemon juice and cilantro and more water if it's too thick. Simmer 10 more minutes, or until lentils are completely tender. This may take a while.": "加入柠檬汁和香菜；如果太稠，再加些水。继续小火煮十分钟，或直到扁豆完全变软。这可能需要一段时间。",
+    "Add the marinated chicken, butter, fresh cream, the crushed fenugreek leaves, and sliced green chilies. Cook for an additional 5 to 10 min until the chicken is cooked.": "加入腌好的鸡肉、黄油、鲜奶油、捣碎的葫芦巴叶和切片的青辣椒。再烹煮五至十分钟，直到鸡肉熟透。",
+    "Add the meat back to the soup, setting some slices of sausage aside.": "将肉放回汤中，另外留出几片香肠。",
+    "Add the meat, boil until the meat is warm.": "加入肉，煮至肉变热。",
+    "Add the mince whole and sear (flipping to sear the other side before breaking up).": "将整块肉馅加入并煎至表面焦香（先翻面将另一面煎香，再将其弄散）。",
+    "Add the minced garlic, shallots, and sliced chilies to the pot, and stir-fry for a few minutes until fragrant.": "将蒜末、红葱头和切片辣椒加入锅中，翻炒几分钟，直到散发香味。",
+    "Add the mint, honey, 1 tsp of salt and the sugar/chilli powder (Depending on the sweet/spicy choice)": "加入薄荷、蜂蜜、一茶匙盐以及糖或辣椒粉（根据选择的甜味或辣味而定）。",
+    "Add the mushrooms, saute, then add a tbsp of flour and mix well. The flour will make the sauce thicker, so use carfully.": "加入蘑菇并翻炒，然后加入一大汤匙面粉，充分拌匀。面粉会使酱汁变稠，因此要小心使用。",
+    "Add the noodles and salad leaves (or whatever veggie you got).": "加入面条和沙拉叶菜（或你手头有的任何蔬菜）。",
+    "Add the onion, carrot, and bell pepper; cook and stir until vegetables begin to soften, about 5 minutes.": "加入洋葱、胡萝卜和甜椒；烹煮并翻动，直到蔬菜开始变软，约五分钟。",
+    "Add the pork, onion, epazote or cilantro, and salt.": "加入猪肉、洋葱、藜蒿或香菜以及盐。",
+    "Add the potatoes and the water to the pan. Bring to a gentle simmer, then cook uncovered until potatoes are tender and most of the liquid has evaporated.": "将土豆和水加入锅中。煮至微沸，然后不加盖烹煮，直到土豆变软且大部分液体蒸发。",
+    "Add the rice and cook for 2 minutes, stirring constantly.": "加入米饭，持续搅拌，烹煮两分钟。",
+    "Add the rice in and let it toast for about a minute or so. This will develop some nice nutty flavors, but overdoing this will affect the creaminess of the finished dish.": "加入米，让它烘烤大约一分钟左右。这样会形成一些美妙的坚果风味，但做得过头会影响成品菜肴的奶油般顺滑口感。",
+    "Add the sifted flour, the nutmeg and a pinch of salt into a bowl. In another one, add the sugar, the warm water, the fat of choice, the yeast and the vanilla essence.": "将过筛的面粉、肉豆蔻和一小撮盐加入碗中。在另一个碗中加入糖、温水、选用的油脂、酵母和香草精。",
+    "Add the smoked sausage for the last 15 minutes of cooking time.": "在烹煮时间的最后十五分钟加入熏香肠。",
+    "Add the stock, remaining Holy Trinity, seasoning mix, Worcestershire, and the garlic.": "加入高汤、剩余的圣三蔬菜基底、调味料混合物、伍斯特酱和大蒜。",
+    "Add the strained pasta to the mushroom sauce and stir to coat the pasta completely.": "将滤干的意大利面加入蘑菇酱中，搅拌至意大利面完全裹上酱汁。",
+    "Add the sugar. Add a bit less sugar if you also used dried fruits.": "加入糖。如果还使用了干果，就少加一点糖。",
+    "Add the tomato paste and stir it around for 1 minute. Add cumin, mint, thyme, and the paprika/pepper flakes not reserved - and saute for 10 seconds to bloom the spices. Immediately add the lentils, water, broth, and salt. Bring the soup to a boil.": "加入番茄酱并翻炒一分钟。加入孜然、薄荷、百里香以及未留出的红椒粉或辣椒碎，翻炒十秒以激发香料的香味。立即加入扁豆、水、高汤和盐。将汤煮沸。",
+    "Add the tomatoes and Herbes de Provence. If you don't have good garden tomatoes with flavour, add a small can of tomato paste. Stir well and cook for another 15 minutes.": "加入番茄和普罗旺斯香草。如果没有风味良好的新鲜番茄，就加入一小罐番茄酱。充分搅拌，再烹煮十五分钟。",
+    "Add the white wine and let it boil for a few minutes.": "加入白葡萄酒，煮沸几分钟。",
+    "Add the wine or the cognac. Cook until the chicken is well cooked.": "加入葡萄酒或干邑白兰地。烹煮至鸡肉完全熟透。",
+    "Add thin béchamel layer to bottom of casserole dish and assemble as follows: half pasta, all the meat sauce, 2nd half of pasta, rest of béchamel and cheese.": "在砂锅底部铺一层薄薄的贝夏梅尔酱，然后按以下顺序组装：一半意大利面、全部肉酱、另一半意大利面、剩余的贝夏梅尔酱和奶酪。",
+    "Add tomato paste, sauce, and the pasta water. Mix and let it come to a simmer. Simmer for 5 minutes.": "加入番茄酱、酱汁和煮面水。拌匀并煮至微沸。小火煮五分钟。",
+    "Add tomato puree, salt, and chili powder. Let simmer for about 5 minutes, occasionally stirring until sauce thickens and becomes a deep brown-red color.": "加入番茄泥、盐和辣椒粉。小火煮约五分钟，偶尔搅拌，直到酱汁变稠并呈深棕红色。",
+    "Add tomato sauce, tomato concentrate, sugar, salt, pepper, thyme/rosemary, oregano and basil to the mixture.": "将番茄酱、番茄浓缩酱、糖、盐、胡椒、百里香或迷迭香、牛至和罗勒加入混合物中。",
+    "Add warm potatoes and stir to combine. Refrigerate at least 1 hour before serving. Taste and adjust seasonings if desired.": "加入温热的土豆并搅拌均匀。食用前冷藏至少一小时。如有需要，尝味并调整调味料。",
+    "Add water (or stock) and other vegetables. Bring to a boil and cook on medium heat about 10-15 minutes until the potatoes are ready.": "加入水（或高汤）和其他蔬菜。煮沸后用中火烹煮约十至十五分钟，直到土豆熟透。",
+    "Add wine": "加入葡萄酒。",
+    "Add your crushed tomatoes, together with some salt and pepper, increase the heat to medium and let simmer for 10-15 minutes or until it looks nicely thickened.": "加入捣碎的番茄以及适量盐和胡椒，将火力调至中火，小火煮十至十五分钟，或直到看起来明显变稠。",
+    "Add your root vegetables now, along with your bayleaf, salt and lots of pepper.": "现在加入根茎类蔬菜、月桂叶、盐和大量胡椒。",
+    "Adjust salt, garnish with the coriander leaves. Serve over rice or naan.": "调整盐味，用香菜叶装饰。搭配米饭或馕食用。",
+    "After 10 to 15 minutes in the oven, cover the surface of the pie with small dumpings of meringe with a spoon.": "在烤箱中烘烤十至十五分钟后，用勺子将小团蛋白霜铺在派的表面。",
+    "After 3-5 minutes it's done. Serve in deep bowls. Squeeze the lime juice and chopped coriander on top. Pro tip: Squeeze some remaining lime juice into your drinking water.": "三至五分钟后即可完成。盛入深碗中。将青柠汁挤在上面，再撒上切碎的香菜。专业提示：将剩余的青柠汁挤入饮用水中。",
+    "After 8 hours, shred pork using 2 forks and combine with juices.": "八小时后，用两把叉子将猪肉撕碎，并与肉汁拌匀。",
+    "After baking, brush the top with butter and cut it into four pieces and serve. Enjoy!": "烘烤后，在表面刷上黄油，切成四块后食用。请享用！",
+    "After lentils have cooked about 8 minutes, add onion chard mixture, along with diced potatoes and zucchini to the boiling water.": "扁豆煮约八分钟后，将洋葱甜菜混合物以及切丁的土豆和西葫芦加入沸水中。",
+    "After onions are thoroughly caramelized and there are no more liquid ingredients to add, pour in 64oz beef broth and 2-3 Bay leaves. Cover on medium heat until it simmers. It is now ready to serve!": "洋葱彻底焦糖化且没有其他液体食材需要加入后，倒入六十四盎司牛肉高汤和两至三片月桂叶。盖上盖子，用中火煮至微沸。现在即可食用！",
+    "After the 5 mins timer is up, add the overfilled tablespoon creme cheese to the main mix, stir, then re-add lid.": "五分钟计时结束后，将满满一大汤匙奶油奶酪加入主要混合物中，搅拌，然后重新盖上盖子。",
+    "After the meat sears, add the diced onions.": "肉煎至表面焦香后，加入切丁的洋葱。",
+    "After those two hours, add the diced chives and simmer it for more thirty minutes.": "两小时后，加入切丁的细香葱，再小火煮三十分钟。",
+    "After two to two and a half hours, your syrup should be nearly done.": "两至两个半小时后，糖浆应该差不多完成了。",
+    "Allow to boil for 5 or so min. Add Parsley and then salt to taste.": "煮沸约五分钟。加入欧芹，然后按口味加盐。",
+    "Alternatively you can use fresh or creamed spinach.": "或者也可以使用新鲜菠菜或菠菜泥。",
+    "Arrange the salmon mixture in the pre-baked tart shell.": "将三文鱼混合物铺入预先烤好的挞壳中。",
+    "As pan heats: Slice chilies and chorizo as desired": "锅加热时：按喜好切片辣椒和西班牙辣香肠。",
+    "Assemble: Place a slice of Canadian bacon on each toasted muffin half, top with a poached egg and a generous amount of hollandaise sauce. Garnish with cut chives and more cayenne pepper if desired.": "组装：在每个烤好的松饼半块上放一片加拿大培根，顶部放一个水波蛋和大量荷兰酱。按喜好用切碎的细香葱和更多辣椒粉装饰。",
+    "At medium/low heat begin melting the butter, and continue with beating eggs in large bowl, add salt, sugar, milk, flour and mix.": "用中小火开始融化黄油，同时在大碗中继续打散鸡蛋，加入盐、糖、牛奶和面粉并混合。",
+    "At this point you can add the rest of your milk, if you skip the previous step you will end up with lumps of roux that are hard to get out.": "此时可以加入剩余的牛奶；如果跳过上一步，最后会出现很难弄散的面糊结块。",
+    "At this point, it's up to you on how thick you want your syrup to be. A good way to test the viscosity is to drop a little bit on a cold plate or on your countertop to see how it is at room temperature.": "此时糖浆要多浓稠由你决定。测试黏度的好方法是滴一点在冷盘子或台面上，看看它在室温下的状态。",
+    "At this point, you can boil your glass jars to sterilize them. Place the sterilized jars on a clean, dry towel.": "此时可以煮沸玻璃罐进行消毒。将消毒后的玻璃罐放在干净、干燥的毛巾上。",
+    "Bacon add": "加入培根。",
+    "Bake about 30 minutes at 325F, until puffed and golden.": "以163摄氏度烘烤约30分钟，直到膨起并呈金黄色。",
+    "Bake at 275°F (135°C) for 2 hours or until internal temperature reads 135°F (57°C) in the thickest part.": "以135摄氏度烘烤2小时，或直到最厚处的内部温度达到57摄氏度。",
+    "Bake at 302°F/105°C for 35-42 minutes. The pastry should be nicely golden when done. Let it rest for about 10 minutes and cut it into 1in/2.54cm-thick slices for presentation.": "以150摄氏度/105摄氏度烘烤35至42分钟。烤好后酥皮应呈漂亮的金黄色。静置约10分钟，然后切成厚度为1英寸/2.54厘米的片以便摆盘。",
+    "Bake at ~160°C for ~2 hours.": "以约160摄氏度烘烤约2小时。",
+    "Bake covered for 45 minutes, removing lid last 5-10 minutes to brown top. Let cool 15 minutes.": "盖上盖子烘烤45分钟，最后5至10分钟取下盖子，使顶部上色。冷却15分钟。",
+    "Bake for 30 minutes testing with a wooden skewer in the widest part when done. IF the skewer comes out clean, you are done, if not add 5 minutes and repeat.": "烘烤30分钟，完成时用木签插入最宽处测试。如果木签取出时干净，就完成了；如果不是，则再烘烤5分钟并重复测试。",
+    "Bake for 30-35 minutes, or until set in the center. Allow to cool, and serve warm or at room temperature. Serve with some harissa, if you like.": "烘烤30至35分钟，或直到中心凝固。放凉后趁温热或室温食用。如喜欢，可搭配一些哈里萨酱。",
+    "Bake for 40 minutes in the oven.": "放入烤箱烘烤40分钟。",
+    "Bake for 40 minutes or until the pancake puffs up and is nicely browned.": "烘烤40分钟，或直到煎饼膨起并呈漂亮的棕色。",
+    "Bake for 50 to 60 minutes - sit 15 minutes.": "烘烤50至60分钟，静置15分钟。",
+    "Bake in middle of oven at 180˚C (350-360˚F) for 10 minutes.": "放在烤箱中层，以180摄氏度（约177至182摄氏度）烘烤10分钟。",
+    "Bake in moderate oven, 10 minutes.": "放入中等温度的烤箱中烘烤10分钟。",
+    "Bake in the preheated oven for 20-25 minutes, or until the rice has absorbed all the broth and is tender.": "放入预热好的烤箱中烘烤20至25分钟，或直到米饭吸收了所有高汤并变得柔软。",
+    "Bake in the preheated oven for 40 minutes, top with cheddar cheese, and return to oven until the cheese melts (10 mins).": "放入预热好的烤箱中烘烤40分钟，顶部撒上切达奶酪，再放回烤箱直到奶酪融化（10分钟）。",
+    "Bake or boil the potatoes without peeling.": "土豆不去皮，烘烤或煮熟。",
+    "Bake the pizza for 10 minutes in the oven at 250°C.": "将披萨放入250摄氏度的烤箱中烘烤10分钟。",
+    "Bake undisturbed ( opening oven will impede the rising ), until the puddings have puffed up and browned. Originally published on Good Food.": "不要打扰地烘烤（打开烤箱会妨碍其膨起），直到布丁膨起并呈棕色。原刊于《美食》。",
+    "Bake until bread has a hollow sound when tapped, cool on a rack for an hour before slicing.": "烘烤至敲击面包时发出空洞声，切片前在烤架上冷却一小时。",
+    "Beat all ingredients until smooth, stiff and shines.": "将所有材料搅打至顺滑、硬挺并有光泽。",
+    "Beat in the eggs 1 at a time and add cinnamon.": "一次加入一个鸡蛋并搅打均匀，然后加入肉桂。",
+    "Blend Yolks and Lemon Juice: In a blender, blend the yolks and lemon juice to create the base for the hollandaise sauce. This can optionally be done in a double boiler on a gentle simmer with whisking instead of blending to reduce curdling.": "搅拌蛋黄和柠檬汁：将蛋黄和柠檬汁放入搅拌机中搅拌，为荷兰酱制作基础。也可以选择将其放在隔水锅中，以文火慢煮并不断搅拌，而不是用搅拌机搅拌，以减少凝结。",
+    "Blend the sauce. Add in some lemon juice if you want.": "将酱汁搅拌均匀。如喜欢，可加入一些柠檬汁。",
+    "Blend the soup to reach the desired consistency. Taste for seasoning.": "将汤搅拌至所需的浓稠度。尝味并调整调味。",
+    "Boil an egg for each portion of soup.": "每份汤煮一个鸡蛋。",
+    "Boil bones until you remove most of the scum, and transfer the spices from the oven into the pot. Life will be easier if you can place the spices in a tea strainer of sorts, otherwise, it's not the worst thing in the world fishing them out later on.": "将骨头煮至除去大部分浮沫，然后把烤箱中的香料转移到锅里。如果能将香料放进类似茶滤的容器中，之后会更容易；否则之后再把它们捞出来也不是什么大问题。",
+    "Boil broccoli and eggs for 10 minutes.": "将西兰花和鸡蛋煮10分钟。",
+    "Boil for 20-25 minutes potatoes and carrots in salted water.": "将土豆和胡萝卜放入盐水中煮20至25分钟。",
+    "Boil green beans for 10 minutes": "将四季豆煮10分钟。",
+    "Boil rice, eggs and carrot": "煮米饭、鸡蛋和胡萝卜。",
+    "Boil salted water, add the quinoa, and cook about 15 minutes until tender. Drain well in a fine mesh strainer.": "将盐水煮沸，加入藜麦，煮约15分钟至熟软。用细网筛充分沥干。",
+    "Boil spaghetti.": "煮意大利面。",
+    "Boil water along with salt and the bay leaves": "将水与盐和月桂叶一起煮沸。",
+    "Boil water and add salt (a handful for every liter), put pasta inside.": "将水煮沸并加盐（每升水加一把盐），放入意大利面。",
+    "Braid the strips, place on a parchment lined baking sheet and brush down with a beaten egg.": "将条状面团编起来，放在铺有烘焙纸的烤盘上，并刷上一层打散的鸡蛋液。",
+    "Break the yolks and stir the eggs and milk well with a beater until it's a smooth, yellow liquid.": "打散蛋黄，用打蛋器将鸡蛋和牛奶充分搅拌，直到成为顺滑的黄色液体。",
+    "Bring 1 l water to boiling.": "将1升水煮沸。",
+    "Bring a large pot of salted water to a boil and cook pasta al dente": "将一大锅盐水煮沸，把意大利面煮至有嚼劲。",
+    "Bring a large pot of salted water to a gentle boil. Add the vareniki in batches and cook until they float to the surface, about 3 minutes. Cook for 2 to 3 minutes more. Remove with a slotted spoon and place in a colander to drain.": "将一大锅盐水温和地煮沸。分批加入瓦列尼基，煮至浮到水面，约3分钟。再煮2至3分钟。用漏勺捞出，放入滤盆中沥干。",
+    "Bring the mixture to a boil, then reduce the heat to low and let it simmer for about 1 hour, or until the duck is tender and the sauce has thickened.": "将混合物煮沸，然后转小火，慢炖约1小时，或直到鸭肉变嫩且酱汁变浓稠。",
+    "Bring the sausages to the grill, turning once every 5 mins": "将香肠放到烤架上，每5分钟翻一次面。",
+    "Bring this to the boil, then turn the heat to low and simmer for around 5 mins.": "将其煮沸，然后转小火慢炖约5分钟。",
+    "Bring to a boil over high heat. Reduce heat to low; simmer, uncovered, until lentils are just cooked, 15 to 20 minutes.": "用大火煮沸。转小火，不加盖慢炖15至20分钟，直到扁豆刚好煮熟。",
+    "Bring to a boil over medium heat and cook, with the lid half-open, for 45 minutes.": "用中火煮沸，锅盖半掩，煮45分钟。",
+    "Bring to a boil. Let the miso soup boil for about 10-15 min, then bring to a simmer.": "煮沸。让味噌汤沸腾约10至15分钟，然后转小火慢煮。",
+    "Bring to slow simmer on medium low heat for 2-3 minutes. Strain the herbs making sure to squeeze all excess oil. Reserve oil for later.": "用中小火慢煮2至3分钟。滤出香草，务必挤出所有多余的油。将油留作之后使用。",
+    "Bring water and rice to a boil in a deep pot. Boil the rice at steady heat and with active stirring for approximately 2 minutes.": "在深锅中将水和米煮沸。保持稳定火力并不断搅拌，将米煮约2分钟。",
+    "Brown both sides until skin is golden brown and chicken is cooked, about 12-15 minutes. Remove chicken to a platter and cover loosely with aluminum foil to keep warm.": "将两面煎至表皮金黄且鸡肉熟透，约12至15分钟。把鸡肉盛到盘中，松松地盖上铝箔以保温。",
+    "Brown over medium heat for 5 minutes, stirring often, so the anchovies will melt": "用中火煎炒5分钟，并经常搅拌，使鳀鱼融化。",
+    "Brush the fillet with yellow mustard immediatly after taking it out of the pan. This allows the musturd's flavour to be absorbed by the fillet and thus preserve a mildly hot flavor.": "鱼片出锅后立即刷上黄芥末。这样能让鱼片吸收芥末的味道，从而保留温和的辛辣风味。",
+    "Brush with beaten egg yolks and bake at 350F for about 20 minutes or 325F convection. Watch carefully as they can burn easily!": "刷上打散的蛋黄，以177摄氏度烘烤约20分钟，或使用热风模式以163摄氏度烘烤。请仔细观察，因为它们很容易烤焦！",
+    "Build the bowls with pesto quinoa, sliced chicken, and the vegetables. Finish with more pesto, basil, and parmesan. Oven method: bake the marinated chicken and vegetables at 400°F for 20-25 minutes instead of searing. Keeps 4 days in the fridge; store the pesto separately. Use a punchy pesto and be generous with the seasoning, or it can taste flat.": "将香蒜酱藜麦、切片鸡肉和蔬菜分装入碗中。最后再加上更多香蒜酱、罗勒和帕玛森奶酪。烤箱做法：将腌好的鸡肉和蔬菜以204摄氏度烘烤20至25分钟，不要煎烤。冷藏可保存4天；将香蒜酱分开存放。使用味道浓郁的香蒜酱，并慷慨调味，否则味道可能会寡淡。",
+    "Butter add": "添加黄油",
+    "Butter up a frying pan and set it on the burner with low-medium heat.(May need to add more butter in-between slices)": "在煎锅中涂满黄油，放在炉盘上以中小火加热。（切片之间可能需要再添加黄油。）",
+    "Butterfly the roast by cutting into three parts by cutting into the side starting a third of the way up the roast. When you get to the end of the roast open it up and repeat for the remaining roast. You're opening it up like a pamphlet. Refer to the video linked above if you're confused.": "将烤肉切成三部分，从距离底部三分之一处的侧面开始切入，以蝴蝶切法剖开。切到烤肉末端时将其展开，再对剩余部分重复操作。要像打开小册子一样将它展开。如果感到困惑，请参阅上方链接的视频。",
+    "Check for seasoning, then serve immediately.": "检查调味后立即上桌。",
+    "Chill before serving": "上桌前冷藏。",
+    "Chop crab meat and all other ingredients": "将蟹肉和所有其他食材切碎。",
+    "Chop onion, squeeze and mince the garlic.": "切碎洋葱，将大蒜挤出并剁碎。",
+    "Chop the mushrooms and coriander (and other veggies if you wish). Cut the lime into four pieces.": "切碎蘑菇和香菜（如愿意，也可切碎其他蔬菜）。将青柠切成四块。",
+    "Chop the mushrooms. Put them in a food processor. Transfer the purée to a sauté pan that has been heated to medium high heat to cook. Allow the mushrooms to release their moisture; once the moisture has been boiled away take the mushrooms out of pan to cool.": "将蘑菇切碎。放入食物处理机中。将泥状物转移到已用中高火加热的炒锅中烹煮。让蘑菇释放水分；水分煮干后，将蘑菇从锅中取出冷却。",
+    "Chop the onion and garlic. Clean the bell pepper, cut into small strips.": "切碎洋葱和大蒜。将甜椒洗净，切成细条。",
+    "Chop the onion into tiny cubes (0.5-1cm or 3/8 inches sized cubes)": "将洋葱切成小丁（零点五至一厘米或八分之三英寸大小）。",
+    "Chop up the onions into rings": "将洋葱切成圈。",
+    "Chop your onion and garlic and cook in an oiled stock pot until translucent.": "将洋葱和大蒜切碎，在加油的汤锅中煮至透明。",
+    "Clean potatoes and boil with skin.": "将土豆洗净，带皮煮熟。",
+    "Coat the bottom of a dutch oven or large stock pot with olive oil and sear each meat one by one, removing from the pot once browned on the outside (do not cook the meat all the way through).": "在铸铁焖锅或大汤锅底部涂上橄榄油，将每种肉逐一煎上色，外表变褐后从锅中取出（不要将肉完全煮熟）。",
+    "Coat the bread soaking it in the beaten eggs.": "将面包浸入打散的鸡蛋中，使其裹上蛋液。",
+    "Combine all pastry ingredients in a food processor (mix flour and butter, then add water gradually while mixing).": "将所有糕点材料放入食物处理机中混合（先混合面粉和黄油，再在搅拌时逐渐加水）。",
+    "Combine and mix all ingredients": "将所有食材混合并搅拌均匀。",
+    "Combine dry ingredients, apple, vanilla extract, egg white, and milk into a homogenous batter.": "将干性材料、苹果、香草精、蛋清和牛奶混合成均匀的面糊。",
+    "Combine flour and 1 teaspoon salt in a large bowl while potatoes are cooking. Stir sour cream and baking soda together in a second bowl. Add water to flour mixture and blend in, followed by sour cream mixture. Knead into a smooth dough, cover with plastic wrap, and refrigerate for 10 to 15 minutes.": "土豆烹煮时，在大碗中混合面粉和1茶匙盐。在另一个碗中将酸奶油和小苏打搅拌均匀。向面粉混合物中加水并拌匀，再加入酸奶油混合物。揉成光滑面团，盖上保鲜膜，冷藏10至15分钟。",
+    "Combine flour, turmeric, salt and baking powder.": "混合面粉、姜黄、盐和泡打粉。",
+    "Combine the salad ingredients (all but the oil, lemon juice, salt and pepper dressing ingredients) in a medium bowl.": "在中等大小的碗中混合沙拉食材（油、柠檬汁、盐和胡椒调味料除外）。",
+    "Combine vinegar, sugar and spices. Add the cantaloupe and simmer slowly until fruit is transparent (about 45 minutes).": "将醋、糖和香料混合。加入哈密瓜，慢慢炖煮至果肉透明（约45分钟）。",
+    "Continue beating mixture until soft peak forms when lifting beater (approx 12 minutes).": "继续搅打混合物，直到提起搅拌器时形成柔软的尖峰（约12分钟）。",
+    "Cook Bacon: In a skillet on medium heat, cook the Canadian bacon or ham until slightly browned.": "烹制培根：在煎锅中用中火将加拿大培根或火腿煎至略微变褐。",
+    "Cook and stir in medium heat until they are tender, caramelized and translucent": "用中火烹煮并搅拌，直到它们变软、焦糖化且透明。",
+    "Cook bacon in stew or soup pot, remove bacon to chop up and add back in later.": "在炖锅或汤锅中煮培根，取出培根切碎，稍后再放回锅中。",
+    "Cook both sides until golden brown, then plop onto a plate.": "将两面煎至金黄，然后放到盘中。",
+    "Cook for 1-2 min stirring frequently.": "烹煮1至2分钟，并经常搅拌。",
+    "Cook for about 30 minutes.": "烹煮约30分钟。",
+    "Cook for another 2 hours. After that, stir every so often, Be careful with the stirring; if you stir too often, it might caramelize too quickly.": "再烹煮2小时。之后不时搅拌。搅拌时要小心；如果搅拌得太频繁，可能会过快焦糖化。",
+    "Cook for around 10 minutes or until slightly brown on top.": "烹煮约10分钟，或直到顶部略微变褐。",
+    "Cook in the oven for 40 min.": "放入烤箱烹煮40分钟。",
+    "Cook mixture on medium heat (~4/10) until glazed.": "用中火（约四档，共十档）烹煮混合物，直到表面形成光泽。",
+    "Cook on very low flame uncovered for 4-5 hours stirring making sure it doesn't burn.": "不加盖，用极小火烹煮4至5小时并搅拌，确保不要烧焦。",
+    "Cook one at a time in an oiled skillet over medium-high heat, flip when browned (2 mins).": "分批逐个放入加油的煎锅中，用中高火烹煮，变褐后翻面（2分钟）。",
+    "Cook onion in a bit of oil until soft. Add meat and cook until browned, breaking meat into small pieces.": "用少量油将洋葱煮软。加入肉，边烹煮边将肉弄碎成小块，直到肉变褐。",
+    "Cook over high heat for 10 minutes without stirring the rice. Then, lower to medium-low heat and continue cooking for another 8-10 minutes, until the rice absorbs all the broth and is perfectly cooked.": "用大火烹煮10分钟，不要搅拌米饭。然后调至中小火继续烹煮8至10分钟，直到米饭吸收所有高汤并完全熟透。",
+    "Cook scrambled eggs. Don't forget the salt.": "炒鸡蛋。别忘了加盐。",
+    "Cook the pasta according to packet instructions, once al dente, drain and retain some of the pasta water.": "按照包装说明煮意大利面，煮至有嚼劲后沥干，并保留一些煮面水。",
+    "Cook the ramen noodles as per packet instructions.": "按照包装说明煮拉面。",
+    "Cook the rice noodles (should only take a few minutes, just until the texture is al dente enough).": "煮米粉（只需几分钟，煮到口感足够有嚼劲即可）。",
+    "Cook the rice. If it is yesterday's rice better, preferably without salt.": "煮米饭。如果是隔夜米饭更好，最好不要加盐。",
+    "Cook until cheese melts before serving.": "煮至奶酪融化后再上桌。",
+    "Cool down the milk.": "将牛奶冷却。",
+    "Cover a baking tray fully with a thin layer of olive oil.": "在烤盘上完全涂一层薄薄的橄榄油。",
+    "Cover and cook low for 8 hours.": "盖上盖子，用小火煮八小时。",
+    "Cover bowl with a damp cloth and let rise for 1-2 hours, or until dough has doubled in size.": "用湿布盖住碗，发酵一至两小时，或直到面团体积膨胀至两倍大。",
+    "Cover the dish with clingfilm, then chill in the fridge for 1h 30mins.": "用保鲜膜盖住这道菜，然后放入冰箱冷藏一小时三十分钟。",
+    "Cover the pan with a lid and simmer the dish for 45 to 60 minutes.": "盖上锅盖，将这道菜用小火炖煮四十五至六十分钟。",
+    "Cover the peppers with aluminum and cook in the oven for 1h30min.": "用铝箔盖住甜椒，放入烤箱烹调一小时三十分钟。",
+    "Cover them with olive oil.": "在它们上面淋满橄榄油。",
+    "Cover with lasagna sheets and spread a layer of béchamel sauce or ricotta, cover with lasagna sheets and spread a layer of pasta sauce if you want you can finely grate a little bit of parmesan on each layer of bolognese.": "铺上千层面皮，抹上一层白酱或乳清干酪；再铺上千层面皮，抹上一层意面酱。如果愿意，可以在每一层肉酱上细细擦少许帕玛森奶酪。",
+    "Cover with plastic wrap and beat with meat mallet to pound the pork to an even levelness.": "盖上保鲜膜，用肉锤敲打猪肉，使其厚度均匀。",
+    "Cream butter and sugar together until fluffy. Add eggs one at a time and blend well between each.": "将黄油和糖一起搅打至蓬松。逐个加入鸡蛋，每加入一个后都充分搅拌均匀。",
+    "Cream the butter and sugar.": "将黄油和糖搅打均匀。",
+    "Crush ginger and cardamom seeds.": "捣碎姜和小豆蔻籽。",
+    "Crush several cloves of garlic into the olive oil, add the chilli flakes or chilli peppers and fry them for a short time, while being careful not to burn the garlic.": "将几瓣大蒜压碎放入橄榄油中，加入辣椒碎或辣椒，短时间煎炒，同时注意不要把大蒜烧焦。",
+    "Crush the bouillon cubes into the cabbage mixture, and stir to blend and dissolve the cubes. Stir the cabbage mixture into the potato mixture until thoroughly mixed, and spoon into the prepared casserole dish.": "将高汤块捣碎加入卷心菜混合物中，搅拌使其混合并溶解。将卷心菜混合物拌入土豆混合物中，搅拌至完全混合，然后用勺子舀入准备好的砂锅中。",
+    "Cut bacon into bits.": "将培根切成小块。",
+    "Cut bread into small squares.": "将面包切成小方块。",
+    "Cut into slices and serve.": "切成片后上桌。",
+    "Cut onion in julienne (a third or half of an onion ring)": "将洋葱切成细丝（洋葱圈的三分之一或一半）。",
+    "Cut onion into large slices.": "将洋葱切成大片。",
+    "Cut onions into half-rings and let them sweat in the same pot. Add some butter if your bacon was not fatty enough.": "将洋葱切成半环，在同一个锅中炒至变软出水。如果培根不够肥，可以加入一些黄油。",
+    "Cut onions, tomato, garlic and fish.": "将洋葱、番茄、大蒜和鱼切好。",
+    "Cut or tear up butter and put in skillet with milk on low heat (This is so the ingredients are not too clod, temperature should not exceed 31 C).": "将黄油切开或撕成小块，与牛奶一起放入煎锅中，用小火加热（这是为了避免食材过冷，温度不应超过三十一摄氏度）。",
+    "Cut sweet potatoes into 1/2 inch pieces. Combine and toss sweet potatoes, half the onions, half the garlic salt, and a tablespoon of oil. Lay to a baking sheet and roast on the middle rack of the oven, stirring halfway through until golden brown (12-22 mins).": "将红薯切成二分之一英寸大小的块。把红薯、一半洋葱、一半蒜盐和一汤匙油混合并拌匀。铺在烤盘上，放在烤箱中层烘烤，中途搅拌一次，直到呈金棕色（十二至二十二分钟）。",
+    "Cut the chicken into 1/2 inch thick strips.": "将鸡肉切成二分之一英寸厚的条。",
+    "Cut the chicken into pieces and fry it. Don't forget the salt.": "将鸡肉切成块并煎熟。别忘了加盐。",
+    "Cut the chicken into pieces. Remove offal or small bones, if you want. Salt and pepper to taste now.": "将鸡肉切成块。如果愿意，可以去除内脏或小骨头。现在根据口味加盐和胡椒。",
+    "Cut the dough in two or three sections (different according to region), then stretch and roll into long pieces.": "将面团分成两或三段（根据地区而不同），然后拉伸并擀成长条。",
+    "Cut the dough into 4 pieces; flatten each into a 6-inch round.": "将面团切成四块；分别压扁成直径六英寸的圆片。",
+    "Cut the dry bread in slices. Soak it in the milk.": "将干面包切成片。浸泡在牛奶中。",
+    "Cut the eggplant in slices or chunks that can fit in a teaspoon": "将茄子切成能放入茶匙中的片或块。",
+    "Cut the eggplant into disks. Cut zucchini into disks.": "将茄子切成圆片。将西葫芦切成圆片。",
+    "Cut the guanciale in thin stripes and cook them in the oil with the minced pepper(s) for about 3 minutes on medium/high heat.": "将猪颊肉切成细条，与切碎的辣椒一起放入油中，用中高火烹调约三分钟。",
+    "Cut the sausage into sticks and dice the onion.": "将香肠切成条，将洋葱切丁。",
+    "Cut the welsh onion and bell pepper into small squares.": "将大葱和甜椒切成小方块。",
+    "Cut up coriander and spring onions as garnish.": "切碎香菜和葱花作装饰。",
+    "Cut up into 2 inch chunks and toss into stand mixer. Mix on high and add a half stick of butter and salt to taste. Stir in half of the St. Augur blue cheese.": "切成两英寸大小的块，放入立式搅拌机中。用高速搅拌，加入半条黄油并根据口味加盐。拌入一半圣奥古尔蓝纹奶酪。",
+    "Deglaze with white wine and let the alcohol cook off. After that start ladling in the stock bit by bit stirring constantly for about 20-30 minutes (depending on the brand of rice used), until the rice is cooked but has a slight bite to it.": "用白葡萄酒淋锅并让酒精煮干。之后开始一点一点加入高汤，同时不停搅拌约二十至三十分钟（取决于所用米的品牌），直到米饭煮熟但仍略带嚼劲。",
+    "Dice peppers, tomatoes, and onions and saute": "将甜椒、番茄和洋葱切丁并炒熟。",
+    "Dice pork and bacon.": "将猪肉和培根切丁。",
+    "Dice the first onion and mix together with potatoes. You can also add diced bacon if you want to. Add your seasonings here.": "将第一个洋葱切丁，与土豆混合。如果愿意，也可以加入培根丁。在此处加入调味料。",
+    "Dip one side of bread into the bowl, making sure the liquid gets into all of the surface area of that side.": "将面包的一面浸入碗中，确保液体浸到这一面所有的表面。",
+    "Dissolve the alum in the water and bring to a boil.": "将明矾溶于水中并煮沸。",
+    "Divide dough into 4 equal pieces. Form pieces into balls. Roll out dough balls to desired thickness (about the size of a small tortilla).": "将面团分成四等份。把每份揉成球。将面团球擀至所需厚度（约为一张小玉米饼的大小）。",
+    "Divide dough into 4 portions and roll each portion into a 1 1/2-inch thick rope. Cut ropes into small 1/2-inch pieces. Press each dough piece into a small flat circle and place 1 teaspoon of potato filling in the center. Fold dough over into a half-moon shape and seal edges.": "将面团分成四份，每份搓成一条一又二分之一英寸粗的长条。将长条切成二分之一英寸大小的小段。把每个面团小段压成小圆片，在中央放入一茶匙土豆馅。将面皮对折成半月形并封好边缘。",
+    "Divide each half into thirds and roll into a long snake about 4cm (1.5in) in girth.": "将每一半分成三份，分别搓成长条，周长约为四厘米（一点五英寸）。",
+    "Divide ramen between 4 bowls, then top with 1 sliced pork chop, 1/4 of the spinach (if applicable) sweetcorn, and one boiled egg (halved).": "将拉面分装到四个碗中，然后各放上一片切好的猪排、四分之一份菠菜（如适用）、甜玉米和一个煮鸡蛋（切成两半）。",
+    "Divide soup into bowls and drizzle the paprika oil on top of each serving.": "将汤分装入碗中，在每份汤的顶部淋上红椒油。",
+    "Divide the stock into the bowls, then sprinkle over sesame seeds, shredded nori and the spring onion.": "将高汤分装入碗中，然后撒上芝麻、撕碎的海苔和葱花。",
+    "Douse with the wine and turn up the heat. Cook until the alcohol has evaporated.": "淋入葡萄酒并调高火力。烹煮至酒精挥发。",
+    "Drain any excess grease and add spices. Stir together and cook ~30 seconds.": "沥去多余的油脂并加入香料。搅拌均匀，烹煮约30秒。",
+    "Drain any excess water, if necessary, and squeeze dry.": "如有必要，沥去多余的水分并挤干。",
+    "Drain potatoes and mash with butter. Add milk, season with nutmeg and stir until creamy.": "沥干土豆，加入黄油捣碎。加入牛奶，用肉豆蔻调味，搅拌至呈奶油般顺滑。",
+    "Drain spaghetti directly in the pan and sauté it for half a minute": "将意大利面直接在锅中沥干，然后翻炒半分钟。",
+    "Drain vegetables and mash with a fork, so that the texture remains slightly chunky.": "沥干蔬菜，用叉子捣碎，使其保持略带颗粒的口感。",
+    "Drain well.": "充分沥干。",
+    "Drench french toast stack in Maple syrup (Optional)": "将枫糖浆淋在法式吐司叠层上（可选）。",
+    "Drizzle Butter: Slowly pour in the melted butter while blending. The sauce should thicken and become creamy. If it becomes too viscous, add a little warm water or lemon juice to thin it out.": "淋入黄油：搅拌时缓慢倒入融化的黄油。酱汁应变得浓稠并呈奶油般顺滑。如果变得过于黏稠，加入少量温水或柠檬汁将其调稀。",
+    "Drizzle oil into 24 'cupcake tin' slots. (The pans you make cupcakes in). Heat in oven.": "在24个纸杯蛋糕模具槽中淋入油。（就是用来制作纸杯蛋糕的模具。）放入烤箱加热。",
+    "Drizzle some lemon juice on cakes. Serve while still hot with the yogurt sauce. Enjoy!": "在蛋糕上淋些柠檬汁。趁热搭配酸奶酱食用。享用吧！",
+    "Drop into the hot pan.": "放入热锅中。",
+    "Drop temperature down to 150˚C (300˚F) for 45 minutes.": "将温度降至150摄氏度（约149摄氏度），烹调45分钟。",
+    "Either bake the meatballs at 400°F until brown or fry them with the the other meats in step 7.": "将肉丸以约204摄氏度烘烤至焦黄，或在第7步中与其他肉类一起煎炒。",
+    "Either halfway through the packing process or after forming all meatballs, heat a large skillet to medium-high heat": "在包制过程进行到一半时，或所有肉丸成形后，将大煎锅加热至中高火。",
+    "Empty the peppers and remove the seeds.": "掏空甜椒并去除籽。",
+    "Empty the tomatoes using a spoon and reserve the interior of the tomatoes in a bowl.": "用勺子挖空番茄，并将番茄内部的果肉保留在碗中。",
+    "End with 5~10 minutes of cooking with the grill function.": "最后使用烧烤功能烹调5至10分钟。",
+    "Enjoy when they are cooled down. Don't eat too much, it won't be easy resisting!": "冷却后享用。别吃太多，很难忍住不吃！",
+    "Enjoy with some authentic mexican tortillas.": "搭配正宗的墨西哥玉米饼享用。",
+    "Enjoy!": "享用吧！",
+    "Enjoy.": "享用。",
+    "Evenly distribute the rice across the paella pan. Add the saffron threads and adjust the salt if needed.": "将米饭均匀铺在海鲜饭锅中。加入藏红花丝，并根据需要调整盐量。",
+    "Fill a large bowl with the water, and sprinkle with the yeast.": "在大碗中装入水，撒入酵母。",
+    "Fill a shallow dish with soy sauce to about half the thickness of your porkchops. The level shouldn't be able to fully submerge them.": "在浅盘中倒入酱油，液面高度约为猪排厚度的一半。液面不应高到能完全浸没猪排。",
+    "Fill the pot with the seared meat, tomato sauce, add the fresh basil, then season with dried oregano, red pepper, salt, pepper, and a pinch of sugar to taste.": "将煎过的肉和番茄酱放入锅中，加入新鲜罗勒，然后用干牛至、红椒、盐、胡椒和一小撮糖调味。",
+    "Fill the skillet with meatballs, start by browning one face, flip once at after 2-3 minutes, and then remove to the baking sheet after another 2-3 minute. Continue in batches until all meatballs have been browned  It is OK and expected for the meatballs to lose some of their spherical shape at this point  You can skip this step and go straight the oven if you want to cut corners": "将肉丸放满煎锅，先将一面煎至焦黄，2至3分钟后翻面一次，再过2至3分钟后移至烤盘上。分批继续操作，直到所有肉丸都煎至焦黄。此时肉丸失去一些球形是正常且预期的。如果想省略步骤，可以跳过这一步，直接放入烤箱。",
+    "Finally tomato sauce on top": "最后在顶部放上番茄酱。",
+    "Finely chop onions and garlic into a pot.": "将洋葱和大蒜切碎后放入锅中。",
+    "Finely dice the onions and garlic. Chop the carrots, potatoes, parsnips and/or swede into a uniform size.": "将洋葱和大蒜切成细丁。将胡萝卜、土豆、欧防风和（或）芜菁切成大小均匀的块。",
+    "Finely mince the shallot and garlic and slice the mushrooms into large pieces.": "将红葱头和大蒜切成细末，把蘑菇切成大块。",
+    "First side will take about a minute or more the second side will take half that time. Pick up at middle of pancake with spatula then place on plate and fold over. The pancake will then be four layers thick 10\" x 2\" long. Serve with syrup on top or anything you choose, my wife likes peanut butter and I prefer to spread a little butter on it before adding syrup. Maybe you prefer adding fruits of your choice.": "第一面需要约一分钟或更久，第二面所需时间为其一半。用铲子从煎饼中部托起，然后放到盘子上并对折。这样煎饼就会变成四层，长10英寸、宽2英寸。在顶部淋上糖浆，或搭配你选择的任何食材食用；我的妻子喜欢花生酱，而我喜欢先在上面抹一点黄油，再加入糖浆。也许你更喜欢加入自己选择的水果。",
+    "First slice, then cube ham into smaller than 1cm³ pieces.": "先切片，再将火腿切成小于1立方厘米的丁。",
+    "Fluff rice with a fork, then stir in almonds and remaining parsley. Slice chicken. Divide rice between plates, then top with sweet potatoes and chicken. Spoon yogurt sauce over top. Squeeze over a lemon wedge, as desired.": "用叉子将米饭拨松，然后拌入杏仁和剩余的欧芹。将鸡肉切片。把米饭分到各个盘子中，然后在顶部放上红薯和鸡肉。将酸奶酱舀在顶部。按喜好挤上柠檬角汁。",
+    "Fluff rice with a fork. Add half the cilantro and season, then stir to combine. Divide rice between plates and top with beef curry. Sprinkle peanuts and remaining cilantro over top.": "用叉子将米饭拨松。加入一半的香菜并调味，然后搅拌均匀。将米饭分到各个盘子中，在顶部放上咖喱牛肉。撒上花生和剩余的香菜。",
+    "For canned tomatoes, use your hands to crush the peeled tomatoes (don't use a food processor).": "对于罐装番茄，用手将去皮番茄捏碎（不要使用食品加工机）。",
+    "For fresh tomatoes, wash and cut out off the green stems of the tomatoes and cut them into a few chunks and lightly salt them over a collander or strainer so they release water and break down quicker.": "对于新鲜番茄，将番茄洗净并切去绿色蒂部，再切成几大块，放在滤盆或滤网上轻轻撒盐，使其释出水分并更快软化。",
+    "For the broth, add 700ml of chicken stock to a large boiling pot with the garlic, ginger, soy sauce, chinese five spice, chili, and 300ml of water.": "制作汤底时，将700毫升鸡高汤、蒜、大葱、酱油、中式五香粉、辣椒和300毫升水加入大煮锅中。",
+    "Form dough by hand in ½ inch thick 3 inch long strips and then twist together or any shape you like. If the dough is sticky dip hands in oil.": "用手将面团做成厚半英寸、长三英寸的条，然后将它们拧在一起，或做成你喜欢的任何形状。如果面团发黏，就将手蘸上油。",
+    "Form dough in a ball and place in a big bowl. Let it rest for about 30 minutes, cover it with saran wrap and keep in oven or draft free area.": "将面团揉成球，放入大碗中。静置约三十分钟，盖上保鲜膜，放在烤箱内或无风处。",
+    "Form into small balls.": "做成小球。",
+    "Fry bacon cubes in pot (this pot will be used for everything so choose an appropriately large one).": "在锅中煎培根丁（这口锅将用于所有步骤，所以要选择一口大小合适的锅）。",
+    "Fry for 1 minute.": "煎一分钟。",
+    "Fry for 15 min, until the onion is soft.": "煎十五分钟，直到洋葱变软。",
+    "Fry it on abundant grease until golden brown, remove it with a perforated spoon, then put it on a bowl with paper towels to absorb excess grease.": "用大量油脂将其煎至金黄色，用漏勺捞出，然后放在铺有纸巾的碗中吸收多余油脂。",
+    "Fry potato wedges in butter, add more butter while stirring.": "用黄油煎土豆角，边搅拌边加入更多黄油。",
+    "Fry the diced onion with a bit of oil until brown, in a deep pot. Then quickly fry the garlic (until you can smell it).": "在深锅中用少量油将洋葱丁煎至棕色。然后快速煎大蒜，直到闻到蒜香。",
+    "Fry the eggs separately and serve on top.": "将鸡蛋分别煎熟，放在上面食用。",
+    "Fry the meat in butter at high heat until it starts loosing liquid.": "用大火以黄油煎肉，直到肉开始出汁。",
+    "Fry the pork chops until cooked (My Sticky Pork Chops recipe works really well with this dish)": "将猪排煎熟（我的黏汁猪排食谱与这道菜搭配非常合适）。",
+    "Fry the sausage and onion in oil for about ten minutes. Add the tomato purée and cook for another minute.": "用油将香肠和洋葱煎约十分钟。加入番茄泥，再煮一分钟。",
+    "Fry the sliced Chorizo in butter, along-with diced Ginger and Garlic. Add oil after a couple mins.": "用黄油煎切片的西班牙辣香肠，同时加入姜丁和蒜丁。几分钟后加入油。",
+    "Fry the soaked & coated bread with the heated oil.": "用加热后的油煎浸泡并裹好涂层的面包。",
+    "Fry the veal on each side until it is gold brown. (e.g. 3 min on each side)": "将小牛肉两面分别煎至金棕色（例如每面三分钟）。",
+    "Fry until shrimp turns white on each side which is about 5-7 minutes total.": "煎至虾的两面变白，总共约需五至七分钟。",
+    "Fry using your preferred method (info on a couple of methods below)": "用你喜欢的方法煎炸（下面介绍了几种方法）。",
+    "Garnish and ready to serve.": "装饰后即可食用。",
+    "Garnish with chopped chives on top.": "在顶部撒上切碎的细香葱装饰。",
+    "Gather into a ball, cover with plastic wrap and chill 1 hour.": "揉成球，盖上保鲜膜，冷藏一小时。",
+    "Gently mix all the ingredients together with a fork. Mix until incorporated, but don't purée.": "用叉子轻轻将所有材料混合在一起。搅拌至混合均匀，但不要打成泥。",
+    "Get a medium-large sized deepish pan, heat with oil and then add in the olives, courgettes and mushrooms. Sprinkle salt every now and then to enhance taste. After a few minutes when they are soft and are around the same color, then add in the onion and garlic from the smaller pan.": "准备一口中到大号的较深平底锅，加油烧热，然后放入橄榄、西葫芦和蘑菇。间或撒些盐以提升风味。几分钟后，待它们变软且颜色大致相同，再加入小锅中的洋葱和大蒜。",
+    "Get a small deepish pan and heat it to low-medium temperature. Add a good amount of virgin olive oil and place one of the small onion pieces into the pan. Wait until it starts to sizzle and add the rest of the onion. Mix well and make sure the temperature is not too high as it can damage ingredients. Optional: You can sprinkle some sugar over the onion to make it sweeter. Then after a few minutes, when the onion has browned/softened, add in the garlic and wait 1-2 minutes, then you can turn off heat and put it to the side for later.": "准备一口较小且较深的锅，用低至中火加热。加入足量初榨橄榄油，将一小块洋葱放入锅中。等它开始滋滋作响后，加入剩余洋葱。充分混合，并确保温度不要过高，因为高温会损伤食材。可选：可以在洋葱上撒些糖，使其更甜。几分钟后，待洋葱变成棕色并变软，加入大蒜，等待一至两分钟，然后关火，放在一旁稍后使用。",
+    "Go to step 4 and repeat until ingredients end.": "回到第四步，重复操作，直到食材用完。",
+    "Grate some parmesan on top of your final layer and cover with Dry mozzarella cheese, wrap the top in aluminum foil.": "在最后一层上刨一些帕尔马干酪，再盖上干马苏里拉奶酪，并用铝箔包住顶部。",
+    "Grate the pecorino and keep it aside.": "刨碎佩科里诺奶酪，放在一旁备用。",
+    "Grease two baking trays or use baking paper, cover with dry cloth and let rise for one hour. Preheat oven to 190°C / Gas mark 5.": "给两个烤盘涂油或铺上烘焙纸，盖上干布，发酵一小时。将烤箱预热至一百九十摄氏度，燃气炉刻度五。",
+    "Grill chicken until cooked through.": "将鸡肉烤至完全熟透。",
+    "Grill squash in the pan for 5-10 min, until both sides of the squash are golden brown. Add salt and pepper to taste.": "在锅中烤西葫芦五至十分钟，直到西葫芦两面都呈金棕色。按口味加入盐和胡椒。",
+    "Hand form into balls by packing with your hands and then rolling. Set aside on a baking sheet, preferably one with a cooling rack  I prefer large meatballs (larger than a golf ball) and shoot for 16-20 for 2 lbs of meat, but if you prefer smaller meatballs you can opt for as many as 48": "用手将材料捏紧并滚成球。放在烤盘上备用，最好使用带冷却架的烤盘。我喜欢大肉丸（比高尔夫球大），两磅肉做十六至二十个；但如果你喜欢小肉丸，也可以做多达四十八个。",
+    "Hard boil 4 eggs.": "将四个鸡蛋煮至全熟。",
+    "Have it with fruit jam (grape is my favourite) or dulce de leche, and some coffee.": "搭配果酱（我最喜欢葡萄味）或牛奶焦糖酱，再配些咖啡食用。",
+    "Heat Water to Simmer: Prepare a large saucepan with at least four inches of water and bring it to a gentle simmer. Add the vinegar to help the egg whites set.": "将水加热至微沸：准备一口大炖锅，加入至少四英寸深的水，并加热至轻微沸腾。加入醋，以帮助蛋白凝固。",
+    "Heat a large soup pot (5 1/2 Qt or larger) over medium/high heat and add 2 Tbsp olive oil.": "用中高火加热一口大汤锅（五又二分之一夸脱或更大），加入两汤匙橄榄油。",
+    "Heat a pan with some olive oil on medium-high heat. Ideally this should be a wide skillet with tall sides, but a pot will also do the job.": "用中高火加热一口加入少量橄榄油的锅。理想情况下应使用宽口高边煎锅，但普通锅也可以。",
+    "Heat all ingredients in a pan (with the marbles, if you want,) on a medium-heat stove, constantly mixing with a wooden spoon.": "将所有食材放入锅中，在中火炉上加热（如果你愿意，也可以加入弹珠），并用木勺不断搅拌。",
+    "Heat butter in a pan. Fry the onions until it turns translucent.": "在锅中加热黄油。将洋葱煎至变得半透明。",
+    "Heat cooking oil in a pan and sauté onions and garlic until fragrant.": "在锅中加热食用油，将洋葱和大蒜炒至散发香味。",
+    "Heat oil and melt butter in deep-sided, 12-inch (~30 centimeter) sauté pan on medium-high heat. When the oil is hot, but not smoking, use tongs to add chicken skin side down.": "在中高火上加热油，并在一口深边、十二英寸（约三十厘米）的炒锅中融化黄油。油热但尚未冒烟时，用夹子将鸡肉皮朝下放入锅中。",
+    "Heat oil in a soup pot and saute onions for 5 minutes.": "在汤锅中加热油，将洋葱炒5分钟。",
+    "Heat oil on a wok and sauté the onion and garlic": "在炒锅中加热油，将洋葱和大蒜炒香。",
+    "Heat olive oil in a large pot over medium heat.": "在大锅中用中火加热橄榄油。",
+    "Heat oven to 220C/200C with fan/gas 7. While oven is heating up cut the new potatoes into 0.5cm - 1cm slices and tip them into a roasting tray. Drizzle 1tbsp of olive oil on the sliced potatoes, season well and toss to ensure a good coating. Then put the roasting tray into the oven for 20 minutes, or however long until the potatoes start to crisp.": "将烤箱加热至220摄氏度/带风扇模式200摄氏度/燃气档7。烤箱加热时，将新土豆切成0.5厘米至1厘米厚的片，倒入烤盘中。在土豆片上淋1汤匙橄榄油，充分调味并翻拌，确保土豆片均匀裹上油。然后将烤盘放入烤箱烤20分钟，或烤至土豆开始变脆为止。",
+    "Heat some olive oil in a pan over medium heat, then place your porkchops in the pan and cook for 10-15mins or until cooked through.": "在平底锅中用中火加热一些橄榄油，然后将猪排放入锅中，烹调10至15分钟，或直到完全熟透。",
+    "Heat the oil in a pan and fry the minced meat until crumbly. Add the onions, carrots and peas. Add the tomato paste and beef stock. Stir well and season with paprika, pepper and salt.": "在平底锅中加热油，将肉末炒至松散。加入洋葱、胡萝卜和豌豆。加入番茄酱和牛肉高汤。充分搅拌，并用红椒粉、胡椒和盐调味。",
+    "Heat the olive oil in a paella pan over medium-high heat. Add the chicken and rabbit pieces and fry them until golden brown on all sides.": "在西班牙海鲜饭锅中用中高火加热橄榄油。加入鸡肉块和兔肉块，将它们煎至各面金黄。",
+    "Heat the oven to 200C and prepare an oven tray.": "将烤箱加热至200摄氏度，并准备一个烤盘。",
+    "Heat the oven to 200C.": "将烤箱加热至200摄氏度。",
+    "Heat the remaining butter in a skillet over medium heat. Stir in the cabbage, leeks, and onion until the cabbage is tender and the onion is translucent (10 mins).": "在煎锅中用中火加热剩余的黄油。拌入卷心菜、韭葱和洋葱，直到卷心菜变软且洋葱呈半透明状（10分钟）。",
+    "Heat up a few tablespoons of olive oil over low heat.": "用小火加热几汤匙橄榄油。",
+    "Heat up a heavy, deep-sided pan on high heat with a little olive oil.": "在厚重的深锅中加入少量橄榄油，用大火加热。",
+    "Heat up a large pot over medium-high heat, and add the duck pieces skin side first to render the fat. Flip and cook until the duck is browned on all sides.": "用中高火加热一口大锅，先将鸭肉带皮的一面朝下放入锅中煸出油脂。翻面烹调，直到鸭肉各面都呈棕色。",
+    "Heat up some butter in a large pan. Add your mix to the pan on high heat. Let the mixture get warm for a few minutes under constant stirring.": "在大平底锅中加热一些黄油。用大火将混合物加入锅中。在不断搅拌下，让混合物加热几分钟。",
+    "Heat your oven and place the spices (garlic, cardamom seeds, cinnamon sticks, star anise and ginger) on a tray and bake them until browned or decently toasted.": "加热烤箱，将香料（大蒜、豆蔻籽、肉桂棒、八角和姜）放在烤盘上，烘烤至变棕色或充分烤香。",
+    "If desired, place a few sprigs of fresh rosemary on top of the rice during the last few minutes of cooking for extra aroma.": "如果需要，可在烹调的最后几分钟将几枝新鲜迷迭香放在米饭顶部，以增添香气。",
+    "If everything is salty, you can reduce it with just a teaspoon of sugar, especially if you cook the rice with salt.": "如果整体都太咸，只需加入一茶匙糖即可降低咸味，尤其是在用盐煮米饭时。",
+    "If necessary, boil the lasagna noodles following the instructions on the packaging, start preheating your oven to 175°C/350°F.": "如有需要，按照包装上的说明煮沸千层面片，同时开始将烤箱预热至175摄氏度/350摄氏度。",
+    "If you already have tomato sauce skip to step 5": "如果你已经有番茄酱，请跳至第5步。",
+    "If you are using them, add the dried fruits at this point.": "如果使用干果，此时加入。",
+    "If you prefer a smooth consistency, purée the soup with a stick blender.": "如果喜欢顺滑的口感，用手持搅拌机将汤打成泥。",
+    "If you want you can add 3-4 handfuls of grated emental cheese to the béchamel.": "如果愿意，可以在白酱中加入3至4把磨碎的埃门塔尔奶酪。",
+    "Immediately bring the side back up and scrape off any access liquid on the side with a butter knife.": "立即将配菜重新加热，并用黄油刀刮掉配菜上多余的液体。",
+    "In a 5-qt. slow cooker, combine the first 13 ingredients (Can blend these first for convenience). Add chicken, jalapeno and bay leaf. Cook, covered, on low 4 hours or until chicken is tender. Remove jalapeno and bay leaf.": "在容量为5夸脱的慢炖锅中混合前13种食材（为方便起见，可以先将这些食材搅拌混合）。加入鸡肉、墨西哥辣椒和月桂叶。盖上盖子，用小火烹调4小时，或直到鸡肉变嫩。取出墨西哥辣椒和月桂叶。",
+    "In a Cast Iron Durch Oven, melt the butter over medium heat, add the Andouille and cook until it starts to brown.": "在铸铁荷兰烤锅中用中火融化黄油，加入安杜耶香肠，烹调至开始变棕色。",
+    "In a bowl, combine all ingredients": "在碗中混合所有食材。",
+    "In a bowl, mix chicken with salt, pepper, 1/2 tbsp ginger-garlic paste, 1/2 tbsp chili powder, turmeric powder, and lemon juice for the chicken marinade; let marinate for an hour.": "在碗中，将鸡肉与盐、胡椒、1/2汤匙姜蒜泥、1/2汤匙辣椒粉、姜黄粉和柠檬汁混合，用于腌制鸡肉；腌制1小时。",
+    "In a bowl, serve shrimp and bacon over grits. Top with parsley.": "在碗中，将虾和培根放在玉米糁上。顶部撒上欧芹。",
+    "In a clay casserole (oven-safe), heat the olive oil over medium-high heat. Brown the pork ribs and pork belly until golden and crispy. Remove and set aside.": "在可入烤箱的陶制砂锅中用中高火加热橄榄油。将猪肋排和五花肉煎至金黄酥脆。取出备用。",
+    "In a cup, combine flour, mustard, smoked paprika, salt and pepper. Add broth and whisk until no lumps remain.": "在杯中混合面粉、芥末、烟熏红椒粉、盐和胡椒。加入高汤并搅打，直到没有结块。",
+    "In a large cooking pot with thick bottom, put in olive oil, onions, and chopped garlic. Add in the bell pepper. Cover to keep in the moisture. Cook for 20 minutes, stirring frequently, and add olive oil as necessary to prevent burning.": "在厚底大锅中放入橄榄油、洋葱和切碎的大蒜。加入甜椒。盖上盖子以保持水分。烹调20分钟，频繁搅拌，并根据需要加入橄榄油以防烧焦。",
+    "In a large frying pan or pot over medium heat, saute the onions in about 1 tbsp of olive oil until tender.": "在大煎锅或锅中用中火加热约1汤匙橄榄油，将洋葱炒至变软。",
+    "In a large pan, melt 1 tbsp butter at medium-high heat.": "在大平底锅中用中高火融化1汤匙黄油。",
+    "In a large pot of salted water, cook the pasta per package directions. Drain and set aside.": "在一大锅盐水中按照包装说明煮意大利面。沥干后备用。",
+    "In a large pot over medium-high heat, saute 2 Tbsp of the olive oil and and onion with a pinch of salt for 3 minutes. Add the carrots and saute for another 3 minutes.": "在大锅中用中高火加热2汤匙橄榄油，加入洋葱和一撮盐炒3分钟。加入胡萝卜，再炒3分钟。",
+    "In a large pot, add lentils and water and place on medium heat to boil.": "在大锅中加入小扁豆和水，用中火煮沸。",
+    "In a large pot, put the black beans and 6 liters of water.": "在大锅中放入黑豆和6升水。",
+    "In a large soup pot, bring water, split peas, pork belly or bacon, pork chop, and bouillon cube to a boil.": "在大汤锅中，将水、干豌豆、五花肉或培根、猪排和高汤块煮沸。",
+    "In a large stock pot cook down the tomatoes for approximately 30 mins then use a food mill or strainer to remove the skins and seeds to yield tomato sauce (this can be done beforehand and frozen / canned for months).": "在大汤锅中将番茄煮约30分钟使其收浓，然后用食物磨或滤网去除番茄皮和籽，制成番茄酱（可以提前完成，并冷冻或装罐保存数月）。",
+    "In a medium bowl, combine flour, sugar, cinnamon, baking powder, and 1 pinch of salt.": "在中等大小的碗中混合面粉、糖、肉桂、泡打粉和1撮盐。",
+    "In a medium bowl, combine the potatoes, butter, eggs, onion, salt, and paprika. Mix well.": "在一个中号碗中，将土豆、黄油、鸡蛋、洋葱、盐和红椒粉混合。搅拌均匀。",
+    "In a medium sauté pan on medium-high heat, brown pork on all sides.": "在中号煎锅中用中高火将猪肉各面煎至棕色。",
+    "In a pan (best if cast iron), add the lard and heat it up very well.": "在煎锅中（最好使用铸铁锅）加入猪油，并充分加热。",
+    "In a pan, sauté onions until pink, about 5 minutes. Add chopped Swiss chard and sauté together until chard is wilted, 2-3 minutes.": "在煎锅中将洋葱炒至粉红色，约5分钟。加入切碎的瑞士甜菜，一起翻炒至甜菜变蔫，需2-3分钟。",
+    "In a pot, melt butter. Add diced leeks and cook on medium-high about 5 minutes until the leeks wilt a bit.": "在锅中融化黄油。加入切丁的韭葱，用中高火烹煮约5分钟，直到韭葱略微变蔫。",
+    "In a saucepan equipped with a lid, bring water and syrup to a simmer. Add dough balls and cover. Simmer on low 12-15 minutes.": "在带盖的炖锅中，将水和糖浆煮至微沸。加入面团球并盖上盖子。用小火煨煮12-15分钟。",
+    "In a saucepan melt the butter and add the flour. Cook 2-3 mins until no longer starchy, whisking frequently. Add milk gradually and whisk continuously. Add stock and cook until sauce is thickened. Add nutmeg and season to taste.": "在炖锅中融化黄油并加入面粉。烹煮2-3分钟，期间频繁搅拌，直到不再有生粉味。逐渐加入牛奶并持续搅拌。加入高汤，煮至酱汁变浓稠。加入肉豆蔻，并根据口味调味。",
+    "In a separate pan, Sauté onions, peppers, and garlic until soft.": "在另一个锅中，将洋葱、辣椒和大蒜炒至变软。",
+    "In a separate, temporary, tray place the chicken thighs and season them. Cut up the shallots into 1/8 parts, then the lemons into 1/4 wedges. Once this is done, take out the roasting tray and transfer the chicken, challots, lemon wedges and bacon lardons into it, with a final drizzle of 1tbsp of olive oil over the tray's items. Cook for another 20 minutes.": "将鸡腿暂时放在另一个托盘中并调味。将红葱头切成1/8份，然后将柠檬切成1/4块楔形。完成后，取出烤盘，将鸡肉、红葱头、柠檬角和培根条转移到烤盘中，最后在盘中食材上淋入1汤匙橄榄油。再烹煮20分钟。",
+    "In a small bowl, mix cornstarch and cream until smooth; gradually stir into sauce. Cook, covered, on high 15-20 minutes or until sauce is thickened. Serve with rice. If desired, sprinkle with cilantro.": "在一个小碗中，将玉米淀粉和奶油混合至顺滑；逐渐搅入酱汁中。盖上盖子，用大火烹煮15-20分钟，或直到酱汁变浓稠。配米饭食用。如愿意，可撒上香菜。",
+    "In bowl, place all ingredients except spray and using 3/4 cup of the salsa - mix well.": "将除喷雾油外的所有食材放入碗中，加入3/4杯莎莎酱，搅拌均匀。",
+    "In the same oil, lightly fry the potato slices until golden. Remove and set aside.": "在同一锅油中，将土豆片略煎至金黄。取出并放在一旁备用。",
+    "It can take quite a while for a nice crust to form. Check after roughly 5-10 minutes for browning.": "形成漂亮的酥皮可能需要相当长的时间。约5-10分钟后检查是否上色。",
+    "Juice the lemon into the remaining oil from the garlic/rosemary herb spread. Add freshly chopped parsley. Whisk with fork until emulsified. Season with salt and pepper.": "将柠檬汁挤入制作大蒜迷迭香香草酱后剩余的油中。加入新鲜切碎的欧芹。用叉子搅打至乳化。用盐和胡椒调味。",
+    "Keep stiring your roux on medium low heat until it gets lightly golden brown and starts melling a bit nutty.": "用中小火持续搅拌面糊，直到颜色变成浅金棕色并开始散发些许坚果香气。",
+    "Kick up the heat to give them a crispy touch, but not for long": "调高火力，让它们变得酥脆一些，但不要持续太久。",
+    "Knead each half, adding flour as needed to keep the dough non-sticky.": "分别揉捏两半面团，按需加入面粉，以保持面团不粘手。",
+    "Knead it energically, until the dough forms bubbles on its surface.": "用力揉捏，直到面团表面形成气泡。",
+    "Knead the dough again, sprinkle all-purpose flour, and knead until smooth.": "再次揉捏面团，撒上通用面粉，揉至光滑。",
+    "Knead until smooth (1-2 min). Cover and set aside 15 minutes.": "揉至光滑（1-2分钟）。盖上盖子，放置15分钟。",
+    "Lay out the slices of ham on plastic wrap and spread the mushroom mixture over the ham. Place the fillet in the middle. Wrap the fillet into a tight barrel shape twist the end of the plastic wrap to secure the wrap and the refrigerate the whole thing for 20 minutes.": "将火腿片铺在保鲜膜上，把蘑菇混合物铺在火腿上。将里脊放在中间。把里脊包成紧实的圆筒形，扭紧保鲜膜两端以固定包裹，然后将整体冷藏20分钟。",
+    "Layer a large bowl with half each of cornbread, lettuce, and the next 6 ingredients: spoon half of dressing evenly over top. Repeat layers with remaining ingredients and dressing. Cover and chill at least 2 hours.": "在一个大碗中分层放入一半玉米面包、一半生菜以及接下来的6种食材：将一半调味汁均匀舀在顶部。用剩余食材和调味汁重复分层。盖好并冷藏至少2小时。",
+    "Leave to boil for about a half hour then remove the bayleaf. Adding the cabbage half way through.": "煮沸约半小时，然后取出月桂叶。煮到一半时加入卷心菜。",
+    "Let cook for another 15-30 mins.": "再烹煮15-30分钟。",
+    "Let cool and enjoy!": "放凉后享用！",
+    "Let it rest for 1 or 2 hours, and then form little balls, the size you'd do for a chocolate chip cookie, smash them to a disc shape, then poke a small hole in the middle.": "静置1或2小时，然后捏成小球，大小如制作巧克力豆曲奇时的面团球；将它们压成圆片状，再在中间戳一个小孔。",
+    "Let rest for at least 30 min (optionally over night)": "静置至少30分钟（也可以过夜）。",
+    "Let the crème cook for 55 min.": "让奶油烹煮55分钟。",
+    "Let the dough rest in a warm spot for at least one hour (temperature should not be higher than 31 C).": "将面团放在温暖处静置至少1小时（温度不应高于31摄氏度）。",
+    "Let the mixture boil on low heat (~2.5/10) for ~60min.": "将混合物用小火（约2.5/10）煮沸约60分钟。",
+    "Let the ramekins cool down to room temperature and put them in the fridge for at least 2 hours.": "让烤盅冷却至室温，然后放入冰箱至少2小时。",
+    "Let them rest for at least three days and at most two weeks at room temperature or slightly below.": "让它们在室温或略低于室温的环境中静置至少3天、最多两周。",
+    "Line pans with parchment paper.": "在烤盘中铺上烘焙纸。",
+    "Lower flame, cover pan, then maintain a gentle simmer for 20-40 min": "调小火，盖上锅盖，然后保持温和的微沸状态20-40分钟。",
+    "Lower the heat to medium and add the passata, some salt and plenty of pepper. Cook for about 15 minutes.": "将火调至中火，加入番茄泥、一些盐和足量胡椒。烹煮约15分钟。",
+    "Lower your heat to low and keep stiring don't forget to get in the corners of the pot because your sauce will burn easily.": "将火调至小火并持续搅拌，别忘了搅到锅的角落，因为酱汁很容易烧焦。",
+    "Make sure the broth does not dry out. You can add about 4 extra cups of boiling water after adding the pork.": "确保高汤不会烧干。加入猪肉后，可以再加入约4杯沸水。",
+    "Meanwhile in a large bowl, stir yogurt with mayonnaise, horseradish, salt, and pepper. Stir in radishes, celery, green onions, parsley, and dill until mixed.": "与此同时，在一个大碗中将酸奶与蛋黄酱、辣根、盐和胡椒搅拌均匀。拌入小萝卜、芹菜、青葱、欧芹和莳萝，直到混合均匀。",
+    "Meanwhile mash the cookies into a powder and mix it with the margarine while covering the bottom and sides of a pie dish.": "与此同时，将曲奇捣成粉末，并与人造黄油混合，同时铺满派盘底部和侧面。",
+    "Meanwhile mix the egg whites until they start to foam, add the sugar then and keep mixing them until the meringe starts to be firm.": "与此同时，将蛋白搅打至开始起泡，然后加入糖，继续搅打，直到蛋白霜开始变得坚挺。",
+    "Meanwhile, heat the remaining olive oil in a small sauce pan over medium heat, and swirl in the reserved paprika and red pepper flakes. The moment you see the paprika start to bubble, remove the pan from the heat.": "与此同时，在小酱汁锅中用中火加热剩余的橄榄油，旋入预留的甜椒粉和红辣椒碎。一看到甜椒粉开始冒泡，就将锅离火。",
+    "Meanwhile, saute the onions, garlic and last, the meat.": "与此同时，煸炒洋葱和大蒜，最后加入肉。",
+    "Meanwhile, whisk together vinegar, lemon juice, lemon zest, 1 tsp oil, and 1/2 tsp salt in a small bowl. Set aside.": "与此同时，在小碗中将醋、柠檬汁、柠檬皮屑、１茶匙油和二分之一茶匙盐搅打在一起。放在一旁。",
+    "Melt butter in a large saucepan over medium-high heat. Add mushrooms, red pepper, onion and garlic; cook, stirring about 5 minutes until tender.": "在大酱汁锅中用中高火融化黄油。加入蘑菇、红椒、洋葱和大蒜；边搅拌边煮约５分钟，直到变软。",
+    "Melt butter in a skillet over medium heat and cook onions until browned, 5 to 10 minutes. Add mushrooms and cook until browned, about 5 minutes. Add to mashed potatoes.": "在煎锅中用中火融化黄油，煮洋葱至变褐，５到１０分钟。加入蘑菇，煮至变褐，约５分钟。加入土豆泥中。",
+    "Melt the butter in a deep pan. (Attention: not too hot. Butter should not turn brown)": "在深锅中融化黄油。（注意：不要太热。黄油不应变褐）",
+    "Melt the butter in a large saucepan over medium heat.": "在大酱汁锅中用中火融化黄油。",
+    "Mince garlic cloves(8) with the rosemary(2 Tbsp). Place into a cold pan with olive oil(⅓ cup) and zest of lemon(1). Keep lemon for later.": "将蒜瓣（８瓣）和迷迭香（２汤匙）一起切碎。与橄榄油（三分之一杯）和柠檬（１个）的皮屑一起放入冷锅中。柠檬留待稍后使用。",
+    "Mince the chili pepper(s) and keep it/them aside.": "将辣椒切碎，放在一旁。",
+    "Mix all the ingredients in the Meatballs section by hand and form equal sized meatballs.": "用手混合肉丸部分中的所有食材，并做成大小相等的肉丸。",
+    "Mix and kneed for at least 15 minutes making sure to stretch the dough a lot.": "混合并揉至少１５分钟，确保充分拉伸面团。",
+    "Mix chicken with oyster sauce, tumeric, 1 tbsp sugar and coconut milk. Allow chicken to marinade for at least an hour.": "将鸡肉与蚝油、姜黄粉、１汤匙糖和椰奶混合。让鸡肉腌制至少１小时。",
+    "Mix cream, milk and yolks.": "混合奶油、牛奶和蛋黄。",
+    "Mix everything over low heat, adding soy sauce.": "用小火混合所有东西，同时加入酱油。",
+    "Mix flour and grease with your fingertips, while slowly adding the salt water, until you end up with a dough ball.": "用指尖混合面粉和油脂，同时慢慢加入盐水，直到最后形成一个面团。",
+    "Mix in the cooked chickpeas and rice, stirring for a couple of minutes so the rice absorbs the flavors.": "拌入煮熟的鹰嘴豆和米饭，搅拌几分钟，使米饭吸收风味。",
+    "Mix in the honey until fully combined with the soy sauce, then mix in the garlic, ginger and chinese five spice.": "拌入蜂蜜，直到与酱油完全混合，然后拌入大蒜、姜和五香粉。",
+    "Mix peanut butter, 1 tbsp sugar and curry paste together in a small saucepan. Add enough water to thin to a thick sauce.": "在小酱汁锅中将花生酱、１汤匙糖和咖喱酱混合在一起。加入足够的水稀释成浓稠酱汁。",
+    "Mix sugar and cinnamon to form cinnamon sugar in a bowl or container.": "在碗或容器中混合糖和肉桂，制成肉桂糖。",
+    "Mix the chicken with nuez moscada, salt and pepper.": "将鸡肉与肉豆蔻、盐和胡椒混合。",
+    "Mix the dressing ingredients together and stir into the salad mix": "将调味汁食材混合在一起，并拌入沙拉混合物中。",
+    "Mix the interior of the tomatoes with the rest of the ingredients.": "将番茄内部的部分与其余食材混合。",
+    "Mix the non-optional ingredients in a medium bowl.": "在中号碗中混合非可选食材。",
+    "Mix the scrappings and the juice with the yolk and add to the pie dish.": "将刮下的碎屑和汁液与蛋黄混合，并加入派盘中。",
+    "Mix the spices together (grinding any whole spices if necessary) and set them aside.": "将香料混合在一起（如有需要，将任何整粒香料研磨），然后放在一旁。",
+    "Mix together the Holy Trinity (onion, celery, bell pepper).": "将圣三位一体（洋葱、芹菜、甜椒）混合在一起。",
+    "Mix tomato paste with enough water to create a viscous tomato sauce. Add sauce to meat and simmer 2-3 minutes before setting aside.": "将番茄膏与足够的水混合，制成黏稠的番茄酱汁。将酱汁加入肉中，小火炖２到３分钟后放在一旁。",
+    "Mix well and serve. Garnish with additional mint as required.": "充分混合后上桌。按需要用额外的薄荷装饰。",
+    "Mix well and start adding flour slowly until you are able to roll the dough easily between your hands. (This is a big batch, if your mixer can’t handle the volume, then knead by hand).": "充分混合，然后开始慢慢加入面粉，直到你能在双手之间轻松搓动面团。（这是一大批量，如果你的搅拌机无法处理这个量，就用手揉）。",
+    "Mix with bacon bits, butter, cream, nutmeg, salt, pepper.": "与培根碎、黄油、奶油、肉豆蔻、盐、胡椒混合。",
+    "Mix with fresh tomato soup.": "与新鲜番茄汤混合。",
+    "Move oven rack to the top 3rd of the oven. Broil for 5 minutes, flip, and broil 3-5 minutes more, until cakes are golden brown.": "将烤架移到烤箱上三分之一处。炙烤５分钟，翻面，再炙烤３到５分钟，直到饼呈金黄色。",
+    "Mull the milk with cinnamon and a bit of sugar (not too much, the milk is already sweet). Add the lemon rind if you want.": "将牛奶与肉桂和少许糖一起煨煮（不要太多，牛奶已经是甜的）。如果愿意，加入柠檬皮。",
+    "Now add peeled tomatoes \"sugo\"; mix it with a spoon and cook for another 10 minutes over medium heat": "现在加入去皮番茄“苏戈”；用勺子混合，并用中火再煮１０分钟。",
+    "Now transfer the naan to the foiled baking tray and bake in preheated at 180 C for 30-35 minutes.": "现在将馕转移到铺了锡纸的烤盘上，放入预热至１８０摄氏度的烤箱中烘烤３０到３５分钟。",
+    "Olive oil in pan heat on high": "在锅中倒入橄榄油，用大火加热。",
+    "On a lightly floured surface, roll out a sheet of puff pastry to a size that will fit the fillet. Preserve a little excess pastry. Unwrap the fillet-mushroom-ham from the plastic wrap and place in the middle of the pastry dough. Brush the edges of the pastry with the beaten egg yolks.": "在撒了少量面粉的表面上，将一张酥皮擀开至能包住菲力的大小。保留少量多余酥皮。将菲力蘑菇火腿从保鲜膜中拆开，放在酥皮面团中央。用打散的蛋黄刷酥皮边缘。",
+    "Once bacon is done, keep bacon fat in the pan. Add shrimp and fry on medium-high heat": "培根做好后，将培根油脂留在锅中。加入虾，用中高火煎。",
+    "Once boiling, reduce heat to a medium, cover the pot halfway, and cook for 15-20 minutes or until the lentils have fallen apart and the carrots are fully softened.": "一旦煮沸，将火调至中火，锅盖盖一半，煮１５到２０分钟，或直到扁豆已经煮散且胡萝卜完全变软。",
+    "Once cold, put it on a glass jar and leave it in the fridge, or sterilize it.": "冷却后，将其放入玻璃罐中并放在冰箱里，或进行灭菌。",
+    "Once cooked, add the aubergine to the pasta sauce and mix well. Then add the spaghetti to the aubergine and sauce mixture, making sure everything is evenly coated. Add some of the pasta water if required to loosen the sauce, then top with fresh basil.": "煮熟后，将茄子加入意大利面酱中并充分搅拌。然后将意大利细面加入茄子和酱汁的混合物中，确保所有食材都均匀裹上酱汁。如有需要，加入一些煮面水使酱汁变稀，最后撒上新鲜罗勒。",
+    "Once done, remove from the oven and let the baked rice rest, covered with a clean cloth, for 5 minutes before serving.": "完成后，从烤箱中取出，用干净的布盖住焗饭，静置五分钟后再享用。",
+    "Once finished, drain the pasta and add the sauce and the pecorino/parmesan, mix well and serve immediately. Optionally you can add some pecorino or parmesan on top.": "完成后，沥干意大利面，加入酱汁和佩科里诺奶酪或帕玛森奶酪，充分搅拌后立即食用。也可以在表面再撒一些佩科里诺奶酪或帕玛森奶酪。",
+    "Once grits are done, add butter plus salt and pepper to taste. Stir until combined.": "玉米糁煮好后，加入黄油以及适量盐和胡椒调味。搅拌至混合均匀。",
+    "Once it is done cooking take it out of the oven and cover again with aluminum foil, let it rest for 10 minutes before serving.": "烹饪完成后，将其从烤箱中取出，再次盖上铝箔，静置十分钟后再享用。",
+    "Once the broth is done cooking, fish out the spices that you added at step 2. It's worth doing this rather than accidentally chewing on a bit of star anise, trust me.": "高汤煮好后，捞出你在第二步加入的香料。相信我，这样做总比不小心嚼到一小块八角要好。",
+    "Once the butter is fully melted add the flour and stir it in to make a roux.": "黄油完全融化后，加入面粉并搅拌混合，制成面糊。",
+    "Once the dough is soft and ready, apply oil on it and cover it with a soft cloth. Rest it for 2–3 hours.": "面团变得柔软并准备好后，在表面涂油并用软布盖住。静置两至三小时。",
+    "Once the mince is properly browned, Pour in the beef stock.": "肉末充分煎至焦黄后，倒入牛肉高汤。",
+    "Once the mixtures becomes a viscous dough, begin kneading until smooth and elastic, and no longer sticky.": "混合物变成黏稠面团后，开始揉面，直到面团光滑、有弹性且不再粘手。",
+    "Once the oven has reached 400F, add one stick of butter into a 9x13 inch glass baking pan, then place it in the oven for a few minutes until the butter has completely melted. Avoid burning the butter by leaving it in the oven too long.": "烤箱达到约二百零四摄氏度后，将一条黄油放入一个九乘十三英寸的玻璃烤盘中，然后将烤盘放入烤箱几分钟，直到黄油完全融化。不要将烤盘在烤箱中放置太久，以免黄油烧焦。",
+    "Once the preparation gets thicker, be more careful and mix it more frequently so that it does not stick (and burn) and lumps do not form.": "混合物变稠后要更加小心，并更频繁地搅拌，以免粘锅并烧焦，也避免形成结块。",
+    "Once the rice is cooked, remove the pan from the heat and let the paella rest, covered with a clean cloth, for 5 minutes before serving.": "米饭煮熟后，将锅离火，用干净的布盖住海鲜饭，静置五分钟后再享用。",
+    "Once the sugar dissolves, set heat to very low, and keep mixing once in a while for approximately two hours. It should not boil, if it happens, set it aside, keep mixing and once the temperature lowers put it back on the heat.": "糖溶解后，将火调至极低，并偶尔搅拌，持续约两小时。混合物不应沸腾；如果沸腾了，就将其移开，继续搅拌，待温度降低后再放回火上。",
+    "Once the water is boiling, introduce the octopus 3 times by putting it on and taking it out, then let it cook for 35 to 40 minutes by puncturing it to see whether it is already soft or we need to leave it a little longer": "水沸腾后，将章鱼放入水中再取出，重复三次，然后煮三十五至四十分钟，期间用尖物刺入检查是否已经变软，或是否需要再煮一会儿。",
+    "Once you get a consistency similar to that of a custard, set it aside and keep mixing for 10 minutes, until it gets cold and thickens a bit more. If you put a spoon inside, pass your finger in the middle and it does not unite anymore, it is done.": "达到类似蛋奶糊的稠度后，将其放在一旁，继续搅拌十分钟，直到冷却并进一步变稠。如果把勺子插入其中，用手指在中间划过后两边不再合拢，就做好了。",
+    "Once your onions are translucent add both cans of coconut milk to the pot along with your cubes of squash. Let simmer until squash is soft.": "洋葱变得透明后，将两罐椰奶和切块的南瓜一起加入锅中。用小火煨煮，直到南瓜变软。",
+    "Once your sauce has the desired thickness give it a taste and add your salt and pepper until it is to your liking. A pinch of nutmeg, preferably freshly grated, will also go a long way.": "酱汁达到理想稠度后尝一下，加入盐和胡椒，调至合你口味。一小撮肉豆蔻也会很提味，最好使用现磨的。",
+    "Optional: add bacon, sesame oil.": "可选：加入培根和芝麻油。",
+    "Optionally add a thin layer of butter on top of the tomatoes.": "可选择在番茄顶部薄薄地涂一层黄油。",
+    "Optionally gratin mozzarella or any other cheese on top for 5-10 minutes. There you have it, an idiot-proof carb and protein bomber that should taste reasonably well. Besides browning the noodles this is really just throwing stuff into a baking pan. This is the kind of dish that tastes better the next day so it's ideal for making on a Sunday and eating for the next 3 or 4 days. Just reheat in oven or pan (add little water).": "可选择在顶部铺上马苏里拉奶酪或其他奶酪，焗烤五至十分钟。这样就完成了这道做法简单、富含碳水化合物和蛋白质的料理，味道应该相当不错。除了把面条煎至焦黄外，基本上就是把食材放进烤盘。这类菜隔天味道更好，所以很适合在星期日制作，接下来三到四天食用。只需在烤箱或锅中重新加热即可（加少量水）。",
+    "Optionally sprinkle some sugar onto the Torrijas.": "可选择在西班牙浸蛋面包上撒一些糖。",
+    "Optionally, you can skewer the meat with wooden skewers.": "可选择用木签将肉串起来。",
+    "Optionally: (Not traditional!) Add the bechamel a couple of minutes before the time is up and finish cooking in the oven.": "可选：（非传统做法！）在剩余几分钟时加入白酱，然后放入烤箱完成烹饪。",
+    "Optionally: Instead of bechamel you can use sour cream.": "可选：可以用酸奶油代替白酱。",
+    "Pare the cantaloupe, remove seeds and cut into strips, 1x2 inch or squares.": "削去甜瓜外皮，去籽，切成长一乘二英寸的条状或切成方块。",
+    "Pat raw chicken thighs with paper towels for crispier skin. Season with salt and pepper.": "用厨房纸巾将生鸡腿拍干，使鸡皮更加酥脆。用盐和胡椒调味。",
+    "Peel Butternut squash and discard both ends. Cut in half lengthwise, scoop and discard seeds. Cut in half lengthwise again.": "削去奶油南瓜的外皮，切掉并丢弃两端。纵向切成两半，挖出并丢弃籽。再纵向切成两半。",
+    "Peel and dice into small chunks potatoes, peel and slice carrots.": "土豆去皮并切成小块，胡萝卜去皮切片。",
+    "Peel and drain the tomatoes (don't mind the seeds): cut out the stem cores; drop the whole tomatoes into boiling water for 2 minutes. Remove into a colander. The skin should split for easy removal; otherwise, make an X cut in the top, then peel off the skin.": "将番茄去皮并沥干（不用在意籽）：挖去蒂芯；将整个番茄放入沸水中煮两分钟。捞出放入漏篮中。番茄皮应该会裂开，便于剥除；否则就在顶部划一个十字，然后剥去外皮。",
+    "Peel off the ginger and cut it to small pieces.": "姜去皮并切成小块。",
+    "Peel potatoes and cut them into ~1 cm/half inch cubes.": "土豆去皮，切成约一厘米或半英寸见方的小块。",
+    "Peel potatoes, cut into cubes and boil in saltwater for 20 minutes. Peel the onions and carrots and cut into small cubes.": "土豆去皮切块，放入盐水中煮二十分钟。洋葱和胡萝卜去皮，切成小方块。",
+    "Peel the potato and cut it into 1 cm thick slices. Set aside.": "土豆去皮，切成一厘米厚的片。放在一旁备用。",
+    "Peel, grate and/or slice all vegetables (keeping sliced potatoes in cold water to prevent browning until ready to use then drain).": "所有蔬菜去皮、擦丝和或切片（将切片的土豆浸在冷水中以防变色，待使用时再沥干）。",
+    "Pick through lentils for any foreign debris, rinse two or three times, drain and set aside.": "挑出扁豆中的杂物，冲洗两至三次，沥干后放在一旁备用。",
+    "Pinch the ends of the each three snakes together firmly and plait them together, making two items of braided dough.": "将三条面团的末端分别用力捏在一起并编织起来，做成两条编好的面团。",
+    "Pit and crush Gaeta olives": "盖埃塔橄榄去核并捣碎。",
+    "Place a few large spoonfuls of cooled grated beetroot and vegetable mixture in a bowl. Pour in the cold kefir. Add the cooled beetroot decoction (50-150 ml). If the kefir is too thick, add a little more liquid (the ratio of kefir to beetroot liquid varies from region to region and is adjusted to taste).": "将几大勺冷却后的甜菜根碎和蔬菜混合物放入碗中。倒入冷开菲尔。加入冷却后的甜菜根煎汁（五十至一百五十毫升）。如果开菲尔太稠，就再加入少量液体（开菲尔与甜菜根液体的比例因地区而异，并可按口味调整）。",
+    "Place face down on greased baking sheet. Rotate to roast the other face after 20 minutes, Check at 45 mins with a toothpick for softness.": "将其正面朝下放在抹过油的烤盘上。二十分钟后翻面烘烤另一面；四十五分钟时用牙签检查是否变软。",
+    "Place in hot sterilized jars and seal.": "装入经过高温灭菌的罐子中并密封。",
+    "Place on baking paper on tray.": "放在烤盘上的烘焙纸上。",
+    "Place potato mixture into the prepared baking dish and pour milk over top. Bake in the preheated oven for 40 minutes. Sprinkle top with cheese, return to oven until cheese melts and is slightly browned.": "将土豆混合物放入准备好的烤盘中，把牛奶倒在上面。在预热好的烤箱中烘烤40分钟。在顶部撒上奶酪，放回烤箱中，直到奶酪融化并略微变成褐色。",
+    "Place potatoes in a pot and just cover with water. Partially lid and bring to a boil. Reduce heat and simmer partially covered just until potatoes are tender (5 mins). Don't overcook. Drain well.": "将土豆放入锅中，加水至刚好没过土豆。盖上锅盖但留一条缝，煮至沸腾。调低火力，半盖锅盖煨煮至土豆刚好变软（5分钟）。不要煮过头。充分沥干。",
+    "Place potatoes into a large pot and cover with salted water; bring to a boil. Reduce heat to medium-low and simmer until tender, about 25 minutes. Drain potatoes and mash; season with salt and pepper.": "将土豆放入大锅中，加入盐水没过土豆；煮至沸腾。调至中小火煨煮至变软，约25分钟。沥干土豆并捣碎；用盐和胡椒调味。",
+    "Place several in a hot waffle iron, suitably spaced, press down top and bake.": "将几份放入加热好的华夫饼机中，彼此留出适当间距，压下上盖并烘烤。",
+    "Place the eggs and the garlic in a jar, fill it with the spiced water and add the vinegar. Add water, if needed, so that the eggs are covered.": "将鸡蛋和大蒜放入罐中，倒入香料水，再加入醋。如有需要，加水至没过鸡蛋。",
+    "Place the fillets in the pan with the squash. Grill each side of the mackerel for about 4 min.": "将鱼排和南瓜一起放入锅中。鲭鱼两面各烤约4分钟。",
+    "Place the fruit in a large pan with a thick bottom so you get even heat. I suggest you place the pears on the bottom, since they don't burn as fast. Add the glass of water.": "将水果放入厚底大锅中，以便均匀受热。我建议把梨放在底部，因为它们不容易那么快烧焦。加入一杯水。",
+    "Place the mackerel fillets in a small container at room temperature. Pour sake on both sides of the fillets and let rest in the container, covered, for 30 min.": "将鲭鱼排放入室温下的小容器中。在鱼排两面淋上清酒，盖好后放在容器中静置30分钟。",
+    "Place the pastry-wrapped thing on a baking tray. Brush the exposed surface again with the beaten eggs. Optionally, score the top of the pastry with a knife, to give it a better presentation. Scratch the surface of it but don't cut it through. Season it through with coarse salt.": "将包裹着酥皮的食物放在烤盘上。再次用打散的鸡蛋液刷在露出的表面上。可选地，用刀在酥皮顶部划出纹路，以获得更好的外观。在表面划痕，但不要切透。用粗盐充分调味。",
+    "Place the potatoes into a large pot and cover with salted water. Bring to a boil, then reduce heat to medium-low, cover and simmer until tender, about 20 minutes. Drain and allow to steam dry for a minute or two. Season the potatoes with salt, and mash with 6 Tbsp of the butter, the sour cream, egg, and milk.": "将土豆放入大锅中，加入盐水没过土豆。煮至沸腾，然后调至中小火，盖上锅盖煨煮至变软，约20分钟。沥干后静置一两分钟，让水汽蒸干。给土豆加盐调味，再加入6大汤匙黄油、酸奶油、鸡蛋和牛奶捣成泥。",
+    "Place the tray in the centre of your pre-heated oven and let it cook for 30-35 minutes, after that remove the foil to let the top brown.": "将烤盘放在预热好烤箱的中央，烹调30-35分钟，之后取下锡箔纸，让顶部变成褐色。",
+    "Place your porkchops in the dish, then flip them.": "将猪排放入盘中，然后翻面。",
+    "Plate the chicken with an optional dusting of cayenne pepper and serve it with some nice hearty bread. This dish has sour cream added to it traditionally, however if dairy is not your thing it’s delicious without it also. So for this last step you can add some sour cream to the sauce and stir it or add the sour cream at the end when you plate the chicken. Then garnish with herbs and enjoy!": "将鸡肉装盘，可选择撒上一层卡宴辣椒粉，并搭配一些美味扎实的面包食用。这道菜传统上会加入酸奶油，不过如果你不喜欢乳制品，不加也同样美味。因此在最后一步，你可以将一些酸奶油加入酱汁中并搅拌，或者在鸡肉装盘结束时加入酸奶油。然后用香草装饰，尽情享用！",
+    "Poach Eggs 3-4 Minutes: Gently slide the eggs into the simmering water. It helps to crack the eggs into a small bowl or ladle, bring the vessel to the surface of the water, and then drop the egg in that way. While cooking, take a spoon and stir the water into a little whirlpool; this can help displace the excess egg whites, giving the poached eggs a cleaner, firmer appearance. Cook for 3-4 minutes.": "水波煮鸡蛋3-4分钟：将鸡蛋轻轻滑入微沸的水中。将鸡蛋打入小碗或汤勺中，把容器带到水面，然后用这种方式将鸡蛋放入水中，会更容易操作。烹煮时，用勺子将水搅成小漩涡；这有助于带走多余的蛋清，使水波蛋外观更整洁、质地更紧实。煮3-4分钟。",
+    "Pork mince in.": "加入猪肉末。",
+    "Pour chicken broth in slow cooker.": "将鸡汤倒入慢炖锅中。",
+    "Pour evaporated milk for a creamy texture (optional).": "倒入淡奶，以获得奶油般的口感（可选）。",
+    "Pour fish sauce and stir for a minute.": "倒入鱼露并搅拌一分钟。",
+    "Pour flour into bowl.": "将面粉倒入碗中。",
+    "Pour in Lemon-juice, Chickpeas, and Cumin & Paprika. Then 100ml of water.": "倒入柠檬汁、鹰嘴豆、孜然和红椒粉。然后加入100毫升水。",
+    "Pour in the coconut milk, and add the lemongrass, kaffir lime leaves, bay leaves, salt, sugar, and tamarind paste. Stir well to combine.": "倒入椰奶，加入香茅、卡菲尔酸橙叶、月桂叶、盐、糖和罗望子酱。充分搅拌混合。",
+    "Pour in the stock.": "倒入高汤。",
+    "Pour into 4-6 fireproof ramekins.": "倒入4-6个耐火小烤盅中。",
+    "Pour into casserole dish. Stir in any extra blue cheese to taste or crumble on top. Lower oven to 300 and bake the mashed squash for 15 minutes.": "倒入砂锅中。根据口味拌入额外的蓝纹奶酪，或将其掰碎撒在顶部。将烤箱温度降至300度，把南瓜泥烘烤15分钟。",
+    "Pour milk in the bowl with the eggs.": "将牛奶倒入装有鸡蛋的碗中。",
+    "Pour out half of oil from pan, and use other half to brown shallots over medium-high heat. Slowly add vinegar and boil until reduced to almost a syrup. Add crème fraîche/cream and cook until blended and brown, about 5 minutes. Return chicken to pan to coat and heat.": "倒出锅中一半的油，用剩下的一半油以中高火将红葱头炒至褐色。慢慢加入醋，煮至收浓得几乎呈糖浆状。加入鲜奶油或稀奶油，烹煮至混合均匀并变成褐色，约5分钟。将鸡肉放回锅中，使其裹上酱汁并加热。",
+    "Pour the flour and broth mixture into the mushrooms and cook until thickens, about 2 minutes.": "将面粉和高汤的混合物倒入蘑菇中，煮至变稠，约2分钟。",
+    "Pour the hot broth into the casserole, ensuring it covers all ingredients. Add the saffron threads and adjust the salt if needed.": "将热高汤倒入砂锅中，确保没过所有食材。加入藏红花丝，必要时调整盐量。",
+    "Pour the hot water into the pan and bring it to a boil. Cook over medium heat for about 20 minutes to let the flavors blend and create a rich broth.": "将热水倒入锅中并煮至沸腾。用中火烹煮约20分钟，让各种味道融合并形成浓郁的高汤。",
+    "Pour the oil, the peeled garlic cloves and the chopped dry chilli peppers into a large pan": "将油、剥皮的大蒜瓣和切碎的干辣椒倒入大锅中。",
+    "Pre-heat oven to 150°C and put the grease pan on the middle rail.": "将烤箱预热至150摄氏度，把抹油的烤盘放在中层烤架上。",
+    "Pre-heat the oven to 220ºC.": "将烤箱预热至220摄氏度。",
+    "Preheat oven to 190°C": "将烤箱预热至190摄氏度。",
+    "Preheat oven to 200°C/400F": "将烤箱预热至200摄氏度。",
+    "Preheat oven to 220c (fan), or gas mark 7.": "将烤箱预热至220摄氏度（热风模式），或燃气档位7。",
+    "Preheat oven to 230°C / gas mark 8.": "将烤箱预热至230摄氏度，或燃气档位8。",
+    "Preheat oven to 275°F (135°C)": "将烤箱预热至135摄氏度。",
+    "Preheat oven to 350F. Butter a 1.5 quart baking dish.": "将烤箱预热至350度。在一个容量为1.5夸脱的烤盘内涂上黄油。",
+    "Preheat oven to 350F. Grease a 2-quart casserole dish.": "将烤箱预热至华氏三百五十度。给一个二夸脱容量的砂锅烤盘涂上油。",
+    "Preheat oven to 350°F (180°C), and grease a medium (2 quart/liter) baking pan with the remaining olive oil.": "将烤箱预热至华氏三百五十度（摄氏一百八十度），并用剩余的橄榄油给一个中等大小（二夸脱或二升）的烤盘涂油。",
+    "Preheat oven to 450F. Add 1 1/2 cup water and 1/4 tsp salt to a medium pot. Cover and bring to a boil over high heat. While water comes to a boil, cut tomato into 1/4\" pieces. Zest and juice the lemon.": "将烤箱预热至华氏四百五十度。在一个中等大小的锅中加入一又二分之一杯水和四分之一茶匙盐。盖上锅盖，用大火煮沸。水煮沸期间，将番茄切成四分之一英寸的小块。刨下柠檬皮屑并挤出柠檬汁。",
+    "Preheat the oven to 200°C. Grease a casserole dish with butter, put the minced meat in it and spread the mashed potatoes on it with a piping bag. Put the dish in the oven for 30-40 minutes.": "将烤箱预热至摄氏二百度。用黄油给砂锅烤盘涂油，将肉末放入其中，再用裱花袋将土豆泥挤在肉末上。将烤盘放入烤箱烘烤三十至四十分钟。",
+    "Preheat the oven to 220°C (428°F), using both upper and lower heat.": "将烤箱预热至摄氏二百二十度（华氏四百二十八度），使用上下火。",
+    "Preheat the oven to 302°F/150°C.": "将烤箱预热至华氏三百零二度或摄氏一百五十度。",
+    "Preheat the oven to 350 degrees F. Mix together the seasoning mix (herbs, salt, pepper).": "将烤箱预热至华氏三百五十度。将调味混合物（香草、盐、胡椒）混合在一起。",
+    "Preheat the oven to 400F.": "将烤箱预热至华氏四百度。",
+    "Prep the serving bowl with yogurt and add the onions and cucumber.": "在盛菜碗中放入酸奶，再加入洋葱和黄瓜。",
+    "Prepare 3 bowls. (One with flour, one with beaten eggs, one with bread crumbs seasoned with salt and paprika)": "准备三个碗。（一个装面粉，一个装打散的鸡蛋，一个装用盐和红椒粉调味的面包糠。）",
+    "Prepare cornbread according to package directions, cool, and crumble. Then set aside.": "按照包装说明制作玉米面包，放凉后弄碎。然后放在一旁备用。",
+    "Prepare salad dressing according to package directions.": "按照包装说明制作沙拉酱。",
+    "Prepare the \"farofa\" mixing the sugar, the flour, the fat and the vanilla essence with your fingertips, until they form crumbles. Now put the \"farofa\" over the dough, cover it with a cloth and leave it to rest for 2 hours.": "用指尖将糖、面粉、油脂和香草精混合，直到形成碎粒状，制作法罗法。现在将法罗法铺在面团上，用布盖住，静置两小时。",
+    "Prepare the bolognese or jared pasta sauce.": "准备博洛尼亚肉酱或瓶装意大利面酱。",
+    "Prepare the chicken stock and wine to take out the roasting tray for the last time before serving. Pour 200ml of chicken stock and 100ml of white wine over the tray's contents and return it to the oven for a final 20 minutes of cooking.": "准备好鸡高汤和葡萄酒，以便在上桌前最后一次取出烤盘。将二百毫升鸡高汤和一百毫升白葡萄酒倒在烤盘中的食材上，然后将烤盘放回烤箱，最后烹调二十分钟。",
+    "Push squash one side of the pan.": "将南瓜推到锅的一边。",
+    "Put 750mL of water and the peels of five onions in a pot and let them cook for five minutes. Remove the peels about twenty minutes later.": "将七百五十毫升水和五个洋葱的外皮放入锅中，煮五分钟。大约二十分钟后取出洋葱皮。",
+    "Put a layer of broccoli, diced scamorza cheese, pepper, salt.": "铺一层西兰花丁、斯卡莫扎奶酪丁、胡椒和盐。",
+    "Put a layer of béchamel.": "铺一层贝夏梅尔酱。",
+    "Put a layer of pasta.": "铺一层意大利面。",
+    "Put cheese, starch, wine and lemon juice in pot and melt while stiring constantly.": "将奶酪、淀粉、葡萄酒和柠檬汁放入锅中，不断搅拌并使其融化。",
+    "Put chicken and cook until brown, add 2 tablespoons of salt and pepper. (Note: Make sure the chicken is cook all the way through.)": "放入鸡肉，煮至变成棕色，加入两汤匙盐和胡椒。（注意：确保鸡肉完全熟透。）",
+    "Put ham cubes in and stir.": "放入火腿丁并搅拌。",
+    "Put noodles without water into bowl and mix.": "将不带水的面条放入碗中并混合。",
+    "Put on lid and boil for approximately 30 minutes. Stir the pot often. If the porridge seems too thin, boil it for another 5-10 minutes.": "盖上锅盖，煮约三十分钟。经常搅拌锅中的食物。如果粥看起来太稀，再煮五至十分钟。",
+    "Put out the fire. Make sure the seasoning is OK.": "关火。确认调味合适。",
+    "Put sliced (and onion-juice brushed) bread in 400F oven until toasted, then under the broiler covered in cheese until melted. Soup can be served poured over the bread slices or the bread floating on top.": "将切片的（并刷上洋葱汁的）面包放入华氏四百度的烤箱中，烤至焦黄，然后在上面盖上奶酪，放到上火烤架下烤至奶酪融化。汤可以浇在面包片上食用，也可以让面包漂浮在汤面上。",
+    "Put small amount of water and coconut milk to boil. Add the noodle spices. (If you don't like it too creamy, add extra water.)": "将少量水和椰奶煮沸。加入面条调味料。（如果不喜欢太浓稠，可额外加水。）",
+    "Put the \"lid\" on the tomatoes.": "将“盖子”放在番茄上。",
+    "Put the chicken in the oven tray.": "将鸡肉放入烤盘。",
+    "Put the chicken, onions and apple in the oven tray.": "将鸡肉、洋葱和苹果放入烤盘。",
+    "Put the eggs, one teaspoon of sugar, two tablespoons of salt and all spices (but vinegar and garlic) in the pot, bring it to a boil and cook them for seven minutes.": "将鸡蛋、一茶匙糖、两汤匙盐和所有香料（醋和大蒜除外）放入锅中，煮沸后烹煮七分钟。",
+    "Put the flour and salt into a large mixing bowl and whisk to combine. Sprinkle additional flour as needed to keep the dough from sticking to the sides.": "将面粉和盐放入一个大搅拌碗中，搅拌至混合均匀。根据需要撒入额外的面粉，以防面团粘在碗壁上。",
+    "Put the flour in a large bow with the yeast, salt, milk and butter.": "将面粉与酵母、盐、牛奶和黄油一起放入一个大碗中。",
+    "Put the heat as low as possible and let it all slowly stew for 3 hours, stirring every now and then.": "将火力调至尽可能低，慢炖三小时，期间不时搅拌。",
+    "Put the mixture into one or two baking pans (with baking paper).": "将混合物倒入一个或两个铺有烘焙纸的烤盘中。",
+    "Put the pan inside the (preheated) oven at 180°C for 15~20 minutes.": "将烤盘放入已预热至摄氏一百八十度的烤箱中，烘烤十五至二十分钟。",
+    "Put the ramekins onto the grease pan and fill it with boiling water.": "将烤盅放在涂过油的烤盘上，并在烤盘中倒入沸水。",
+    "Put the veal on a board and beat it with a meat tenderizer (or a rolling pin) to a thickness of 0.5 cm. (Beating the veal makes it tender)": "将小牛肉放在案板上，用嫩肉锤（或擀面杖）敲打至厚度为零点五厘米。（敲打小牛肉会使其变嫩。）",
+    "Put the yeast and sugar to warm milk in a large mixing bowl and stir well. Leave it for 3-5 minutes.": "将酵母和糖加入大搅拌碗中的温牛奶里，充分搅拌。静置三至五分钟。",
+    "Put your butter in your pot and let is slowly melt on medium to low heat.": "将黄油放入锅中，用中小火慢慢融化。",
+    "Quickly rinse the pot with water until clean and add the fruit liquid back. Place back on the stove.": "迅速用水将锅冲洗干净，再把水果汁液倒回锅中。将锅放回炉灶上。",
+    "Reduce heat to medium-high. Form the Rösti into a round cack. It should fill out the whole pan. I recommend a thickness of around 1 - 1.5cm (~1/2\") for a softer Rösti.": "调至中高火。将瑞士土豆饼整形成圆形。它应铺满整个平底锅。想要口感更松软，建议厚度约为1至1.5厘米（约二分之一英寸）。",
+    "Reduce heat to medium-low, cover the pot, and cook until the potatoes and lentils are completely cooked, about 12 minutes.": "调至中小火，盖上锅盖，煮至土豆和小扁豆完全熟透，约12分钟。",
+    "Reduce the heat of the oven to 160ºC and put the pie back into the oven until the meringe on top becomes golden brown.": "将烤箱温度降至160摄氏度，把派放回烤箱，烤至顶部的蛋白霜变成金黄色。",
+    "Reduce the heat to a simmer, cover and let cook for 45 minutes, stirring occasionally and skimming off any foam that rises to the top.": "调低火力至微沸，盖上锅盖煮45分钟，期间偶尔搅拌，并撇去浮到表面的泡沫。",
+    "Reduce the heat to medium low and transfer the chicken thighs from the plate back into the pan. Be sure not to waste any chicken fat.": "调至中小火，将盘中的鸡腿肉放回锅中。务必不要浪费鸡油。",
+    "Refrigerate patties for about 30 minutes.": "将肉饼冷藏约30分钟。",
+    "Remove Eggs: Remove the eggs with a slotted spoon and place them on a paper towel-lined plate to drain.": "取出鸡蛋：用漏勺捞出鸡蛋，放在铺有纸巾的盘子上沥干。",
+    "Remove from heat and allow to cool, about 10 minutes.": "离火冷却约10分钟。",
+    "Remove from oven and sprinkle additional small amount of nutmeg over the top of of your kropsua.": "从烤箱中取出，在克罗普苏阿顶部再撒上少量肉豆蔻。",
+    "Remove sardines from tin, reserving oil, and place fish in a mixing bowl. Add remaining fish cake ingredients, along with the oil from one tin (about 2 TB) to the bowl.": "将沙丁鱼从罐头中取出，保留油，把鱼肉放入搅拌碗中。加入其余鱼饼材料，再加入一罐中的油（约2汤匙）。",
+    "Remove scales from salmon fillet or remove skin entirely, up to you. Dice.": "刮去三文鱼鱼片上的鱼鳞，或者完全去皮，按你的喜好决定。切成小丁。",
+    "Remove the center of the apples, fill with nuez moscada and butter.": "去掉苹果核，填入肉豆蔻和黄油。",
+    "Remove the pork chop, debone, and thinly slice the meat. Set aside.": "取出猪排，去骨后将肉切成薄片。放在一旁备用。",
+    "Remove the seeds from your squash, then peel it and chop it up into large cubes, then set aside. (The easiest way to peel the squash while raw is to cut it into strips and cut the skin off of each strip individually)": "去掉南瓜籽，然后削皮并切成大块，放在一旁备用。（生南瓜最容易的削皮方法是先切成长条，再逐条削去外皮。）",
+    "Remove the star anise.": "取出八角。",
+    "Repeat steps 5 to 9 until you have cooked all of your bread.": "重复第5步至第9步，直到所有面包都烹制完成。",
+    "Repeat steps 5-6, but for the other side of the bread.": "重复第5至第6步，但处理面包的另一面。",
+    "Reserve half the paprika and red pepper flakes, set aside.": "取出一半红椒粉和红辣椒碎，放在一旁备用。",
+    "Restuff the tomatoes.": "将馅料重新填入番茄中。",
+    "Return chicken to platter. Add garnish if available, and serve.": "将鸡肉放回盘中。如有装饰材料则加上，然后上桌。",
+    "Return the pork ribs, pork belly, and potato slices to the casserole, evenly distributing them over the rice. Place the whole garlic head in the center and arrange the blood sausages and tomato slices on top.": "将猪肋排、五花肉和土豆片放回砂锅中，均匀铺在米饭上。将整头大蒜放在中央，再把血肠和番茄片摆在上面。",
+    "Return the strained onions to med-high heat, uncovered, stirring and deglazing with chicken broth frequently but not so frequent that they turn to mush. When the entire can of chicken broth has been added for deglazing, add 3 finely chopped garlic cloves, 1/4 cup brown sugar, balsamic vinegar, Worcestershire sauce, soy sauce. Wait until the pot dries and a fond is formed in between adding each liquid ingredient slowly. Keep slowly deglazing with the wooden spoon and caramelizing those onions.": "将沥干的洋葱放回锅中，用中高火、不加锅盖加热，频繁搅拌并用鸡汤刮起锅底焦香物，但不要频繁到把洋葱搅成糊状。将整罐鸡汤都用于刮锅后，加入3瓣切碎的大蒜、四分之一杯红糖、香醋、伍斯特酱和酱油。每次慢慢加入一种液体材料后，等锅中的液体收干并形成锅底焦香物。继续用木勺慢慢刮锅，同时将洋葱焦糖化。",
+    "Return to the boil, reduce the heat to a simmer and let cook, uncovered, for another 30 minutes": "重新煮沸后，调低火力至微沸，不加锅盖再煮30分钟。",
+    "Rinse and repeat the previous step until the tray is nearly full or you are running low on béchamel sauce/ricotta filling, take care that the last layer should be bechamel or ricotta.": "冲洗后重复上一步，直到烤盘几乎装满，或白酱与瑞可塔奶酪馅料即将用完；注意最后一层应为白酱或瑞可塔奶酪。",
+    "Roast the marinated chicken in an oven at medium temperature for 5 to 10 minutes. The chicken should be three-fourths done.": "将腌好的鸡肉放入中温烤箱中烤5至10分钟。鸡肉应达到四分之三熟。",
+    "Roll out the dough to fit a 10\" tart pan. Prick with a fork.": "将面团擀开，使其适合一个10英寸的挞盘。用叉子扎孔。",
+    "Roll out the dough until it barely fits in the baking tray and place it in there.": "将面团擀开，直到刚好能放入烤盘，然后将其放入烤盘中。",
+    "Roll thin, cut out in small squares, wet top with two eggs beaten, sprinkle with sugar, cinnamon and chopped almonds.": "擀薄，切成小方块，在表面刷上打散的两个鸡蛋，撒上糖、肉桂和切碎的杏仁。",
+    "Roll tightly towards the 2 inch gap and use butchers twine to secure the roll. Place a knot every inch or so.": "朝着两英寸的空隙方向紧紧卷起，并用屠夫线固定卷好的肉卷。大约每隔一英寸打一个结。",
+    "Rub each piece of chicken in salt and pepper mixture.": "将每块鸡肉都裹上盐和胡椒混合物。",
+    "Rub the Pot with garlic clove.": "用蒜瓣擦拭锅内壁。",
+    "Salt and pepper both sides of the roast before placing the roast fat side down and spreading the paste over the roast leaving about a 2 inch gap on one side.": "在烤肉两面撒盐和胡椒，然后将肥肉面朝下放置，并把酱糊涂在烤肉上，同时在一侧留出约两英寸的空隙。",
+    "Saute onion until shiny in the butter.": "用黄油将洋葱炒至发亮。",
+    "Saute the onions.": "炒洋葱。",
+    "Saute the vegetables until fragrant, then add the mushrooms with a pinch of salt and cook them down until they're nicely browned, about 10 minutes or so.": "将蔬菜炒至出香味，然后加入蘑菇和一小撮盐，炒至蘑菇明显变成棕色并收缩，约10分钟。",
+    "Sauté bacon until well colored.": "将培根煎至色泽金黄。",
+    "Sauté onions, garlic and (optional) tomato, in a pan of olive oil.": "在装有橄榄油的平底锅中炒洋葱、大蒜和（可选的）番茄。",
+    "Scoop tablespoons of the batter into a cookie sheet or cupcake pan.": "将一汤匙量的面糊舀入饼干烤盘或纸杯蛋糕模具中。",
+    "Sear the blood sausages for a few minutes, being careful not to break them. Remove and set aside.": "将血肠煎几分钟，小心不要弄破。取出后放在一旁备用。",
+    "Sear the chicken in an oiled skillet over medium-high heat, 5-6 minutes per side, until it reaches 165°F inside. Rest 5 minutes, then slice.": "在抹了油的煎锅中用中高火煎鸡肉，每面煎五至六分钟，直到内部达到七十四摄氏度。静置五分钟，然后切片。",
+    "Season Sauce: Season to taste with cayenne pepper or hot sauce.": "调味酱汁：根据口味加入卡宴辣椒粉或辣酱调味。",
+    "Season each fillet with about 1 tsp of salt.": "每块鱼排撒上约一茶匙盐调味。",
+    "Season pork with kosher salt and pepper.": "用犹太盐和胡椒给猪肉调味。",
+    "Season the fillet with salt and black pepper.": "用盐和黑胡椒给鱼排调味。",
+    "Season the veal with salt and pepper on both sides, dive it through the 3 bowls. (First flour, then eggs, finally bread crumbs)": "在小牛肉两面撒盐和胡椒调味，然后依次浸入三个碗中。（先裹面粉，再裹蛋液，最后裹面包屑。）",
+    "Season to taste with plenty of pepper, and possibly salt.": "根据口味加入足量胡椒，必要时再加盐调味。",
+    "Season to taste with salt and pepper.": "根据口味加入盐和胡椒调味。",
+    "Season to taste. (Needs quite a bit of salt). Nutmeg also works well here.": "根据口味调味。（需要加相当多的盐。）这里加入肉豆蔻也很合适。",
+    "Season with a bit of pepper and nutmeg.": "加少许胡椒和肉豆蔻调味。",
+    "Separate the egg yolk and egg white. Add the egg yolk to the dry ingredients.": "分离蛋黄和蛋清。将蛋黄加入干性材料中。",
+    "Separate the yolk from the egg whites and mix the yolks with the condensed milk into whipped cream.": "将蛋黄与蛋清分离，把蛋黄和炼乳混合打成掼奶油。",
+    "Serve chicken with peanut sauce for dipping.": "鸡肉配花生酱蘸食。",
+    "Serve chilled or at room temperature.": "冷藏后或室温下食用。",
+    "Serve immediately.": "立即食用。",
+    "Serve in heated bowls or soup plates, garnished with slices of rookworst and chopped celery leaf. Enjoy!": "盛入加热过的碗或汤盘中，用切片熏肠和切碎的芹菜叶装饰。请享用！",
+    "Serve over cooked dry pasta such as ziti, penne, rigatoni. Alternatively, freeze the sauce and meats in containers for up to 4-6 months.": "浇在煮熟的干面食上食用，例如通心粉、笔管面或粗管面。或者，将酱汁和肉类装入容器冷冻，最长可保存四至六个月。",
+    "Serve right away.": "立即食用。",
+    "Serve the Bebek Mprol hot with a side of white rice.": "将贝贝克姆普罗尔趁热食用，配白米饭。",
+    "Serve the beans with pork with the radishes, cilantro, avocado, lemons, chiltomate sauce and habaneros.": "将猪肉炖豆与小萝卜、香菜、鳄梨、柠檬、奇尔托马特酱和哈瓦那辣椒一起食用。",
+    "Serve warm with cinnamon sugar on top and a bit of butter in the middle.": "温热食用，顶部撒上肉桂糖，中间放少许黄油。",
+    "Serve with a dollop of sour cream on top.": "顶部放一勺酸奶油后食用。",
+    "Serve with a piece of lemon.": "配一块柠檬食用。",
+    "Serve with a teaspoon sugar per cup. You may want to sieve, or wait for the particles to precipitate to the bottom of the cups.": "每杯加入一茶匙糖。你可以过滤，也可以等待颗粒沉淀到杯底。",
+    "Serve with apple sauce. Should be eaten together, not as a dessert.": "配苹果酱食用。应一起食用，而不是当作甜点。",
+    "Serve with boiled rice. Optionally top with freshly ground pepper and/or garnish with chopped parsley.": "配白米饭食用。可选择在顶部撒上现磨胡椒和／或用切碎的欧芹装饰。",
+    "Serve with pasta or on a meatball sub": "配意大利面食用，或夹在肉丸潜艇三明治中食用。",
+    "Serve with potatoes and with a halved egg and spoonful of thick sour cream on top; sprinkle with chives. If you like, you can make it without the egg (as in the photo).": "配土豆食用，顶部放半个鸡蛋和一勺浓稠酸奶油，再撒上细香葱。如果喜欢，也可以不加鸡蛋（如图所示）。",
+    "Serve with rice and soy sauce.": "配米饭和酱油食用。",
+    "Serve with some more grated cheese and chopped parsley on top.": "顶部再撒一些磨碎的奶酪和切碎的欧芹。",
+    "Set oven to preheat 400 degrees F.": "将烤箱设定为预热至二百零五摄氏度。",
+    "Set patties on a rimmed baking sheet, large cast iron pan, or casserole dish.": "将肉饼放在带边烤盘、大号铸铁锅或砂锅中。",
+    "Shred raw or cooked (but cool) potatoes with a grater. The shreds should be quite large so don't use your typical cheese shredder.": "用刨丝器将生土豆或煮熟但已冷却的土豆刨成丝。土豆丝应切得相当粗，因此不要使用通常刨奶酪的刨丝器。",
+    "Shred your cheese.": "将奶酪刨成丝。",
+    "Simmer for 30 minutes while stirring.": "一边搅拌一边炖煮三十分钟。",
+    "Simmer for 5 minutes while stirring.": "一边搅拌一边炖煮五分钟。",
+    "Simmer for an additional 2-3 minutes and add more spices to taste.": "再炖煮两至三分钟，并根据口味添加更多香料。",
+    "Simmer for another 3–5 minutes and serve hot.": "再炖煮三至五分钟，趁热食用。",
+    "Slice cooked potatoes in thick wedges.": "将煮熟的土豆切成厚楔形块。",
+    "Slice roast into ½ inch thick slices and top with lemon herb vinaigrette. ##### A note on ingredient snootiness I point out that ingredients need to be fresh, the olive oil high quality, the salt needs to be kosher, and the pepper freshly ground not because I'm some rich snob but because it actually matters. The olive oil is one of the main flavors in this dish and it will taste significantly worse if you cheap out. Herbs, especially rosemary, don't even taste the same when comparing dried to fresh.": "将烤肉切成二分之一英寸厚的片，淋上柠檬香草油醋汁。##### 关于食材讲究程度的说明：我强调食材必须新鲜、橄榄油必须优质、盐必须是犹太洁食盐、胡椒必须现磨，并不是因为我是有钱的势利鬼，而是因为这些确实很重要。橄榄油是这道菜的主要风味之一，如果为了省钱而使用廉价橄榄油，味道会明显变差。香草，尤其是迷迭香，干的和新鲜的味道甚至并不相同。",
+    "Slice the cucumber into tiny strips (Julienne). Hand crush the mint.": "将黄瓜切成极细的丝。用手捏碎薄荷。",
+    "Slice the peeled apple into thin strips. Alternatively, grate the apple.": "将去皮苹果切成细条。或者将苹果擦成丝。",
+    "Slice the top to the peppers and place them in the oven tray, you may need to slice the bottom a litte bit to make them stand together. (Hint: Put the peppers inside a pan over the oven tray).": "切掉甜椒的顶部，将它们放入烤盘中；可能需要将底部稍微切掉一点，使它们能够一起立住。（提示：将甜椒放在烤盘上的平底锅内。）",
+    "Slice the top to the tomatoes and place them in the oven tray.": "切掉番茄的顶部，将它们放入烤盘中。",
+    "Soak the cracked wheat in the hot water until the water is absorbed, about 30 minutes.": "将碎小麦浸泡在热水中，直到水分被吸收，大约三十分钟。",
+    "Spray a loaf pan (approx. 5\"x9\"), and add above mix.": "在一个约五英寸乘九英寸的长方形烤盘中喷上油，然后加入上述混合物。",
+    "Spread a teaspoon of sugar onto each ramekin.": "在每个烤盅中撒上一茶匙糖。",
+    "Spread a thin layer of pasta sauce on the bottom of a large, deep baking tray.": "在一个大而深的烤盘底部铺一层薄薄的意大利面酱。",
+    "Spread the sauce on the pizza.": "将酱料铺在披萨上。",
+    "Sprinkle flour onto a chopping board, place the dough onto it and divide in half.": "在砧板上撒上面粉，将面团放在上面并分成两半。",
+    "Sprinkle the sweet paprika over the mixture and stir well, being careful not to burn it to avoid bitterness.": "将甜红椒粉撒在混合物上并充分搅拌，小心不要烧焦，以免产生苦味。",
+    "Sprinkle with flour and stir. Gradually whisk in milk then Worcestershire, salt and pepper. Stirring occasionally, bring to a boil.": "撒入面粉并搅拌。逐渐搅入牛奶，然后加入伍斯特酱、盐和胡椒。偶尔搅拌，将其煮沸。",
+    "Start adding flour to the wet mixture and at this time also add the baking powder, vanilla, lemon/orange zest, salt and orange juice.": "开始将面粉加入湿混合物中，同时加入泡打粉、香草、柠檬皮屑或橙皮屑、盐和橙汁。",
+    "Start cooking noodles.": "开始煮面条。",
+    "Start cooking the pasta until al dente.": "开始煮意大利面，煮至八分熟。",
+    "Start cooking the pasta.": "开始煮意大利面。",
+    "Start heating an oven at 200 C (no need to preheat, it will be a good temperature once you are done braiding)": "开始将烤箱加热至二百度（无需预热，编好辫子时温度就会合适）。",
+    "Start heating up water for the pasta.": "开始烧水煮意大利面。",
+    "Start rice. While water comes to a boil, core and cut pepper into 1/2 inch pieces. Roughly chop cilantro. Finely chop the chili pepper - remove seeds for less heat.": "开始煮米饭。等待水烧开时，将甜椒去芯并切成二分之一英寸的小块。粗略切碎香菜。将辣椒切碎；想要辣味较淡就去掉籽。",
+    "Stick bread squares on fondue fork one by one and stir them in the fondue.": "将面包方块逐个插在芝士火锅叉上，并在芝士火锅中搅拌。",
+    "Stir chopped parsley into the cooked mixture and set aside to cool.": "将切碎的欧芹拌入煮好的混合物中，放在一旁冷却。",
+    "Stir in 1/3 cup water and the olive oil.": "拌入三分之一杯水和橄榄油。",
+    "Stir in Creme Fraiche.": "拌入法式酸奶油。",
+    "Stir in broth, then stir in half and half.": "拌入高汤，然后拌入半奶油半牛奶。",
+    "Stir in chunks of Boursin, then chicken, peas, and parsley, stirring until chicken is hot and Boursin is melted. Serve sprinkled with basil and Parmesan.": "拌入块状波辛奶酪，然后加入鸡肉、豌豆和欧芹，搅拌至鸡肉热透且波辛奶酪融化。上桌时撒上罗勒和帕玛森奶酪。",
+    "Stir in cream, milk, soy sauce and Dijon mustard. Let it simmer for at least five minutes.": "拌入奶油、牛奶、酱油和第戎芥末。让其至少小火煨煮五分钟。",
+    "Stir in salmon, chives, garlic, and basil. Cool.": "拌入鲑鱼、细香葱、大蒜和罗勒。放凉。",
+    "Stir in the garlic, tomatoes, chorizo and bay leaf; cook about 4 minutes.": "拌入大蒜、番茄、西班牙辣香肠和月桂叶；煮约四分钟。",
+    "Stir in the grated tomato and cook until it reduces and the oil separates, indicating it is ready.": "拌入擦碎的番茄，煮至汁液收浓且油水分离，这表示已经做好。",
+    "Stir in the gravy granules until you get the thickness you want and Serve.": "拌入肉汁颗粒，直到达到所需的浓稠度，然后上桌。",
+    "Stir in the raw shrimp, parsley, and green onions - place back into oven for another 10 minutes (or until the shrimp is cooked through).": "拌入生虾、欧芹和葱；放回烤箱再烤十分钟（或直到虾完全熟透）。",
+    "Stir the pesto into the drained quinoa.": "将青酱拌入沥干的藜麦中。",
+    "Stir the sweet paprika into the remaining oil, mixing quickly to avoid burning. Add the crushed tomatoes and cook until the oil separates from the sauce.": "将甜红椒粉拌入剩余的油中，快速搅拌以免烧焦。加入压碎的番茄，煮至油与酱汁分离。",
+    "Stir together flour, baking powder and salt until aerated and no longer clumpy.": "将面粉、泡打粉和盐搅拌均匀，直到混合物变得松散且不再结块。",
+    "Stir well. Cook for another hour and a half, with the pot partially covered, until the pork is cooked and tender.": "充分搅拌。盖上部分锅盖，再煮一个半小时，直到猪肉熟透且软嫩。",
+    "Strain and serve your pasta and cover with the sauce. Enjoy!": "将意大利面沥干后装盘，淋上酱汁。请享用！",
+    "Strain the stock into another pan, then reheat.": "将高汤过滤到另一口锅中，然后重新加热。",
+    "Sweat the onion and garlic, then deglaze the pan with the red wine.": "将洋葱和大蒜炒至变软出香，然后用红葡萄酒为锅底脱釉。",
+    "Sweat the onions in a covered Dutch oven over med-low heat, salt them, with 1 whole stick of butter and some olive oil for about 2 hours stirring occasionally but increasing in frequency as the heat gets raised over time.": "在盖好盖子的铸铁焖锅中用中低火将洋葱焖炒变软，加入盐、一整条黄油和一些橄榄油，持续约两个小时，偶尔搅拌；随着时间推移逐渐调高火力后，要增加搅拌频率。",
+    "Take it to the oven.": "送入烤箱。",
+    "Take off heat and serve over rice.": "离火，浇在米饭上享用。",
+    "Take the dish out of the fridge, flip the porkchops, then recover the dish and chill for a further 1h 30mins.": "将这道菜从冰箱中取出，翻面猪排，然后重新盖好，继续冷藏一小时三十分钟。",
+    "Take the meat out of the pan and set aside.": "将肉从锅中取出，放在一旁备用。",
+    "Take the outer scrapings of a lemon with a gratter and squeeze the juice of all the lemons.": "用刨皮器刨下柠檬外层的皮，并挤出所有柠檬的汁。",
+    "Take the porkchops out the pan, then rest for a couple of minutes before slicing and serving.": "将猪排从锅中取出，静置几分钟后切片并享用。",
+    "Take your two eggs and crack them into a bowl together.": "取两个鸡蛋，一起打入碗中。",
+    "Taste for seasoning and heat to desired temperature.": "尝味并调整调味，加热至所需温度。",
+    "Taste the broth for seasoning, particularly salt.": "尝一下汤的味道并调整调味，尤其注意盐味。",
+    "The dish is ready": "菜做好了",
+    "Then cut the aubergine widthways into 1cm thick slices. Place into a bowl with 75ml of olive oil, a good pinch of salt and black pepper. Coat the aubergines, then spread them onto two or three baking paper-lined trays. Roast for 30-35 minutes until dark brown.": "然后将茄子横向切成一厘米厚的片。放入碗中，加入七十五毫升橄榄油、一大撮盐和黑胡椒。拌匀使茄子裹上调料，然后铺在两到三个铺有烘焙纸的烤盘上。烤三十至三十五分钟，直到颜色变成深褐色。",
+    "Then, bake it at a pre-heated 180C (356F) oven for 40 minutes.": "然后放入预热至一百八十摄氏度的烤箱中烘烤四十分钟。",
+    "Thinly slice chicken. Divide bulghur salad between plates, then top with chicken. Sprinkle with feta and drizzle remaining dressing over top.": "将鸡肉切成薄片。把碾碎小麦沙拉分装到盘中，然后铺上鸡肉。撒上菲达奶酪，再将剩余的调味汁淋在上面。",
+    "Thinly slice the fresh cucumber and mix with chopped dill and parsley. You can also add chopped radishes if you like.": "将新鲜黄瓜切成薄片，与切碎的莳萝和欧芹拌匀。喜欢的话，也可以加入切碎的小萝卜。",
+    "Thoroughly whisk the eggs in a large bowl, then mix in the cheese. Stir in the chicken, potato, and parsley mixture, along with the remaining spice mixture. Stir until well-combined, then pour into the oiled baking dish.": "在大碗中充分打散鸡蛋，然后拌入奶酪。加入鸡肉、土豆和欧芹的混合物，以及剩余的香料混合物，搅拌均匀后倒入抹了油的烤盘中。",
+    "Tip batter into a jug so that you may pour into the cupcake pan slots evenly and carefully.": "将面糊倒入量壶中，以便均匀且小心地倒入玛芬蛋糕烤盘的各个槽中。",
+    "To a large pan, add 1 tbsp butter. Add the batter (about 3 tbsp per pancake) and cook for 2 min per side on medium-high heat.": "在大锅中加入一汤匙黄油。倒入面糊（每张煎饼约三汤匙），用中高火每面煎两分钟。",
+    "To a saucepan, add two cups of water, sliced onions, and miso paste. Whisk the solution until the miso paste is fully dissolved.": "在炖锅中加入两杯水、洋葱片和味噌酱。搅拌溶液，直到味噌酱完全溶解。",
+    "To assemble the dish we will laminate the potatoes by placing them at the bottom of the plate, on top and we will put the octopus slices seasoning it with salt, the sweet and spicy red pepper and a good squirt of olive oil.": "摆盘时，将土豆片层叠铺在盘底和上方，然后放上章鱼片，并用盐、甜辣红椒和一大股橄榄油调味。",
+    "To serve, cut the pancake into squares. Top with maple syrup and serve immediately.": "食用时，将煎饼切成方块。淋上枫糖浆，立即享用。",
+    "Toast Muffins: Halve the muffins and toast them. Optionally butter both halves. You could substitute the muffins with any kind of spongey bread.": "烘烤松饼：将松饼对半切开并烤脆。可选择在两半上都涂黄油。也可以用任何松软的面包代替松饼。",
+    "Top Rösti with eggs and serve with the peas or spinach.": "在土豆饼上放鸡蛋，与豌豆或菠菜一起享用。",
+    "Top everything with milk and let the potatoes cook for about 10 minutes.": "将牛奶倒在所有食材上，让土豆煮约十分钟。",
+    "Top with last 1/4 cup of salsa.": "在上面放上最后四分之一杯莎莎酱。",
+    "Top with powdered sugar if desired.": "需要的话，在上面撒糖粉。",
+    "Toss chicken with 1/2 of the spice mix. Add this to the pan and brown.": "将鸡肉与一半的香料混合物拌匀。把鸡肉放入锅中煎至上色。",
+    "Toss the tomatoes and zucchini in the leftover marinade bowl, then cook in the same pan over medium heat, 3-4 minutes, until the zucchini is tender and the tomatoes burst.": "将番茄和西葫芦放入剩余腌料的碗中拌匀，然后放入同一个锅中，用中火烹煮三至四分钟，直到西葫芦变软、番茄爆裂。",
+    "Transfer to the oven, and cook until the inside registers 60°C/140F on an instant read thermometer. This should be about 20 minutes for large meatballs (16 per batch), maybe 10 for small (48 per batch)": "转入烤箱，烹煮至即时读数温度计显示内部温度达到六十摄氏度。大肉丸（每批十六个）应需约二十分钟，小肉丸（每批四十八个）可能需约十分钟。",
+    "Turn down the main mix again slightly and add the 1/3 Mug of Whole milk to the mix.": "再次将主混合物的火力稍微调低，并向其中加入三分之一杯全脂牛奶。",
+    "Turn off oven and leave to cool in oven.": "关掉烤箱，留在烤箱中冷却。",
+    "Turn off the heat and add a couple tablespoons of cold butter and grated cheese, and stir well to emulsify. Check for final seasoning and serve.": "关火，加入几汤匙冷黄油和磨碎的奶酪，充分搅拌使其乳化。检查最终调味后即可享用。",
+    "Turn off the stove.": "关火。",
+    "Unite both mixes and knead it until an homogenous dough forms. Put it in a properly floured and greased baking tray that you would use for baking bread, or a tall, round tray for cake.": "将两种混合物合在一起揉捏，直到形成均匀的面团。把面团放入撒好面粉并抹好油的面包烤盘中，或放入高边圆形蛋糕烤盘中。",
+    "Use a blowtorch to flambé the sugar. Alternatively the grill of your oven may work too.": "用喷枪将糖炙烧成焦糖。或者也可以使用烤箱的上火烧烤功能。",
+    "Use a peeler to shave off alternating strips on your aubergines, so they looked striped, like zebras.": "用削皮器在茄子上交替削去条状表皮，使其看起来像斑马一样有条纹。",
+    "Use a spoon to remove the eggs from the pot and crack them all around. Do not remove the eggshell!": "用勺子将鸡蛋从锅中取出，把蛋壳四周敲裂。不要剥去蛋壳！",
+    "Use about 1/2 cup batter on griddle and tilt until spread evenly over griddle surface.": "在烙盘上倒入约半杯面糊，倾斜烙盘，直到面糊均匀铺满表面。",
+    "Use something to scoop the fish cake mix into small balls. Flatten into small patties 2\" across, and about ½\" thick.": "用工具将鱼饼混合物舀成小球。压扁成直径两英寸、厚约二分之一英寸的小圆饼。",
+    "Use your tongs to toss the onions until they are golden brown": "用夹子翻拌洋葱，直到洋葱变成金褐色。",
+    "Using a sharp knife, insert blade into pork, cutting small holes and insert garlic slivers as far in as you can.": "用锋利的刀插入猪肉，划出小孔，并将蒜片尽可能深地塞入其中。",
+    "Using heavy oven mitts, remove pan from oven and pour batter into hot pan containing melted butter.": "戴上厚实的烤箱手套，将烤盘从烤箱中取出，把面糊倒入盛有融化黄油的热锅中。",
+    "Wait 2-3 more minutes and then you can test the sauce if you want. If you feel there is some missing, add more mixed spice or herbs such as parsley to it.": "再等待2-3分钟，然后如果愿意，可以尝一下酱汁。如果觉得味道有所欠缺，就再加入一些混合香料或欧芹等香草。",
+    "Wait 5-10 minutes for infusion.": "等待5-10分钟以便浸泡入味。",
+    "Wait a couple minutes and then add the broccoli and tomato slices to the mix. Wait 2-3 more minutes and then get your rinsed feta and melt it in the pan (chop to speed up).": "等待几分钟，然后将西兰花和番茄片加入混合物中。再等待2-3分钟，然后将冲洗好的菲达奶酪放入锅中融化（切碎可以加快融化速度）。",
+    "Wait for the bread to cool before cutting.": "等待面包冷却后再切。",
+    "Warm your tortilla and place small layer of yogurt, cheese, and filling on the bottom half of the tortilla": "将玉米饼加热，在玉米饼下半部分铺一小层酸奶、奶酪和馅料。",
+    "Wash 2-3 beets and cook in 2-3 litres of water (do not drain), peel. Grate on a medium or coarse grater. Squeeze a little lemon juice into the liquid in which the beets have been cooked, mix, then add salt, sugar and pepper to taste. Cool in the fridge. Instead of boiled beets, you can grate pickled beets.": "将2-3个甜菜洗净，在2-3升水中煮熟（不要倒掉煮甜菜的水），然后去皮。用中号或粗孔擦丝器擦碎。将少许柠檬汁挤入煮甜菜的汤汁中，搅拌，然后按口味加入盐、糖和胡椒。放入冰箱冷却。也可以用腌甜菜代替煮甜菜，将腌甜菜擦碎。",
+    "Wash and chop the bunch of parsley": "将一把欧芹洗净并切碎。",
+    "Wash capers from salt, then cut them": "将盐腌刺山柑洗去盐分，然后切碎。",
+    "Wash the outside of the fruit with water and cut it in 8 medium sized pieces. You don't have to core or deseed the fruit; everything can go in the pot.": "用水洗净水果外皮，然后将其切成8块中等大小的块。不必去核或去籽；所有部分都可以放入锅中。",
+    "Wash the veal and gently dry it with kitchen roll.": "将小牛肉洗净，用厨房纸巾轻轻擦干。",
+    "Wash, clean, and dice all vegetables.": "将所有蔬菜洗净、处理干净并切丁。",
+    "We will remove the octopus from the water and let it cool, and once it is cold, we will cut it in slices with scissors.": "将章鱼从水中捞出并放凉，冷却后用剪刀将其剪成片。",
+    "When boiling add mushroom, and crack the eggs directly into the pot (be sure not to stir after this, otherwise they will break). Wait 30 seconds to 1 minute.": "沸腾时加入蘑菇，并将鸡蛋直接打入锅中（之后务必不要搅拌，否则鸡蛋会散开）。等待30秒至1分钟。",
+    "When bulghur is done, fluff with a fork. Add olives, spinach, tomatoes, and half the dressing to the pot. Season with salt and pepper, then stir to combine.": "碾碎小麦煮好后，用叉子将其拨松。将橄榄、菠菜、番茄和一半调味汁加入锅中。用盐和胡椒调味，然后搅拌均匀。",
+    "When edges of pancake start to firm-up use spatula and free up the outside inch or two to achieve a clean removal for flipping later.": "当煎饼边缘开始变硬时，用锅铲将外侧约一至两英寸的部分铲松，以便之后翻面时能完整取出。",
+    "When potatoes and carrots reach desired softness, add optional ingredients from the list.": "当土豆和胡萝卜达到所需的软度后，加入清单中的可选食材。",
+    "When the Rösti crispness is to your liking, remove from pan and fry two eggs. A runny yolk adds quite a bit to the potatoes.": "当瑞士土豆饼的酥脆程度达到你喜欢的程度时，将其从锅中取出并煎两个鸡蛋。流心蛋黄能为土豆增添许多风味。",
+    "When the butter is melted, add onions and cook until softened.": "黄油融化后，加入洋葱，烹煮至变软。",
+    "When the feta has nearly finished melting, add in the stock to the mix. Turn the pan temperature down slightly and then let it bubble for 5 mins (add a timer). Make sure to add the cover to the pan to keep in the flavor.": "当菲达奶酪几乎完全融化时，将高汤加入混合物中。稍微调低锅的温度，然后让其冒泡煮5分钟（设定计时器）。务必盖上锅盖，以保留香味。",
+    "When the fruit is done cooking for 3 hours, grab your sieve or cheese cloth, and place it over a bowl, run your fruit through it until you have extracted all the clear liquid. You can discard the pulp.": "水果煮足3小时后，取一个筛子或纱布，架在碗上，将水果倒入其中过滤，直到榨出所有澄清液体。果渣可以丢弃。",
+    "When the onions are golden brown turn off the hotplate": "洋葱变成金棕色后，关闭炉盘。",
+    "When the onions are soft and mostly shrunken down, and mostly covered by the butter, oil, and onion juice, strain and collect the juice in a bowl. Brush the onion juice over each side of slices of baguette bread.": "当洋葱变软并大部分收缩，且大部分被黄油、油和洋葱汁覆盖时，将其过滤，把汁液收集在碗中。将洋葱汁刷在每片法棍面包的两面。",
+    "When the onions brown, cover the pot with boiling water, and let it simmer for two hours. If it dries, add more water.": "洋葱变棕后，加入沸水至没过洋葱，盖上锅盖，用小火炖煮两小时。如果水分煮干，就再加些水。",
+    "When the onions have become sufficiently cooked, add potatoes.": "洋葱煮至足够熟时，加入土豆。",
+    "When the pasta is ready (ideally at the same time as the sauce or slightly later), strain it and add it to the sauce, which should be off the heat. If the sauce looks a bit too thick, add some of the pasta water. Mix well.": "意大利面煮好后（最好与酱汁同时煮好或稍晚一点），将其沥干并加入已离火的酱汁中。如果酱汁看起来有些太稠，就加入一些煮面水。充分混合。",
+    "When the peppers are finished, remove the aluminum, fill the peppers with the mix and cook in the oven for another 45 minutes.": "甜椒烤好后，去掉铝箔，将混合物填入甜椒中，再放入烤箱烹调45分钟。",
+    "When the sauce is almost done cooking prepare your béchamel or ricotta filling.": "酱汁即将煮好时，准备白酱或乳清奶酪馅料。",
+    "When the sauce is almost ready, add most of your chopped parsley and stir it around. Save some to top the dish later.": "酱汁即将完成时，加入大部分切碎的欧芹并搅拌。留一些稍后撒在菜肴顶部。",
+    "When the sauce is ready, remove the garlic cloves": "酱汁做好后，取出蒜瓣。",
+    "When the sausages are cooked, butter the bread, then the onions, and add a sausage (optionally split)": "香肠煮熟后，在面包上涂黄油，然后放上洋葱，再加入一根香肠（可选择切开）。",
+    "When the vegetables are tender, remove the bacon and smoked sausage, slice thinly, and set aside.": "蔬菜变软后，取出培根和熏香肠，切成薄片，放在一旁备用。",
+    "When the water starts boiling, put a handful of salt into it and then your pasta of choice. Ideally leave the pasta slightly undercooked, because it will go in the hot sauce and finish cooking there.": "水开始沸腾时，加入一把盐，然后放入你选择的意大利面。最好让意大利面略微未熟，因为它会放入热酱汁中并在那里完成烹调。",
+    "When you are happy with the viscosity, pour the syrup into your sterilized jars and immediately seal them.": "当你对浓稠度满意时，将糖浆倒入消毒过的罐子中，并立即密封。",
+    "When you're satisfied with the browning, flip the Rösti and set the heat to medium-low. A plate can be useful here, put it on top of the Rösti in the pan and flip. Then gently put the whole cake back in the pan.": "当你对焦黄色泽满意时，将瑞士土豆饼翻面，并将火力调至中小火。此时可以使用盘子：将盘子扣在锅中的瑞士土豆饼上，然后翻转锅子。接着将整块土豆饼轻轻放回锅中。",
+    "When your squash is soft take a potato masher and mash about half of your squash leaving the rest of it as cubes.": "南瓜变软后，用土豆捣泥器将约一半南瓜捣碎，其余部分保持块状。",
+    "While almonds toast, pat chicken dry with paper towel. Sprinkle with Turkish Spice blend and the remaining garlic salt. Season with pepper. With the pan used in the last step, increase heat to medium-high. Add a tablespoon of oil and the chicken. Pan-fry until golden brown (1-2 min per side). Transfer chicken to another baking sheet. Roast on the top rack of the oven until chicken is cooked through (10-12 mins).": "烘烤杏仁时，用纸巾将鸡肉拍干。撒上土耳其混合香料和剩余的蒜盐。用胡椒调味。将上一步使用的锅调至中高火。加入一汤匙油和鸡肉。煎至金棕色（每面1-2分钟）。将鸡肉转移到另一张烤盘上。放在烤箱上层烤架上烘烤，直到鸡肉完全熟透（10-12分钟）。",
+    "While bulghur rehydrates, pat chicken dry and season with Za'atar spice blend, salt, and pepper. Heat a large non-stick pan over medium-high heat. Add 1/2 tsp oil, then the chicken. Sear until golden-brown. Transfer chicken to a sheet and bake on the middle rack in the oven until chicken is cooked through (10-12 mins)": "碾碎小麦吸水回软时，将鸡肉拍干，并用扎阿塔香料混合物、盐和胡椒调味。用中高火加热一个大型不粘锅。加入1/2茶匙油，然后放入鸡肉。煎至金棕色。将鸡肉转移到烤盘上，放在烤箱中层烤架上烘烤，直到鸡肉完全熟透（10-12分钟）。",
+    "While chicken roasts, zest and juice half the lemon. Cut remaining lemon into wedges. Roughly chop parsley. Add yogurt, half the parsley, sugar, lemon zest and juice to a small bowl. Season with salt and pepper, and whisk to combine.": "烤鸡肉时，将半个柠檬擦取皮屑并挤汁。将剩下的柠檬切成瓣。将欧芹粗略切碎。把酸奶、一半欧芹、糖、柠檬皮屑和柠檬汁加入一个小碗中。用盐和胡椒调味，并搅打均匀。",
+    "While everything is boiling dice scamorza cheese, prepare a pan.": "所有食材沸腾时，将斯卡莫扎奶酪切丁，并准备一个锅。",
+    "While fish cakes chill, mix together all the ingredients for the yogurt sauce.": "在鱼饼冷藏时，把酸奶酱的所有配料混合在一起。",
+    "While oven is heating up, mix dry ingredients in a large mixing bowl: flour, sugar, and salt.": "在烤箱预热时，在一个大搅拌碗中混合干性配料：面粉、糖和盐。",
+    "While pasta is cooking, melt butter in a medium skillet and over medium heat.": "在意面煮制时，用中火在一个中号煎锅中融化黄油。",
+    "While potatoes are cooking, place a large skillet over medium/high heat and add 2 Tbsp oil.": "在土豆煮制时，将一个大煎锅置于中高火上，加入两汤匙油。",
+    "While rice cooks, heat a large non-stick pan over medium heat. When hot, add almonds to the dry pan. Toast, stirring occasionally until golden brown (2-3 mins). When almonds are done, transfer to a plate and set aside.": "在米饭煮制时，用中火加热一个大的不粘锅。锅热后，将杏仁加入干锅中。烘烤，偶尔搅拌，直到呈金黄色（两到三分钟）。杏仁做好后，转移到盘中并放在一旁。",
+    "While rice cooks, heat a large non-stick pan over medium-high heat. Once hot, add a tablespoon of oil, then the beef and garlic puree. Cook, breaking up beef into smaller pieces, until no pink remains (4-5 mins).": "在米饭煮制时，用中高火加热一个大的不粘锅。锅热后，加入一汤匙油，然后加入牛肉和蒜泥。烹煮，同时把牛肉打散成更小块，直到没有粉红色残留（四到五分钟）。",
+    "While sweet potatoes roast, heat a medium pot over medium-high heat. When hot, add a tablespoon of oil and remaining onions. Cook, stirring often until fragrant (1 min). Add chicken broth and rice, cover, and bring to a boil over high heat. Once boiling, reduce heat to low and leave covered until rice is tender and liquid is absorbed (12-14 mins). Remove pot from heat, still covered.": "在红薯烘烤时，用中高火加热一个中号锅。锅热后，加入一汤匙油和剩余洋葱。烹煮并经常搅拌，直到出香味（一分钟）。加入鸡汤和米，盖上盖子，用大火煮沸。一旦沸腾，调至小火，保持加盖，直到米饭变软且液体被吸收（十二到十四分钟）。将锅从火上移开，仍保持加盖。",
+    "While the Rösti is cooking dice the other onion and the carrots. Steam everything in a pan with a bit of water. Use a lid to get the temperature up.": "在土豆饼烹制时，将另一个洋葱和胡萝卜切丁。把所有食材放入锅中，加少许水蒸。盖上盖子以升高温度。",
+    "While the chicken is the oven prepare mushed potatoes. First you boil them until they are soft (keep the skin on). Once they are soft, peel them. Then mush them with a fork and add milk or creme fraiche.": "在鸡肉在烤箱里时，准备土豆泥。先把土豆带皮煮到变软。土豆变软后，剥皮。然后用叉子把它们捣成泥，并加入牛奶或法式酸奶油。",
+    "While the milk is cooling, beat the eggs and heat up half a pan of olive oil.": "在牛奶冷却时，打散鸡蛋，并加热半锅橄榄油。",
+    "While the miso boils, peel the summer squash. Cut squash into 1/4 in half moons.": "在味噌煮沸时，给西葫芦削皮。将西葫芦切成四分之一英寸厚的半月片。",
+    "Whilst the aubergines are cooking, put two tablespoons of olive oil into a frying pan or pot on a medium-high heat. Add garlic and chilies and fry for 1 minute (don't burn them!). Add tinned tomatoes, oregano, sugar and a pinch of salt and pepper to the pot. Reduce heat to medium low and cook until the sauce has thickened.": "在茄子烹制时，将两汤匙橄榄油倒入煎锅或锅中，用中高火加热。加入大蒜和辣椒，煎一分钟（不要煎糊！）。向锅中加入罐装番茄、牛至、糖以及一撮盐和胡椒。调至中小火，煮至酱汁变浓稠。",
+    "Whip cream in a big bowl.": "在一个大碗中打发奶油。",
+    "Whisk an egg and brush onto each plait, sprinkle with seeds.": "打散一个鸡蛋，刷在每个辫状面团上，撒上籽类。",
+    "Whisk eggs with milk and cream, season with pepper and pour in the tart shell.": "将鸡蛋与牛奶和奶油搅打混合，用胡椒调味，然后倒入挞壳中。",
+    "Whisk eggs, add to bowl.": "搅打鸡蛋，加入碗中。",
+    "Whisk the egg white until foamy.": "搅打蛋清，直到起泡。",
+    "Whisk the olive oil, lemon juice, Italian seasoning, garlic powder, and red pepper flakes in a large bowl with salt and pepper to taste. Add the chicken and toss to coat.": "在一个大碗中，将橄榄油、柠檬汁、意式调味料、蒜粉和红辣椒碎搅拌混合，并加盐和胡椒调至合口味。加入鸡肉，翻拌使其裹匀。",
+    "Whisk together: honey, oil, 2 eggs, and salt. Add to bowl.": "搅拌混合：蜂蜜、油、两个鸡蛋和盐。加入碗中。",
+    "With a fork, test to see that the chicken is tender. Add salt and pepper to taste afterwards.": "用叉子测试鸡肉是否软嫩。之后按口味加盐和胡椒。",
+    "With a nicely-oiled pan on high heat, sear the fillet on all sides, including the ends. For the standard medium-rare beef wellington, do not cook the fillet, just sear it, tough if you want something more cooked than medium-rare, it's wise to give it more heat here. Put it aside on a plate.": "将充分抹油的锅用大火加热，把菲力各面煎封，包括两端。对于标准三分熟的惠灵顿牛肉，不要把菲力煎熟，只需煎封；不过如果你想要比三分熟更熟一些的程度，在这里多加热会比较明智。把它放在盘子上备用。",
+    "Work butter and part of the sugar together, then the remainder of the sugar and the eggs should be mixed in. Use enough flour to make very stiff.": "将黄油和一部分糖揉合在一起，然后把剩余的糖和鸡蛋混入。加入足够的面粉，使其非常硬。",
+    "Work in enough flour to make a soft dough.": "揉入足够的面粉，做成柔软的面团。",
+    "Work in the butter with your fingertips and add milk. Form into 5-6 balls.": "用指尖把黄油揉入，并加入牛奶。做成五到六个球。",
+    "Wrap by folding bottom over filling, folding sides in, and then rolling.": "包的时候，先将底部折过馅料，再把两侧向内折，然后卷起。",
+    "You can serve the dish with that oil (provided it is not burnt) or keep it for cooking other stuff": "你可以将这道菜配那份油一起上桌（前提是它没有烧焦），或者留着用来烹调其他东西。",
+    "add sauteed dried mint to the soup and stir well": "将炒过的干薄荷加入汤中，并充分搅拌。",
+    "add some salt and rice": "加入一些盐和米。",
+    "add water from the soup and mix by warming": "加入汤里的水，并边加热边混合。",
+    "cut down the heat, wait for 15 minutes": "调小火，等待十五分钟。",
+    "for the sauce, simply melt the butter in a separate small pan and stir in the dried mint": "做酱汁时，只需在另一个小锅中融化黄油，并拌入干薄荷。",
+    "mix yogurt, egg and flour and salt in a different bowl": "在另一个碗中混合酸奶、鸡蛋、面粉和盐。",
+    "put water in the pot and wait for water to boil": "在锅中加水，等水煮沸。",
+    "serve warm": "趁热上桌。",
+    "turn off the fire and let it rest for 20 minutes more with the same water. Meanwhile we will have boiled the potatoes with skin for about 25 minutes depending on the size.": "关火，让它在原水中再静置二十分钟。与此同时，根据土豆大小，我们会把带皮土豆煮约二十五分钟。",
+    "wait for 15 minutes": "等待十五分钟。",
+    "wash the rice": "淘米。",
+    "when the rice is soft, add the yogurt mixture to the soup and mix quickly": "当米变软时，将酸奶混合物加入汤中，并快速搅拌。"
+  }
+}

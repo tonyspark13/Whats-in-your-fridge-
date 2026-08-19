@@ -1,0 +1,301 @@
+{
+  "duplicates": {
+    "duplicate_names": [],
+    "duplicate_aliases": [],
+    "name_alias_collisions": [
+      {
+        "value": "肉末粉丝",
+        "recipes": [
+          "肉末粉丝",
+          "蚂蚁上树"
+        ]
+      }
+    ]
+  },
+  "template_detection": {
+    "total_actions": 595,
+    "unique_actions": 29,
+    "repeated_action_instances": 589,
+    "repeated_ratio": 0.9899,
+    "high_frequency_actions": [
+      {
+        "action": "处理主料并完成切配、腌制或预处理",
+        "count": 129,
+        "ratio": 0.2168
+      },
+      {
+        "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+        "count": 129,
+        "ratio": 0.2168
+      },
+      {
+        "action": "加入调味料调整风味，完成收汁或出锅",
+        "count": 129,
+        "ratio": 0.2168
+      },
+      {
+        "action": "主料切配并完成预处理",
+        "count": 33,
+        "ratio": 0.0555
+      },
+      {
+        "action": "锅中爆香葱姜并煸炒主料",
+        "count": 33,
+        "ratio": 0.0555
+      },
+      {
+        "action": "加入调味料和适量水炖煮收汁",
+        "count": 33,
+        "ratio": 0.0555
+      },
+      {
+        "action": "处理主料并完成基础调味",
+        "count": 14,
+        "ratio": 0.0235
+      },
+      {
+        "action": "水开后入锅蒸至熟透",
+        "count": 14,
+        "ratio": 0.0235
+      },
+      {
+        "action": "出锅后淋汁或撒葱花",
+        "count": 14,
+        "ratio": 0.0235
+      },
+      {
+        "action": "准备隔夜米饭并切配配料",
+        "count": 6,
+        "ratio": 0.0101
+      },
+      {
+        "action": "先炒香鸡蛋和配料",
+        "count": 6,
+        "ratio": 0.0101
+      },
+      {
+        "action": "加入米饭快速翻炒并调味",
+        "count": 6,
+        "ratio": 0.0101
+      },
+      {
+        "action": "主料切配、腌制并挂浆",
+        "count": 5,
+        "ratio": 0.0084
+      },
+      {
+        "action": "油温合适时炸至定型酥脆",
+        "count": 5,
+        "ratio": 0.0084
+      },
+      {
+        "action": "另起锅调汁并快速翻匀",
+        "count": 5,
+        "ratio": 0.0084
+      },
+      {
+        "action": "清洗并切配主要食材",
+        "count": 5,
+        "ratio": 0.0084
+      },
+      {
+        "action": "加入调味料拌匀，静置入味",
+        "count": 5,
+        "ratio": 0.0084
+      },
+      {
+        "action": "主料处理并擦干或腌制",
+        "count": 4,
+        "ratio": 0.0067
+      },
+      {
+        "action": "平底锅两面煎至金黄熟透",
+        "count": 4,
+        "ratio": 0.0067
+      },
+      {
+        "action": "补充调味后装盘",
+        "count": 4,
+        "ratio": 0.0067
+      }
+    ]
+  },
+  "ingredient_quality": {
+    "top_20_canonical_ingredients": [
+      {
+        "canonical": "盐",
+        "count": 200
+      },
+      {
+        "canonical": "食用油",
+        "count": 166
+      },
+      {
+        "canonical": "葱",
+        "count": 158
+      },
+      {
+        "canonical": "生抽",
+        "count": 157
+      },
+      {
+        "canonical": "姜",
+        "count": 147
+      },
+      {
+        "canonical": "料酒",
+        "count": 115
+      },
+      {
+        "canonical": "蒜",
+        "count": 49
+      },
+      {
+        "canonical": "糖",
+        "count": 29
+      },
+      {
+        "canonical": "猪肉",
+        "count": 28
+      },
+      {
+        "canonical": "鸡蛋",
+        "count": 26
+      },
+      {
+        "canonical": "干辣椒",
+        "count": 20
+      },
+      {
+        "canonical": "豆腐",
+        "count": 17
+      },
+      {
+        "canonical": "香醋",
+        "count": 16
+      },
+      {
+        "canonical": "老抽",
+        "count": 13
+      },
+      {
+        "canonical": "鸡肉",
+        "count": 12
+      },
+      {
+        "canonical": "猪排骨",
+        "count": 11
+      },
+      {
+        "canonical": "青椒",
+        "count": 10
+      },
+      {
+        "canonical": "土豆",
+        "count": 10
+      },
+      {
+        "canonical": "牛肉",
+        "count": 10
+      },
+      {
+        "canonical": "香油",
+        "count": 8
+      }
+    ]
+  },
+  "category_quality": {
+    "cuisine_distribution": [
+      {
+        "cuisine": "家常菜",
+        "count": 200
+      },
+      {
+        "cuisine": "川菜",
+        "count": 15
+      },
+      {
+        "cuisine": "粤菜",
+        "count": 13
+      },
+      {
+        "cuisine": "湘菜",
+        "count": 4
+      },
+      {
+        "cuisine": "江浙菜",
+        "count": 4
+      },
+      {
+        "cuisine": "东北菜",
+        "count": 4
+      },
+      {
+        "cuisine": "鲁菜",
+        "count": 2
+      }
+    ],
+    "category_distribution": [
+      {
+        "category": "荤菜",
+        "count": 147
+      },
+      {
+        "category": "家常菜",
+        "count": 78
+      },
+      {
+        "category": "炒菜",
+        "count": 39
+      },
+      {
+        "category": "素菜",
+        "count": 35
+      },
+      {
+        "category": "汤羹",
+        "count": 25
+      },
+      {
+        "category": "蛋类",
+        "count": 21
+      },
+      {
+        "category": "烧菜",
+        "count": 21
+      },
+      {
+        "category": "蒸菜",
+        "count": 13
+      },
+      {
+        "category": "炖菜",
+        "count": 8
+      },
+      {
+        "category": "主食",
+        "count": 6
+      },
+      {
+        "category": "凉菜",
+        "count": 5
+      },
+      {
+        "category": "焖菜",
+        "count": 4
+      },
+      {
+        "category": "煎菜",
+        "count": 4
+      },
+      {
+        "category": "白灼",
+        "count": 2
+      },
+      {
+        "category": "卤味",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "phase": "Phase 10 Batch response compatibility hardening",
+  "timestamp": "2026-08-18T11:41:45.100231+00:00",
+  "scope": {
+    "api_changed": false,
+    "architecture_refactored": false,
+    "ontology_optimized": false
+  },
+  "changes": [
+    {
+      "file": "backend/app/services/llm_client.py",
+      "purpose": "Centralized normalize_recipe_response() for recipes/skeletons/enrichments/dishs/dishes/items/data and substitutable string-to-list compatibility."
+    },
+    {
+      "file": "backend/app/services/llm_client.py",
+      "purpose": "Added CARDINALITY_MISMATCH validation after skeleton/enrichment stages and missing-only enrichment recovery."
+    },
+    {
+      "file": "backend/app/services/llm_client.py",
+      "purpose": "Added batch_stage/timeout_stage metrics for LLM stage timeout failures."
+    },
+    {
+      "file": "backend/scripts/batch_import_recipes.py",
+      "purpose": "Propagates error_type, expected/received, batch_stage, timeout_stage into failure records and import metrics."
+    },
+    {
+      "file": "backend/tests/test_llm_client.py",
+      "purpose": "Added regression coverage for items/data responses, cardinality mismatch, partial enrichment recovery, and stage timeout metrics."
+    }
+  ],
+  "tests": {
+    "command": "python3 -m unittest discover backend/tests",
+    "result": "passed",
+    "test_count": 28,
+    "required_tests": [
+      "test_items_response",
+      "test_data_response",
+      "test_batch_cardinality_mismatch",
+      "test_partial_enrichment_recovery",
+      "test_stage_timeout_metrics"
+    ]
+  },
+  "notes": [
+    "No real LLM benchmark was run in Phase 10; this phase hardens compatibility based on Phase 9 observed response shapes.",
+    "Fallback now retries enrichment only for missing skeleton names instead of regenerating successful enrichment items."
+  ]
+}

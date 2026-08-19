@@ -1,0 +1,1027 @@
+{
+  "generated_at": "2026-08-19T03:58:48.046400+00:00",
+  "applied": true,
+  "version": "2026-08-19.food-taxonomy-review.v1",
+  "taxonomy_basis": "Culinary pantry grouping aligned to FAO/INFOODS food groups; recipe-use categories are retained for stocks, sauces and seasonings.",
+  "sources": [
+    {
+      "name": "FAO Food Composition Data - Use of food groups",
+      "url": "https://www.fao.org/4/y4705e/Y4705E08.htm",
+      "scope": "Cereals and cereal products, meat products, fish, dairy, vegetables, fruits, nuts, oils, herbs, spices and condiments"
+    },
+    {
+      "name": "Codex GSFA food category system",
+      "url": "https://www.fao.org/gsfaonline/foods/index.html?print=true",
+      "scope": "Hierarchical separation of bakery wares, meat products, fish products, dairy, cereals, fats, spices and sauces"
+    },
+    {
+      "name": "EFSA FoodEx2 data standardisation",
+      "url": "https://www.efsa.europa.eu/en/data/data-standardisation",
+      "scope": "Hierarchical food classification and parent-child category practice"
+    }
+  ],
+  "summary": {
+    "reviewed": 121,
+    "category_changes": 121,
+    "changes_applied_now": 22,
+    "already_correct": 0,
+    "ontology_entries_updated": 119,
+    "recipes_updated": 33,
+    "missing_from_database": 0,
+    "missing_from_patch": 2,
+    "after_distribution": {
+      "主食": 14,
+      "坚果种子": 1,
+      "基础调味": 5,
+      "复合调味": 14,
+      "水产": 5,
+      "水果": 4,
+      "油脂": 1,
+      "液体调味": 9,
+      "肉类": 9,
+      "腌制菜": 3,
+      "芳香基础": 15,
+      "菌菇": 3,
+      "蔬菜": 5,
+      "蛋奶豆制品": 17,
+      "调味": 1,
+      "谷物": 3,
+      "香料": 12
+    }
+  },
+  "missing_from_database": [],
+  "missing_from_patch": [
+    "葱姜蒜",
+    "醋"
+  ],
+  "changes": [
+    {
+      "ingredient": "中等大小的洋葱",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "低钠鸡汤",
+      "before": "肉类",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "佩科里诺奶酪",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "克里奥尔卡真调味料",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "兔肉",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "冷冻豌豆",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "加埃塔橄榄",
+      "before": "蔬菜",
+      "current_before": "腌制菜",
+      "after": "腌制菜",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "卡拉蒙卡拉马塔橄榄",
+      "before": "蔬菜",
+      "current_before": "腌制菜",
+      "after": "腌制菜",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "卡菲尔酸橙叶",
+      "before": "水果",
+      "current_before": "芳香基础",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "去皮白洋葱",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "口蘑",
+      "before": "蔬菜",
+      "current_before": "菌菇",
+      "after": "菌菇",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "埃帕索特",
+      "before": "蔬菜",
+      "current_before": "芳香基础",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "墨西哥玉米面包预拌粉",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "墨西哥玉米饼",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "墨西哥薄饼",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "墨西哥辣椒",
+      "before": "调味",
+      "current_before": "调味",
+      "after": "蔬菜",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "大蘑菇",
+      "before": "蔬菜",
+      "current_before": "菌菇",
+      "after": "菌菇",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "姜黄",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "安杜伊香肠",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "小豆蔻籽",
+      "before": "坚果种子",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "干棕扁豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "干红扁豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "干红辣椒",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "干酵母",
+      "before": "蔬菜",
+      "current_before": "基础调味",
+      "after": "基础调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "干阿多波调味料",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "开菲尔",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "意大利细面",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "意大利面淀粉水",
+      "before": "主食",
+      "current_before": "主食",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "意式培根",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "意式综合香料",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "意式面包糠",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "挪威鲭鱼片",
+      "before": "蔬菜",
+      "current_before": "水产",
+      "after": "水产",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "斜管面",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "明矾",
+      "before": "蔬菜",
+      "current_before": "基础调味",
+      "after": "基础调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "普罗旺斯香草",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "杏仁",
+      "before": "蔬菜",
+      "current_before": "坚果种子",
+      "after": "坚果种子",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "柠檬皮屑",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "水果",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "椰奶",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "椰枣",
+      "before": "蔬菜",
+      "current_before": "水果",
+      "after": "水果",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "樱桃白兰地",
+      "before": "蔬菜",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "橙皮屑",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "水果",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "欧当归",
+      "before": "蔬菜",
+      "current_before": "芳香基础",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "水",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "调味",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "油浸鳀鱼",
+      "before": "油脂",
+      "current_before": "水产",
+      "after": "水产",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "法式酸奶油",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "法式鲜奶油",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "法棍面包",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "波辛大蒜香草奶酪",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "活性干酵母",
+      "before": "蔬菜",
+      "current_before": "基础调味",
+      "after": "基础调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "清酒",
+      "before": "蔬菜",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "烹饪喷雾油",
+      "before": "蔬菜",
+      "current_before": "油脂",
+      "after": "油脂",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "牛肉汤块",
+      "before": "肉类",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "牛肉肉汁粉",
+      "before": "肉类",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "猪颊肉",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "瑞典法鲁香肠",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "甜味剂",
+      "before": "蔬菜",
+      "current_before": "基础调味",
+      "after": "基础调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "甜洋葱",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "甜辣红椒",
+      "before": "调味",
+      "current_before": "调味",
+      "after": "蔬菜",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "生藜麦",
+      "before": "蔬菜",
+      "current_before": "谷物",
+      "after": "谷物",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "番茄泥",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "番茄浓缩酱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "白洋葱",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "白芸豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "白豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "白酱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "盐水",
+      "before": "蔬菜",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "盐渍刺山柑",
+      "before": "蔬菜",
+      "current_before": "腌制菜",
+      "after": "腌制菜",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "碎小麦",
+      "before": "蔬菜",
+      "current_before": "谷物",
+      "after": "谷物",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "碳酸铵",
+      "before": "蔬菜",
+      "current_before": "基础调味",
+      "after": "基础调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "碾碎小麦",
+      "before": "蔬菜",
+      "current_before": "谷物",
+      "after": "谷物",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "章鱼",
+      "before": "蔬菜",
+      "current_before": "水产",
+      "after": "水产",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "粥米",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "红扁豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "红甜椒",
+      "before": "调味",
+      "current_before": "调味",
+      "after": "蔬菜",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "红茶",
+      "before": "蔬菜",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "红葱头",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "红薯",
+      "before": "水果",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "红辣椒",
+      "before": "调味",
+      "current_before": "调味",
+      "after": "蔬菜",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "红辣椒碎",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "纽扣蘑菇",
+      "before": "蔬菜",
+      "current_before": "菌菇",
+      "after": "菌菇",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "罗马羊奶酪",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "肝酱",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "胡椒粒",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "芸豆",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "英式松饼",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "茴香籽",
+      "before": "坚果种子",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "莎莎酱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "莳萝",
+      "before": "蔬菜",
+      "current_before": "芳香基础",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "菠萝块",
+      "before": "蔬菜",
+      "current_before": "水果",
+      "after": "水果",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "萨尔西恰香肠",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "萨拉米香肠",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "萨松调味料",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "葛缕子籽",
+      "before": "坚果种子",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "葫芦巴叶",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "葱姜蒜",
+      "before": "未分类",
+      "current_before": "未分类",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "蒜头",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "蒜泥",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "蒜粉",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "蔬菜高汤",
+      "before": "蔬菜",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "藏红花丝",
+      "before": "蔬菜",
+      "current_before": "香料",
+      "after": "香料",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "蜗牛",
+      "before": "蔬菜",
+      "current_before": "水产",
+      "after": "水产",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "蟹肉",
+      "before": "蔬菜",
+      "current_before": "水产",
+      "after": "水产",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "豌豆",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "贝夏梅尔酱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "辣味西班牙香肠",
+      "before": "蔬菜",
+      "current_before": "肉类",
+      "after": "肉类",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "辣根酱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "通心粉",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "酥皮",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "酪乳牧场沙拉调味料混合粉",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "醋",
+      "before": "未分类",
+      "current_before": "未分类",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "长粒米",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "青甜椒",
+      "before": "调味",
+      "current_before": "调味",
+      "after": "蔬菜",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "香茅茎",
+      "before": "蔬菜",
+      "current_before": "芳香基础",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "香蒜酱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "鱼汤",
+      "before": "水产",
+      "current_before": "液体调味",
+      "after": "液体调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "鹰嘴豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "黄咖喱",
+      "before": "蔬菜",
+      "current_before": "复合调味",
+      "after": "复合调味",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "黄油饼干",
+      "before": "蔬菜",
+      "current_before": "主食",
+      "after": "主食",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "黄洋葱",
+      "before": "蔬菜",
+      "current_before": "蔬菜",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": true
+    },
+    {
+      "ingredient": "黑豆",
+      "before": "蔬菜",
+      "current_before": "蛋奶豆制品",
+      "after": "蛋奶豆制品",
+      "changed": true,
+      "applied_now": false
+    },
+    {
+      "ingredient": "鼠尾草",
+      "before": "蔬菜",
+      "current_before": "芳香基础",
+      "after": "芳香基础",
+      "changed": true,
+      "applied_now": false
+    }
+  ]
+}

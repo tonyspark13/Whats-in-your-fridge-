@@ -1,0 +1,648 @@
+{
+  "timestamp": "2026-08-18T15:46:05.509486+00:00",
+  "source_report": "backend/reports/missing_ingredient_candidates_full_pipeline.json",
+  "total_candidates": 71,
+  "mapped": 71,
+  "unmapped": 0,
+  "mappings": [
+    {
+      "ingredient_name": "香菇",
+      "source_canonical": null,
+      "normalized_name": "香菇",
+      "mapped_canonical": "香菇",
+      "category": "菌菇",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "虾仁",
+      "source_canonical": null,
+      "normalized_name": "虾仁",
+      "mapped_canonical": "虾",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "辣椒",
+      "source_canonical": null,
+      "normalized_name": "辣椒",
+      "mapped_canonical": "辣椒",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "木耳",
+      "source_canonical": null,
+      "normalized_name": "木耳",
+      "mapped_canonical": "木耳",
+      "category": "菌菇",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "米饭",
+      "source_canonical": null,
+      "normalized_name": "米饭",
+      "mapped_canonical": "米饭",
+      "category": "主食",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "冬瓜",
+      "source_canonical": null,
+      "normalized_name": "冬瓜",
+      "mapped_canonical": "冬瓜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "大虾",
+      "source_canonical": null,
+      "normalized_name": "大虾",
+      "mapped_canonical": "虾",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "萝卜",
+      "source_canonical": null,
+      "normalized_name": "萝卜",
+      "mapped_canonical": "萝卜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鸭肉",
+      "source_canonical": null,
+      "normalized_name": "鸭肉",
+      "mapped_canonical": "鸭肉",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "粉丝",
+      "source_canonical": null,
+      "normalized_name": "粉丝",
+      "mapped_canonical": "粉丝",
+      "category": "主食",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鱼片",
+      "source_canonical": null,
+      "normalized_name": "鱼片",
+      "mapped_canonical": "鱼",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "丝瓜",
+      "source_canonical": null,
+      "normalized_name": "丝瓜",
+      "mapped_canonical": "丝瓜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "咖喱块",
+      "source_canonical": null,
+      "normalized_name": "咖喱块",
+      "mapped_canonical": "咖喱块",
+      "category": "复合调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "四季豆",
+      "source_canonical": null,
+      "normalized_name": "四季豆",
+      "mapped_canonical": "四季豆",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "孜然粉",
+      "source_canonical": null,
+      "normalized_name": "孜然粉",
+      "mapped_canonical": "孜然粉",
+      "category": "香料",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "生菜",
+      "source_canonical": null,
+      "normalized_name": "生菜",
+      "mapped_canonical": "生菜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "紫菜",
+      "source_canonical": null,
+      "normalized_name": "紫菜",
+      "mapped_canonical": "紫菜",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "青菜",
+      "source_canonical": null,
+      "normalized_name": "青菜",
+      "mapped_canonical": "青菜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "韭菜",
+      "source_canonical": null,
+      "normalized_name": "韭菜",
+      "mapped_canonical": "韭菜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鱼",
+      "source_canonical": null,
+      "normalized_name": "鱼",
+      "mapped_canonical": "鱼",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鲫鱼",
+      "source_canonical": null,
+      "normalized_name": "鲫鱼",
+      "mapped_canonical": "鲫鱼",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "黄瓜",
+      "source_canonical": null,
+      "normalized_name": "黄瓜",
+      "mapped_canonical": "黄瓜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "扇贝",
+      "source_canonical": null,
+      "normalized_name": "扇贝",
+      "mapped_canonical": "扇贝",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "板栗",
+      "source_canonical": null,
+      "normalized_name": "板栗",
+      "mapped_canonical": "板栗",
+      "category": "坚果种子",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "油麦菜",
+      "source_canonical": null,
+      "normalized_name": "油麦菜",
+      "mapped_canonical": "油麦菜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "海带",
+      "source_canonical": null,
+      "normalized_name": "海带",
+      "mapped_canonical": "海带",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "牛肉末",
+      "source_canonical": null,
+      "normalized_name": "牛肉末",
+      "mapped_canonical": "牛肉",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "玉米",
+      "source_canonical": null,
+      "normalized_name": "玉米",
+      "mapped_canonical": "玉米",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "白胡椒",
+      "source_canonical": null,
+      "normalized_name": "白胡椒",
+      "mapped_canonical": "白胡椒",
+      "category": "香料",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "芹菜",
+      "source_canonical": null,
+      "normalized_name": "芹菜",
+      "mapped_canonical": "芹菜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "菠萝",
+      "source_canonical": null,
+      "normalized_name": "菠萝",
+      "mapped_canonical": "菠萝",
+      "category": "水果",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "蒜苔",
+      "source_canonical": null,
+      "normalized_name": "蒜苔",
+      "mapped_canonical": "蒜苔",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "蘑菇",
+      "source_canonical": null,
+      "normalized_name": "蘑菇",
+      "mapped_canonical": "蘑菇",
+      "category": "菌菇",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "虾皮",
+      "source_canonical": null,
+      "normalized_name": "虾皮",
+      "mapped_canonical": "虾皮",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "豆角",
+      "source_canonical": null,
+      "normalized_name": "豆角",
+      "mapped_canonical": "四季豆",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鱿鱼",
+      "source_canonical": null,
+      "normalized_name": "鱿鱼",
+      "mapped_canonical": "鱿鱼",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "剁椒",
+      "source_canonical": null,
+      "normalized_name": "剁椒",
+      "mapped_canonical": "剁椒",
+      "category": "复合调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "可乐",
+      "source_canonical": null,
+      "normalized_name": "可乐",
+      "mapped_canonical": "可乐",
+      "category": "液体调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "小米椒",
+      "source_canonical": null,
+      "normalized_name": "小米椒",
+      "mapped_canonical": "辣椒",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "山药",
+      "source_canonical": null,
+      "normalized_name": "山药",
+      "mapped_canonical": "山药",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "整鸡",
+      "source_canonical": null,
+      "normalized_name": "整鸡",
+      "mapped_canonical": "鸡肉",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "杂蔬",
+      "source_canonical": null,
+      "normalized_name": "杂蔬",
+      "mapped_canonical": "杂蔬",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "梅干菜",
+      "source_canonical": null,
+      "normalized_name": "梅干菜",
+      "mapped_canonical": "梅干菜",
+      "category": "腌制菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "椒盐",
+      "source_canonical": null,
+      "normalized_name": "椒盐",
+      "mapped_canonical": "椒盐",
+      "category": "复合调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "榨菜",
+      "source_canonical": null,
+      "normalized_name": "榨菜",
+      "mapped_canonical": "榨菜",
+      "category": "腌制菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "火腿",
+      "source_canonical": null,
+      "normalized_name": "火腿",
+      "mapped_canonical": "火腿",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "牛里脊",
+      "source_canonical": null,
+      "normalized_name": "牛里脊",
+      "mapped_canonical": "牛肉",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "猪肉馅",
+      "source_canonical": null,
+      "normalized_name": "猪肉末",
+      "mapped_canonical": "猪肉末",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "玉米粒",
+      "source_canonical": null,
+      "normalized_name": "玉米粒",
+      "mapped_canonical": "玉米",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "甜面酱",
+      "source_canonical": null,
+      "normalized_name": "甜面酱",
+      "mapped_canonical": "甜面酱",
+      "category": "复合调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "皮蛋",
+      "source_canonical": null,
+      "normalized_name": "皮蛋",
+      "mapped_canonical": "皮蛋",
+      "category": "蛋奶豆制品",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "胡萝卜",
+      "source_canonical": null,
+      "normalized_name": "胡萝卜",
+      "mapped_canonical": "胡萝卜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "腊肠",
+      "source_canonical": null,
+      "normalized_name": "腊肠",
+      "mapped_canonical": "腊肠",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "腐乳",
+      "source_canonical": null,
+      "normalized_name": "腐乳",
+      "mapped_canonical": "腐乳",
+      "category": "复合调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "腐竹",
+      "source_canonical": null,
+      "normalized_name": "腐竹",
+      "mapped_canonical": "腐竹",
+      "category": "蛋奶豆制品",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "腰果",
+      "source_canonical": null,
+      "normalized_name": "腰果",
+      "mapped_canonical": "腰果",
+      "category": "坚果种子",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "花生米",
+      "source_canonical": null,
+      "normalized_name": "花生米",
+      "mapped_canonical": "花生米",
+      "category": "坚果种子",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "苦瓜",
+      "source_canonical": null,
+      "normalized_name": "苦瓜",
+      "mapped_canonical": "苦瓜",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "草鱼片",
+      "source_canonical": null,
+      "normalized_name": "草鱼片",
+      "mapped_canonical": "鱼",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "莲藕",
+      "source_canonical": null,
+      "normalized_name": "莲藕",
+      "mapped_canonical": "莲藕",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "薏米",
+      "source_canonical": null,
+      "normalized_name": "薏米",
+      "mapped_canonical": "薏米",
+      "category": "谷物",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "蜂蜜",
+      "source_canonical": null,
+      "normalized_name": "蜂蜜",
+      "mapped_canonical": "蜂蜜",
+      "category": "基础调味",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "豆芽",
+      "source_canonical": null,
+      "normalized_name": "豆芽",
+      "mapped_canonical": "豆芽",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "酸菜",
+      "source_canonical": null,
+      "normalized_name": "酸菜",
+      "mapped_canonical": "酸菜",
+      "category": "腌制菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "酸萝卜",
+      "source_canonical": null,
+      "normalized_name": "酸萝卜",
+      "mapped_canonical": "酸萝卜",
+      "category": "腌制菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "青蒜",
+      "source_canonical": null,
+      "normalized_name": "青蒜",
+      "mapped_canonical": "青蒜",
+      "category": "芳香基础",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "香椿",
+      "source_canonical": null,
+      "normalized_name": "香椿",
+      "mapped_canonical": "香椿",
+      "category": "蔬菜",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鱼头",
+      "source_canonical": null,
+      "normalized_name": "鱼头",
+      "mapped_canonical": "鱼头",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鲳鱼",
+      "source_canonical": null,
+      "normalized_name": "鲳鱼",
+      "mapped_canonical": "鲳鱼",
+      "category": "水产",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "鸡蛋清",
+      "source_canonical": null,
+      "normalized_name": "鸡蛋清",
+      "mapped_canonical": "鸡蛋清",
+      "category": "蛋奶豆制品",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    },
+    {
+      "ingredient_name": "黄牛肉",
+      "source_canonical": null,
+      "normalized_name": "黄牛肉",
+      "mapped_canonical": "牛肉",
+      "category": "肉类",
+      "status": "mapped",
+      "reason": "Mapped through updated ingredient ontology or alias index."
+    }
+  ]
+}

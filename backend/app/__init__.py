@@ -1,0 +1,1 @@
+"""Kitchen Intelligence backend package."""

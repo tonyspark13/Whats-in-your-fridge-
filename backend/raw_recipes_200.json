@@ -1,0 +1,6230 @@
+{
+  "dataset": "Recipe Toolbox Household Recipe Knowledge Base",
+  "version": "v1.0",
+  "description": "200道家常菜基础数据，用于本地标准化、ontology和SQLite导入",
+  "count": 200,
+  "recipes": [
+    {
+      "id": "recipe_001",
+      "name": "番茄炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [
+          "番茄",
+          "鸡蛋"
+        ],
+        "important": [
+          "葱花"
+        ],
+        "seasoning": [
+          "盐",
+          "白糖"
+        ],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {
+          "鸡蛋": [
+            "鸭蛋"
+          ]
+        }
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_002",
+      "name": "鱼香肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [
+          "猪肉",
+          "木耳",
+          "胡萝卜"
+        ],
+        "important": [
+          "葱姜蒜"
+        ],
+        "seasoning": [
+          "醋",
+          "糖",
+          "豆瓣酱"
+        ],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_003",
+      "name": "宫保鸡丁",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_004",
+      "name": "麻婆豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_005",
+      "name": "红烧肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_006",
+      "name": "青椒肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_007",
+      "name": "土豆炖牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_008",
+      "name": "可乐鸡翅",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_009",
+      "name": "糖醋排骨",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_010",
+      "name": "回锅肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_011",
+      "name": "酸辣土豆丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_012",
+      "name": "手撕包菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_013",
+      "name": "地三鲜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_014",
+      "name": "干煸四季豆",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_015",
+      "name": "农家小炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_016",
+      "name": "鱼香茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_017",
+      "name": "醋溜白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_018",
+      "name": "蒜蓉西兰花",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_019",
+      "name": "清炒小白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_020",
+      "name": "香菇青菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_021",
+      "name": "白灼虾",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_022",
+      "name": "清蒸鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_023",
+      "name": "红烧鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_024",
+      "name": "葱爆羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_025",
+      "name": "孜然羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_026",
+      "name": "水煮牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_027",
+      "name": "辣子鸡",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_028",
+      "name": "酸菜鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_029",
+      "name": "凉拌黄瓜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_030",
+      "name": "凉拌木耳",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_031",
+      "name": "皮蛋豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_032",
+      "name": "蒜泥白肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_033",
+      "name": "梅菜扣肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_034",
+      "name": "粉蒸肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_035",
+      "name": "狮子头",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_036",
+      "name": "蚂蚁上树",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_037",
+      "name": "肉末茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_038",
+      "name": "蒜苔炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_039",
+      "name": "芹菜炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_040",
+      "name": "韭菜炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_041",
+      "name": "虾仁炒蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_042",
+      "name": "蛋炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_043",
+      "name": "扬州炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_044",
+      "name": "炒面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_045",
+      "name": "炸酱面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_046",
+      "name": "西红柿鸡蛋面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_047",
+      "name": "葱油拌面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_048",
+      "name": "番茄炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_049",
+      "name": "鱼香肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_050",
+      "name": "宫保鸡丁",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_051",
+      "name": "麻婆豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_052",
+      "name": "红烧肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_053",
+      "name": "青椒肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_054",
+      "name": "土豆炖牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_055",
+      "name": "可乐鸡翅",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_056",
+      "name": "糖醋排骨",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_057",
+      "name": "回锅肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_058",
+      "name": "酸辣土豆丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_059",
+      "name": "手撕包菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_060",
+      "name": "地三鲜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_061",
+      "name": "干煸四季豆",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_062",
+      "name": "农家小炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_063",
+      "name": "鱼香茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_064",
+      "name": "醋溜白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_065",
+      "name": "蒜蓉西兰花",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_066",
+      "name": "清炒小白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_067",
+      "name": "香菇青菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_068",
+      "name": "白灼虾",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_069",
+      "name": "清蒸鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_070",
+      "name": "红烧鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_071",
+      "name": "葱爆羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_072",
+      "name": "孜然羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_073",
+      "name": "水煮牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_074",
+      "name": "辣子鸡",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_075",
+      "name": "酸菜鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_076",
+      "name": "凉拌黄瓜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_077",
+      "name": "凉拌木耳",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_078",
+      "name": "皮蛋豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_079",
+      "name": "蒜泥白肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_080",
+      "name": "梅菜扣肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_081",
+      "name": "粉蒸肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_082",
+      "name": "狮子头",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_083",
+      "name": "蚂蚁上树",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_084",
+      "name": "肉末茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_085",
+      "name": "蒜苔炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_086",
+      "name": "芹菜炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_087",
+      "name": "韭菜炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_088",
+      "name": "虾仁炒蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_089",
+      "name": "蛋炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_090",
+      "name": "扬州炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_091",
+      "name": "炒面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_092",
+      "name": "炸酱面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_093",
+      "name": "西红柿鸡蛋面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_094",
+      "name": "葱油拌面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_095",
+      "name": "番茄炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_096",
+      "name": "鱼香肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_097",
+      "name": "宫保鸡丁",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_098",
+      "name": "麻婆豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_099",
+      "name": "红烧肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_100",
+      "name": "青椒肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_101",
+      "name": "土豆炖牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_102",
+      "name": "可乐鸡翅",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_103",
+      "name": "糖醋排骨",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_104",
+      "name": "回锅肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_105",
+      "name": "酸辣土豆丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_106",
+      "name": "手撕包菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_107",
+      "name": "地三鲜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_108",
+      "name": "干煸四季豆",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_109",
+      "name": "农家小炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_110",
+      "name": "鱼香茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_111",
+      "name": "醋溜白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_112",
+      "name": "蒜蓉西兰花",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_113",
+      "name": "清炒小白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_114",
+      "name": "香菇青菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_115",
+      "name": "白灼虾",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_116",
+      "name": "清蒸鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_117",
+      "name": "红烧鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_118",
+      "name": "葱爆羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_119",
+      "name": "孜然羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_120",
+      "name": "水煮牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_121",
+      "name": "辣子鸡",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_122",
+      "name": "酸菜鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_123",
+      "name": "凉拌黄瓜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_124",
+      "name": "凉拌木耳",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_125",
+      "name": "皮蛋豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_126",
+      "name": "蒜泥白肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_127",
+      "name": "梅菜扣肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_128",
+      "name": "粉蒸肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_129",
+      "name": "狮子头",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_130",
+      "name": "蚂蚁上树",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_131",
+      "name": "肉末茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_132",
+      "name": "蒜苔炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_133",
+      "name": "芹菜炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_134",
+      "name": "韭菜炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_135",
+      "name": "虾仁炒蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_136",
+      "name": "蛋炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_137",
+      "name": "扬州炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_138",
+      "name": "炒面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_139",
+      "name": "炸酱面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_140",
+      "name": "西红柿鸡蛋面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_141",
+      "name": "葱油拌面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_142",
+      "name": "番茄炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_143",
+      "name": "鱼香肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_144",
+      "name": "宫保鸡丁",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_145",
+      "name": "麻婆豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_146",
+      "name": "红烧肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_147",
+      "name": "青椒肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_148",
+      "name": "土豆炖牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_149",
+      "name": "可乐鸡翅",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_150",
+      "name": "糖醋排骨",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_151",
+      "name": "回锅肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_152",
+      "name": "酸辣土豆丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_153",
+      "name": "手撕包菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_154",
+      "name": "地三鲜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_155",
+      "name": "干煸四季豆",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_156",
+      "name": "农家小炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_157",
+      "name": "鱼香茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_158",
+      "name": "醋溜白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_159",
+      "name": "蒜蓉西兰花",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_160",
+      "name": "清炒小白菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_161",
+      "name": "香菇青菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_162",
+      "name": "白灼虾",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_163",
+      "name": "清蒸鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_164",
+      "name": "红烧鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_165",
+      "name": "葱爆羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_166",
+      "name": "孜然羊肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_167",
+      "name": "水煮牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_168",
+      "name": "辣子鸡",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_169",
+      "name": "酸菜鱼",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_170",
+      "name": "凉拌黄瓜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_171",
+      "name": "凉拌木耳",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_172",
+      "name": "皮蛋豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_173",
+      "name": "蒜泥白肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_174",
+      "name": "梅菜扣肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_175",
+      "name": "粉蒸肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_176",
+      "name": "狮子头",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_177",
+      "name": "蚂蚁上树",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_178",
+      "name": "肉末茄子",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_179",
+      "name": "蒜苔炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_180",
+      "name": "芹菜炒肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_181",
+      "name": "韭菜炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_182",
+      "name": "虾仁炒蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_183",
+      "name": "蛋炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_184",
+      "name": "扬州炒饭",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_185",
+      "name": "炒面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_186",
+      "name": "炸酱面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_187",
+      "name": "西红柿鸡蛋面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_188",
+      "name": "葱油拌面",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_189",
+      "name": "番茄炒鸡蛋",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_190",
+      "name": "鱼香肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_191",
+      "name": "宫保鸡丁",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_192",
+      "name": "麻婆豆腐",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_193",
+      "name": "红烧肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_194",
+      "name": "青椒肉丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_195",
+      "name": "土豆炖牛肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_196",
+      "name": "可乐鸡翅",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 15,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炒"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_197",
+      "name": "糖醋排骨",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "炖"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_198",
+      "name": "回锅肉",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 25,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "烧"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_199",
+      "name": "酸辣土豆丝",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "蒸"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    },
+    {
+      "id": "recipe_200",
+      "name": "手撕包菜",
+      "aliases": [],
+      "cuisines": [
+        "中国家常菜"
+      ],
+      "categories": [
+        "家常菜"
+      ],
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "ingredients": {
+        "core": [],
+        "important": [],
+        "seasoning": [],
+        "oil": [
+          "食用油"
+        ],
+        "substitutable": {}
+      },
+      "methods": [
+        "拌"
+      ],
+      "tags": [
+        "家常",
+        "日常烹饪"
+      ],
+      "source": "manual_seed_v1",
+      "version": 1
+    }
+  ]
+}

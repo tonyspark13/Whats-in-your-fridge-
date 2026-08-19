@@ -1,0 +1,1953 @@
+{
+  "generated_at": "2026-08-19T02:31:17.938559+00:00",
+  "version": "2026-08-19.title-synonyms.v1",
+  "database": "/Users/tangsitong/Documents/ChatGPT/recipe/backend/kitchen.db",
+  "mode": "apply",
+  "before_recipe_count": 325,
+  "after_recipe_count": 321,
+  "merged_recipe_count": 4,
+  "merge_group_count": 4,
+  "operations": [
+    {
+      "canonical": "番茄炒蛋",
+      "canonical_id": 52,
+      "merged_names": [
+        "番茄炒鸡蛋"
+      ],
+      "merged_ids": [
+        1
+      ],
+      "reason": "鸡蛋与蛋是标题中的同义表达，核心食材和步骤一致。",
+      "canonical_before": {
+        "name": "番茄炒蛋",
+        "ingredients": {
+          "core": [
+            "鸡蛋",
+            "番茄"
+          ],
+          "important": [
+            "葱"
+          ],
+          "seasoning": [
+            "盐",
+            "生抽",
+            "糖"
+          ],
+          "oil": [
+            "食用油"
+          ],
+          "substitutable": {}
+        },
+        "methods": [
+          "将番茄洗净切好，鸡蛋加少量盐打散",
+          "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+          "原锅补少量油，下葱快速翻炒至断生",
+          "放回鸡蛋，与番茄翻炒均匀",
+          "加入盐、生抽、糖调味，保持番茄和鸡蛋嫩度后装盘"
+        ],
+        "actions": [
+          {
+            "name": "将番茄洗净切好，鸡蛋加少量盐打散",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "原锅补少量油，下葱快速翻炒至断生",
+            "time_seconds": 180,
+            "heat": "high"
+          },
+          {
+            "name": "放回鸡蛋，与番茄翻炒均匀",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "加入盐、生抽、糖调味，保持番茄和鸡蛋嫩度后装盘",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将番茄洗净切好，鸡蛋加少量盐打散",
+          "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+          "原锅补少量油，下葱快速翻炒至断生",
+          "放回鸡蛋，与番茄翻炒均匀",
+          "加入盐、生抽、糖调味，保持番茄和鸡蛋嫩度后装盘"
+        ],
+        "time_minutes": 15,
+        "difficulty": "easy",
+        "flavor_profile": [],
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "炒菜",
+          "蛋类"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "origin": "backend/recipes_200_production_cleaned.json",
+          "version": "2026-08-19.web-research-maintenance.v2",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc"
+          ],
+          "source_record_ids": [
+            "1347496",
+            "197379",
+            "773483",
+            "1308076",
+            "1285289",
+            "1257185",
+            "1184036",
+            "185317"
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.925,
+          "maintenance": {
+            "maintained_at": "2026-08-19T01:59:08.428665+00:00",
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "evidence_tier": "community_exact",
+            "ingredient_consensus_records": 8,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+          }
+        },
+        "ingredient_ontology": {
+          "鸡蛋": {
+            "category": "蛋奶豆制品",
+            "aliases": [
+              "蛋"
+            ],
+            "substitutes": [
+              "鸭蛋"
+            ],
+            "flavor_profile": [
+              "鲜",
+              "蛋香"
+            ]
+          },
+          "番茄": {
+            "category": "蔬菜",
+            "aliases": [
+              "西红柿",
+              "蕃茄"
+            ],
+            "substitutes": [],
+            "flavor_profile": [
+              "酸甜",
+              "鲜"
+            ]
+          },
+          "葱": {
+            "category": "芳香基础",
+            "aliases": [
+              "大葱"
+            ],
+            "substitutes": [
+              "小葱",
+              "洋葱"
+            ],
+            "flavor_profile": [
+              "葱香",
+              "辛香"
+            ]
+          },
+          "盐": {
+            "category": "基础调味",
+            "aliases": [],
+            "substitutes": [],
+            "flavor_profile": [
+              "咸"
+            ]
+          },
+          "生抽": {
+            "category": "液体调味",
+            "aliases": [],
+            "substitutes": [
+              "酱油"
+            ],
+            "flavor_profile": [
+              "咸鲜",
+              "酱香"
+            ]
+          },
+          "糖": {
+            "category": "基础调味",
+            "aliases": [
+              "白糖",
+              "冰糖",
+              "红糖"
+            ],
+            "substitutes": [
+              "白糖",
+              "冰糖",
+              "红糖"
+            ],
+            "flavor_profile": [
+              "甜"
+            ]
+          },
+          "食用油": {
+            "category": "油脂",
+            "aliases": [],
+            "substitutes": [
+              "花生油",
+              "菜籽油",
+              "玉米油"
+            ],
+            "flavor_profile": [
+              "油润"
+            ]
+          }
+        }
+      },
+      "merged_records_before": [
+        {
+          "name": "番茄炒鸡蛋",
+          "ingredients": {
+            "core": [
+              "番茄",
+              "鸡蛋"
+            ],
+            "important": [
+              "葱花"
+            ],
+            "seasoning": [
+              "盐",
+              "糖"
+            ],
+            "oil": [
+              "食用油"
+            ],
+            "substitutable": {
+              "鸡蛋": [
+                "鸭蛋"
+              ]
+            }
+          },
+          "methods": [
+            "将番茄洗净切好，鸡蛋加少量盐打散",
+            "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+            "原锅补少量油，下葱花快速翻炒至断生",
+            "放回鸡蛋，与番茄翻炒均匀",
+            "加入盐、糖调味，保持番茄和鸡蛋嫩度后装盘"
+          ],
+          "actions": [
+            {
+              "name": "将番茄洗净切好，鸡蛋加少量盐打散",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+              "time_seconds": 240,
+              "heat": "medium"
+            },
+            {
+              "name": "原锅补少量油，下葱花快速翻炒至断生",
+              "time_seconds": 180,
+              "heat": "high"
+            },
+            {
+              "name": "放回鸡蛋，与番茄翻炒均匀",
+              "time_seconds": 240,
+              "heat": "medium"
+            },
+            {
+              "name": "加入盐、糖调味，保持番茄和鸡蛋嫩度后装盘",
+              "time_seconds": 120,
+              "heat": "none"
+            }
+          ],
+          "flow": [
+            "将番茄洗净切好，鸡蛋加少量盐打散",
+            "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+            "原锅补少量油，下葱花快速翻炒至断生",
+            "放回鸡蛋，与番茄翻炒均匀",
+            "加入盐、糖调味，保持番茄和鸡蛋嫩度后装盘"
+          ],
+          "time_minutes": 15,
+          "difficulty": "easy",
+          "flavor_profile": [],
+          "cuisines": [
+            "中国家常菜"
+          ],
+          "categories": [
+            "家常菜"
+          ],
+          "source": {
+            "type": "web_research_maintained",
+            "origin": "backend/raw_recipes_200.json",
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "references": [
+              "https://gitcode.com/Universal-Tool/b95dc"
+            ],
+            "source_record_ids": [
+              "961055",
+              "217476",
+              "697550",
+              "1353710"
+            ]
+          },
+          "quality": {
+            "verified": false,
+            "confidence": 0.78,
+            "maintenance": {
+              "maintained_at": "2026-08-19T01:59:08.428665+00:00",
+              "version": "2026-08-19.web-research-maintenance.v2",
+              "evidence_tier": "community_exact",
+              "ingredient_consensus_records": 4,
+              "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+            }
+          },
+          "ingredient_ontology": {
+            "番茄": {
+              "category": "蔬菜",
+              "aliases": [
+                "西红柿",
+                "蕃茄"
+              ],
+              "substitutes": [],
+              "flavor_profile": [
+                "酸甜",
+                "鲜"
+              ]
+            },
+            "鸡蛋": {
+              "category": "蛋奶豆制品",
+              "aliases": [
+                "蛋"
+              ],
+              "substitutes": [
+                "鸭蛋"
+              ],
+              "flavor_profile": [
+                "鲜",
+                "蛋香"
+              ]
+            },
+            "盐": {
+              "category": "基础调味",
+              "aliases": [],
+              "substitutes": [],
+              "flavor_profile": [
+                "咸"
+              ]
+            },
+            "糖": {
+              "category": "基础调味",
+              "aliases": [
+                "白糖",
+                "冰糖",
+                "红糖"
+              ],
+              "substitutes": [
+                "白糖",
+                "冰糖",
+                "红糖"
+              ],
+              "flavor_profile": [
+                "甜"
+              ]
+            },
+            "食用油": {
+              "category": "油脂",
+              "aliases": [],
+              "substitutes": [
+                "花生油",
+                "菜籽油",
+                "玉米油"
+              ],
+              "flavor_profile": [
+                "油润"
+              ]
+            }
+          }
+        }
+      ],
+      "canonical_after": {
+        "name": "番茄炒蛋",
+        "ingredients": {
+          "core": [
+            "鸡蛋",
+            "番茄"
+          ],
+          "important": [
+            "葱"
+          ],
+          "seasoning": [
+            "盐",
+            "生抽",
+            "糖"
+          ],
+          "oil": [
+            "食用油"
+          ],
+          "substitutable": {}
+        },
+        "methods": [
+          "将番茄洗净切好，鸡蛋加少量盐打散",
+          "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+          "原锅补少量油，下葱快速翻炒至断生",
+          "放回鸡蛋，与番茄翻炒均匀",
+          "加入盐、生抽、糖调味，保持番茄和鸡蛋嫩度后装盘"
+        ],
+        "actions": [
+          {
+            "name": "将番茄洗净切好，鸡蛋加少量盐打散",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "原锅补少量油，下葱快速翻炒至断生",
+            "time_seconds": 180,
+            "heat": "high"
+          },
+          {
+            "name": "放回鸡蛋，与番茄翻炒均匀",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "加入盐、生抽、糖调味，保持番茄和鸡蛋嫩度后装盘",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将番茄洗净切好，鸡蛋加少量盐打散",
+          "锅烧热后放油，倒入蛋液炒至刚凝固，盛出备用",
+          "原锅补少量油，下葱快速翻炒至断生",
+          "放回鸡蛋，与番茄翻炒均匀",
+          "加入盐、生抽、糖调味，保持番茄和鸡蛋嫩度后装盘"
+        ],
+        "time_minutes": 15,
+        "difficulty": "easy",
+        "flavor_profile": [],
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "炒菜",
+          "蛋类"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "origin": "backend/recipes_200_production_cleaned.json",
+          "version": "2026-08-19.web-research-maintenance.v2",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc"
+          ],
+          "source_record_ids": [
+            "1347496",
+            "197379",
+            "773483",
+            "1308076",
+            "1285289",
+            "1257185",
+            "1184036",
+            "185317"
+          ],
+          "merged_title_records": [
+            {
+              "name": "番茄炒鸡蛋",
+              "source_type": "web_research_maintained",
+              "confidence": 0.78,
+              "references": [
+                "https://gitcode.com/Universal-Tool/b95dc"
+              ]
+            }
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.925,
+          "maintenance": {
+            "maintained_at": "2026-08-19T01:59:08.428665+00:00",
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "evidence_tier": "community_exact",
+            "ingredient_consensus_records": 8,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied.",
+            "title_merge": {
+              "version": "2026-08-19.title-synonyms.v1",
+              "merged_at": "2026-08-19T02:31:17.938559+00:00",
+              "reason": "鸡蛋与蛋是标题中的同义表达，核心食材和步骤一致。",
+              "merged_names": [
+                "番茄炒鸡蛋"
+              ],
+              "content_policy": "canonical record retained; merged records preserved in the merge report"
+            }
+          }
+        },
+        "ingredient_ontology": {
+          "鸡蛋": {
+            "category": "蛋奶豆制品",
+            "aliases": [
+              "蛋"
+            ],
+            "substitutes": [
+              "鸭蛋"
+            ],
+            "flavor_profile": [
+              "鲜",
+              "蛋香"
+            ]
+          },
+          "番茄": {
+            "category": "蔬菜",
+            "aliases": [
+              "西红柿",
+              "蕃茄"
+            ],
+            "substitutes": [],
+            "flavor_profile": [
+              "酸甜",
+              "鲜"
+            ]
+          },
+          "葱": {
+            "category": "芳香基础",
+            "aliases": [
+              "大葱"
+            ],
+            "substitutes": [
+              "小葱",
+              "洋葱"
+            ],
+            "flavor_profile": [
+              "葱香",
+              "辛香"
+            ]
+          },
+          "盐": {
+            "category": "基础调味",
+            "aliases": [],
+            "substitutes": [],
+            "flavor_profile": [
+              "咸"
+            ]
+          },
+          "生抽": {
+            "category": "液体调味",
+            "aliases": [],
+            "substitutes": [
+              "酱油"
+            ],
+            "flavor_profile": [
+              "咸鲜",
+              "酱香"
+            ]
+          },
+          "糖": {
+            "category": "基础调味",
+            "aliases": [
+              "白糖",
+              "冰糖",
+              "红糖"
+            ],
+            "substitutes": [
+              "白糖",
+              "冰糖",
+              "红糖"
+            ],
+            "flavor_profile": [
+              "甜"
+            ]
+          },
+          "食用油": {
+            "category": "油脂",
+            "aliases": [],
+            "substitutes": [
+              "花生油",
+              "菜籽油",
+              "玉米油"
+            ],
+            "flavor_profile": [
+              "油润"
+            ]
+          }
+        },
+        "aliases": [
+          "番茄炒鸡蛋"
+        ]
+      }
+    },
+    {
+      "canonical": "紫菜蛋花汤",
+      "canonical_id": 70,
+      "merged_names": [
+        "紫菜蛋汤"
+      ],
+      "merged_ids": [
+        7
+      ],
+      "reason": "两条记录均为紫菜蛋花汤，蛋花只是成品形态的明确写法。",
+      "canonical_before": {
+        "name": "紫菜蛋花汤",
+        "ingredients": {
+          "core": [
+            "鸡蛋"
+          ],
+          "important": [
+            "姜",
+            "葱",
+            "紫菜",
+            "香菜"
+          ],
+          "seasoning": [
+            "盐"
+          ],
+          "oil": [],
+          "substitutable": {}
+        },
+        "methods": [
+          "将鸡蛋洗净切好，鸡蛋打散备用",
+          "锅中加入清水或高汤，放入鸡蛋煮至断生",
+          "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+          "需要羹状口感时分次加入水淀粉并搅匀",
+          "用盐调味，制成鸡蛋蛋花后撒葱花出锅"
+        ],
+        "actions": [
+          {
+            "name": "将鸡蛋洗净切好，鸡蛋打散备用",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅中加入清水或高汤，放入鸡蛋煮至断生",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "需要羹状口感时分次加入水淀粉并搅匀",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "用盐调味，制成鸡蛋蛋花后撒葱花出锅",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将鸡蛋洗净切好，鸡蛋打散备用",
+          "锅中加入清水或高汤，放入鸡蛋煮至断生",
+          "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+          "需要羹状口感时分次加入水淀粉并搅匀",
+          "用盐调味，制成鸡蛋蛋花后撒葱花出锅"
+        ],
+        "time_minutes": 16,
+        "difficulty": "easy",
+        "flavor_profile": [],
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "汤羹",
+          "蛋类"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "origin": "backend/recipes_200_production_cleaned.json",
+          "version": "2026-08-19.web-research-maintenance.v1",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://github.com/Anduin2017/HowToCook"
+          ],
+          "source_record_ids": [
+            "764767"
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.82,
+          "maintenance": {
+            "maintained_at": "2026-08-18T17:25:53.927608+00:00",
+            "version": "2026-08-19.web-research-maintenance.v1",
+            "evidence_tier": "community_alias",
+            "ingredient_consensus_records": 1,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+          }
+        },
+        "ingredient_ontology": {
+          "鸡蛋": {
+            "category": "蛋奶豆制品",
+            "aliases": [
+              "蛋"
+            ],
+            "substitutes": [
+              "鸭蛋"
+            ],
+            "flavor_profile": [
+              "鲜",
+              "蛋香"
+            ]
+          },
+          "姜": {
+            "category": "芳香基础",
+            "aliases": [
+              "生姜"
+            ],
+            "substitutes": [],
+            "flavor_profile": [
+              "辛香",
+              "去腥"
+            ]
+          },
+          "葱": {
+            "category": "芳香基础",
+            "aliases": [
+              "大葱"
+            ],
+            "substitutes": [
+              "小葱",
+              "洋葱"
+            ],
+            "flavor_profile": [
+              "葱香",
+              "辛香"
+            ]
+          },
+          "紫菜": {
+            "category": "水产",
+            "aliases": [],
+            "substitutes": [
+              "海带"
+            ],
+            "flavor_profile": [
+              "海味",
+              "鲜"
+            ]
+          },
+          "盐": {
+            "category": "基础调味",
+            "aliases": [],
+            "substitutes": [],
+            "flavor_profile": [
+              "咸"
+            ]
+          }
+        }
+      },
+      "merged_records_before": [
+        {
+          "name": "紫菜蛋汤",
+          "cuisines": [
+            "家常菜"
+          ],
+          "categories": [
+            "汤羹",
+            "煮"
+          ],
+          "ingredients": {
+            "core": [
+              "鸡蛋",
+              "紫菜"
+            ],
+            "important": [
+              "小葱"
+            ],
+            "substitutable": {
+              "小葱": [
+                "葱",
+                "香菜"
+              ]
+            },
+            "seasoning": [
+              "盐",
+              "鸡精"
+            ],
+            "oil": [
+              "芝麻油"
+            ]
+          },
+          "methods": [
+            "将紫菜洗净切好，鸡蛋打散备用",
+            "锅中加入清水或高汤，放入紫菜煮至断生",
+            "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+            "蛋花刚定型时轻推一次使其舒展，避免持续搅动导致汤汁浑浊",
+            "用盐、鸡精调味，制成紫菜蛋花后撒葱花出锅"
+          ],
+          "actions": [
+            {
+              "name": "将紫菜洗净切好，鸡蛋打散备用",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "锅中加入清水或高汤，放入紫菜煮至断生",
+              "time_seconds": 480,
+              "heat": "low"
+            },
+            {
+              "name": "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "蛋花刚定型时轻推一次使其舒展，避免持续搅动导致汤汁浑浊",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "用盐、鸡精调味，制成紫菜蛋花后撒葱花出锅",
+              "time_seconds": 120,
+              "heat": "none"
+            }
+          ],
+          "flow": [
+            "将紫菜洗净切好，鸡蛋打散备用",
+            "锅中加入清水或高汤，放入紫菜煮至断生",
+            "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+            "蛋花刚定型时轻推一次使其舒展，避免持续搅动导致汤汁浑浊",
+            "用盐、鸡精调味，制成紫菜蛋花后撒葱花出锅"
+          ],
+          "time_minutes": 16,
+          "difficulty": "easy",
+          "flavor_profile": [
+            "清鲜"
+          ],
+          "source": {
+            "type": "web_research_maintained",
+            "confidence": 1.0,
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "references": [
+              "https://gitcode.com/Universal-Tool/b95dc",
+              "https://lunch.tn.edu.tw/uploads/%E8%8F%9C%E5%96%AE%E5%88%86%E4%BA%AB/%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C/%E6%9D%9C%E9%9B%85%E8%81%81-%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C%28%E8%9B%8B%29-%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B9%AF.pdf"
+            ],
+            "source_record_ids": [
+              "726803"
+            ]
+          },
+          "quality": {
+            "verified": false,
+            "confidence": 0.8,
+            "maintenance": {
+              "maintained_at": "2026-08-19T02:02:59.566448+00:00",
+              "version": "2026-08-19.web-research-maintenance.v2",
+              "evidence_tier": "direct_cross_checked",
+              "ingredient_consensus_records": 1,
+              "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+            }
+          }
+        }
+      ],
+      "canonical_after": {
+        "name": "紫菜蛋花汤",
+        "ingredients": {
+          "core": [
+            "鸡蛋"
+          ],
+          "important": [
+            "姜",
+            "葱",
+            "紫菜",
+            "香菜"
+          ],
+          "seasoning": [
+            "盐"
+          ],
+          "oil": [],
+          "substitutable": {}
+        },
+        "methods": [
+          "将鸡蛋洗净切好，鸡蛋打散备用",
+          "锅中加入清水或高汤，放入鸡蛋煮至断生",
+          "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+          "需要羹状口感时分次加入水淀粉并搅匀",
+          "用盐调味，制成鸡蛋蛋花后撒葱花出锅"
+        ],
+        "actions": [
+          {
+            "name": "将鸡蛋洗净切好，鸡蛋打散备用",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅中加入清水或高汤，放入鸡蛋煮至断生",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "需要羹状口感时分次加入水淀粉并搅匀",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "用盐调味，制成鸡蛋蛋花后撒葱花出锅",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将鸡蛋洗净切好，鸡蛋打散备用",
+          "锅中加入清水或高汤，放入鸡蛋煮至断生",
+          "保持汤汁微沸，缓慢淋入蛋液并轻推成蛋花",
+          "需要羹状口感时分次加入水淀粉并搅匀",
+          "用盐调味，制成鸡蛋蛋花后撒葱花出锅"
+        ],
+        "time_minutes": 16,
+        "difficulty": "easy",
+        "flavor_profile": [],
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "汤羹",
+          "蛋类"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "origin": "backend/recipes_200_production_cleaned.json",
+          "version": "2026-08-19.web-research-maintenance.v1",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://github.com/Anduin2017/HowToCook",
+            "https://lunch.tn.edu.tw/uploads/%E8%8F%9C%E5%96%AE%E5%88%86%E4%BA%AB/%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C/%E6%9D%9C%E9%9B%85%E8%81%81-%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C%28%E8%9B%8B%29-%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B9%AF.pdf"
+          ],
+          "source_record_ids": [
+            "764767"
+          ],
+          "merged_title_records": [
+            {
+              "name": "紫菜蛋汤",
+              "source_type": "web_research_maintained",
+              "confidence": 0.8,
+              "references": [
+                "https://gitcode.com/Universal-Tool/b95dc",
+                "https://lunch.tn.edu.tw/uploads/%E8%8F%9C%E5%96%AE%E5%88%86%E4%BA%AB/%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C/%E6%9D%9C%E9%9B%85%E8%81%81-%E5%9C%A8%E5%9C%B0%E9%A3%9F%E6%9D%90%E9%A3%9F%E8%AD%9C%28%E8%9B%8B%29-%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B9%AF.pdf"
+              ]
+            }
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.82,
+          "maintenance": {
+            "maintained_at": "2026-08-18T17:25:53.927608+00:00",
+            "version": "2026-08-19.web-research-maintenance.v1",
+            "evidence_tier": "community_alias",
+            "ingredient_consensus_records": 1,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied.",
+            "title_merge": {
+              "version": "2026-08-19.title-synonyms.v1",
+              "merged_at": "2026-08-19T02:31:17.938559+00:00",
+              "reason": "两条记录均为紫菜蛋花汤，蛋花只是成品形态的明确写法。",
+              "merged_names": [
+                "紫菜蛋汤"
+              ],
+              "content_policy": "canonical record retained; merged records preserved in the merge report"
+            }
+          }
+        },
+        "ingredient_ontology": {
+          "鸡蛋": {
+            "category": "蛋奶豆制品",
+            "aliases": [
+              "蛋"
+            ],
+            "substitutes": [
+              "鸭蛋"
+            ],
+            "flavor_profile": [
+              "鲜",
+              "蛋香"
+            ]
+          },
+          "姜": {
+            "category": "芳香基础",
+            "aliases": [
+              "生姜"
+            ],
+            "substitutes": [],
+            "flavor_profile": [
+              "辛香",
+              "去腥"
+            ]
+          },
+          "葱": {
+            "category": "芳香基础",
+            "aliases": [
+              "大葱"
+            ],
+            "substitutes": [
+              "小葱",
+              "洋葱"
+            ],
+            "flavor_profile": [
+              "葱香",
+              "辛香"
+            ]
+          },
+          "紫菜": {
+            "category": "水产",
+            "aliases": [],
+            "substitutes": [
+              "海带"
+            ],
+            "flavor_profile": [
+              "海味",
+              "鲜"
+            ]
+          },
+          "盐": {
+            "category": "基础调味",
+            "aliases": [],
+            "substitutes": [],
+            "flavor_profile": [
+              "咸"
+            ]
+          }
+        },
+        "aliases": [
+          "紫菜蛋汤"
+        ]
+      }
+    },
+    {
+      "canonical": "蒜蓉西兰花",
+      "canonical_id": 220,
+      "merged_names": [
+        "蒜香西兰花"
+      ],
+      "merged_ids": [
+        12
+      ],
+      "reason": "核心食材、蒜味特征和烹调流程一致，蒜香是描述性标题变体。",
+      "canonical_before": {
+        "name": "蒜蓉西兰花",
+        "ingredients": {
+          "core": [
+            "西兰花"
+          ],
+          "important": [
+            "蒜"
+          ],
+          "seasoning": [
+            "盐",
+            "鸡精"
+          ],
+          "oil": [
+            "食用油"
+          ],
+          "substitutable": {}
+        },
+        "methods": [
+          "将西兰花按食材特点洗净切配",
+          "准备蒜，提前混合盐、鸡精",
+          "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+          "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+          "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+          "尝味并调整咸淡，西兰花刚熟时立即关火装盘"
+        ],
+        "actions": [
+          {
+            "name": "将西兰花按食材特点洗净切配",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "准备蒜，提前混合盐、鸡精",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+            "time_seconds": 180,
+            "heat": "high"
+          },
+          {
+            "name": "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+            "time_seconds": 180,
+            "heat": "high"
+          },
+          {
+            "name": "尝味并调整咸淡，西兰花刚熟时立即关火装盘",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将西兰花按食材特点洗净切配",
+          "准备蒜，提前混合盐、鸡精",
+          "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+          "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+          "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+          "尝味并调整咸淡，西兰花刚熟时立即关火装盘"
+        ],
+        "time_minutes": 16,
+        "difficulty": "medium",
+        "flavor_profile": [],
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "家常菜",
+          "素菜"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "origin": "backend/recipes_200_production_cleaned.json",
+          "version": "2026-08-19.web-research-maintenance.v1",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://github.com/Anduin2017/HowToCook"
+          ],
+          "source_record_ids": [
+            "1393014",
+            "1125504",
+            "1062966",
+            "83083",
+            "1298947",
+            "757887",
+            "1168497",
+            "1126896"
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.82,
+          "maintenance": {
+            "maintained_at": "2026-08-18T17:25:53.927608+00:00",
+            "version": "2026-08-19.web-research-maintenance.v1",
+            "evidence_tier": "community_exact",
+            "ingredient_consensus_records": 8,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+          }
+        },
+        "ingredient_ontology": {
+          "西兰花": {
+            "category": "蔬菜",
+            "aliases": [],
+            "substitutes": [
+              "菠菜",
+              "白菜"
+            ],
+            "flavor_profile": [
+              "清香"
+            ]
+          },
+          "蒜": {
+            "category": "芳香基础",
+            "aliases": [
+              "大蒜"
+            ],
+            "substitutes": [
+              "蒜苗"
+            ],
+            "flavor_profile": [
+              "蒜香",
+              "辛香"
+            ]
+          },
+          "盐": {
+            "category": "基础调味",
+            "aliases": [],
+            "substitutes": [],
+            "flavor_profile": [
+              "咸"
+            ]
+          },
+          "食用油": {
+            "category": "油脂",
+            "aliases": [],
+            "substitutes": [
+              "花生油",
+              "菜籽油",
+              "玉米油"
+            ],
+            "flavor_profile": [
+              "油润"
+            ]
+          }
+        }
+      },
+      "merged_records_before": [
+        {
+          "name": "蒜香西兰花",
+          "cuisines": [
+            "家常菜"
+          ],
+          "categories": [
+            "家常菜",
+            "炒"
+          ],
+          "ingredients": {
+            "core": [
+              "西兰花"
+            ],
+            "important": [
+              "蒜"
+            ],
+            "substitutable": {
+              "西兰花": [
+                "菠菜",
+                "白菜"
+              ]
+            },
+            "seasoning": [
+              "盐",
+              "蚝油"
+            ],
+            "oil": [
+              "食用油"
+            ]
+          },
+          "methods": [
+            "将西兰花按食材特点洗净切配",
+            "准备蒜，提前混合盐、蚝油",
+            "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+            "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+            "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+            "尝味并调整咸淡，西兰花刚熟时立即关火装盘"
+          ],
+          "actions": [
+            {
+              "name": "将西兰花按食材特点洗净切配",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "准备蒜，提前混合盐、蚝油",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+              "time_seconds": 180,
+              "heat": "high"
+            },
+            {
+              "name": "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+              "time_seconds": 240,
+              "heat": "medium"
+            },
+            {
+              "name": "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+              "time_seconds": 180,
+              "heat": "high"
+            },
+            {
+              "name": "尝味并调整咸淡，西兰花刚熟时立即关火装盘",
+              "time_seconds": 120,
+              "heat": "none"
+            }
+          ],
+          "flow": [
+            "将西兰花按食材特点洗净切配",
+            "准备蒜，提前混合盐、蚝油",
+            "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+            "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+            "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+            "尝味并调整咸淡，西兰花刚熟时立即关火装盘"
+          ],
+          "time_minutes": 16,
+          "difficulty": "easy",
+          "flavor_profile": [
+            "清香",
+            "咸鲜"
+          ],
+          "source": {
+            "type": "web_research_maintained",
+            "confidence": 1.0,
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "references": [
+              "https://gitcode.com/Universal-Tool/b95dc"
+            ],
+            "source_record_ids": [
+              "1162793",
+              "1306535",
+              "1286447",
+              "739720"
+            ]
+          },
+          "quality": {
+            "verified": false,
+            "confidence": 0.78,
+            "maintenance": {
+              "maintained_at": "2026-08-19T01:59:08.428665+00:00",
+              "version": "2026-08-19.web-research-maintenance.v2",
+              "evidence_tier": "community_exact",
+              "ingredient_consensus_records": 4,
+              "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+            }
+          }
+        }
+      ],
+      "canonical_after": {
+        "name": "蒜蓉西兰花",
+        "ingredients": {
+          "core": [
+            "西兰花"
+          ],
+          "important": [
+            "蒜"
+          ],
+          "seasoning": [
+            "盐",
+            "鸡精"
+          ],
+          "oil": [
+            "食用油"
+          ],
+          "substitutable": {}
+        },
+        "methods": [
+          "将西兰花按食材特点洗净切配",
+          "准备蒜，提前混合盐、鸡精",
+          "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+          "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+          "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+          "尝味并调整咸淡，西兰花刚熟时立即关火装盘"
+        ],
+        "actions": [
+          {
+            "name": "将西兰花按食材特点洗净切配",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "准备蒜，提前混合盐、鸡精",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+            "time_seconds": 180,
+            "heat": "high"
+          },
+          {
+            "name": "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+            "time_seconds": 180,
+            "heat": "high"
+          },
+          {
+            "name": "尝味并调整咸淡，西兰花刚熟时立即关火装盘",
+            "time_seconds": 120,
+            "heat": "none"
+          }
+        ],
+        "flow": [
+          "将西兰花按食材特点洗净切配",
+          "准备蒜，提前混合盐、鸡精",
+          "锅烧热后放油，先将西兰花快速炒至断生并盛出",
+          "原锅炒香辅料，加入其余配菜翻炒至合适熟度",
+          "放回西兰花，沿锅边加入调味汁，大火快速翻匀",
+          "尝味并调整咸淡，西兰花刚熟时立即关火装盘"
+        ],
+        "time_minutes": 16,
+        "difficulty": "medium",
+        "flavor_profile": [],
+        "cuisines": [
+          "家常菜"
+        ],
+        "categories": [
+          "家常菜",
+          "素菜"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "origin": "backend/recipes_200_production_cleaned.json",
+          "version": "2026-08-19.web-research-maintenance.v1",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://github.com/Anduin2017/HowToCook"
+          ],
+          "source_record_ids": [
+            "1393014",
+            "1125504",
+            "1062966",
+            "83083",
+            "1298947",
+            "757887",
+            "1168497",
+            "1126896"
+          ],
+          "merged_title_records": [
+            {
+              "name": "蒜香西兰花",
+              "source_type": "web_research_maintained",
+              "confidence": 0.78,
+              "references": [
+                "https://gitcode.com/Universal-Tool/b95dc"
+              ]
+            }
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.82,
+          "maintenance": {
+            "maintained_at": "2026-08-18T17:25:53.927608+00:00",
+            "version": "2026-08-19.web-research-maintenance.v1",
+            "evidence_tier": "community_exact",
+            "ingredient_consensus_records": 8,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied.",
+            "title_merge": {
+              "version": "2026-08-19.title-synonyms.v1",
+              "merged_at": "2026-08-19T02:31:17.938559+00:00",
+              "reason": "核心食材、蒜味特征和烹调流程一致，蒜香是描述性标题变体。",
+              "merged_names": [
+                "蒜香西兰花"
+              ],
+              "content_policy": "canonical record retained; merged records preserved in the merge report"
+            }
+          }
+        },
+        "ingredient_ontology": {
+          "西兰花": {
+            "category": "蔬菜",
+            "aliases": [],
+            "substitutes": [
+              "菠菜",
+              "白菜"
+            ],
+            "flavor_profile": [
+              "清香"
+            ]
+          },
+          "蒜": {
+            "category": "芳香基础",
+            "aliases": [
+              "大蒜"
+            ],
+            "substitutes": [
+              "蒜苗"
+            ],
+            "flavor_profile": [
+              "蒜香",
+              "辛香"
+            ]
+          },
+          "盐": {
+            "category": "基础调味",
+            "aliases": [],
+            "substitutes": [],
+            "flavor_profile": [
+              "咸"
+            ]
+          },
+          "食用油": {
+            "category": "油脂",
+            "aliases": [],
+            "substitutes": [
+              "花生油",
+              "菜籽油",
+              "玉米油"
+            ],
+            "flavor_profile": [
+              "油润"
+            ]
+          }
+        },
+        "aliases": [
+          "蒜香西兰花"
+        ]
+      }
+    },
+    {
+      "canonical": "家烧黄鱼",
+      "canonical_id": 3,
+      "merged_names": [
+        "家常烧黄鱼"
+      ],
+      "merged_ids": [
+        165
+      ],
+      "reason": "家烧与家常烧是同义命名，主料和红烧流程一致。",
+      "canonical_before": {
+        "name": "家烧黄鱼",
+        "cuisines": [
+          "江浙菜"
+        ],
+        "categories": [
+          "江浙菜",
+          "海鲜",
+          "红烧"
+        ],
+        "ingredients": {
+          "core": [
+            "黄鱼"
+          ],
+          "important": [
+            "葱",
+            "姜",
+            "蒜"
+          ],
+          "substitutable": {
+            "黄鱼": [
+              "鲈鱼",
+              "带鱼"
+            ]
+          },
+          "seasoning": [
+            "生抽",
+            "料酒",
+            "糖",
+            "盐"
+          ],
+          "oil": [
+            "食用油"
+          ]
+        },
+        "methods": [
+          "黄鱼去鳞、鳃和内脏后洗净，擦干表面并在鱼身两侧轻划刀",
+          "锅烧热后放油，将黄鱼煎至两面定型微黄，减少后续烧制时破损",
+          "鱼推至锅边，下葱、姜、蒜以中小火煸出香味",
+          "沿锅边烹入料酒，加入生抽、糖和适量热水，汤汁约至鱼身一半",
+          "煮沸后转中小火烧至鱼肉熟透，途中将汤汁反复淋在鱼身上",
+          "按咸淡补盐并转大火收汁，汤汁浓而不过干时完整盛出"
+        ],
+        "actions": [
+          {
+            "name": "黄鱼去鳞、鳃和内脏后洗净，擦干表面并在鱼身两侧轻划刀",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅烧热后放油，将黄鱼煎至两面定型微黄，减少后续烧制时破损",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "鱼推至锅边，下葱、姜、蒜以中小火煸出香味",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "沿锅边烹入料酒，加入生抽、糖和适量热水，汤汁约至鱼身一半",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "煮沸后转中小火烧至鱼肉熟透，途中将汤汁反复淋在鱼身上",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "按咸淡补盐并转大火收汁，汤汁浓而不过干时完整盛出",
+            "time_seconds": 180,
+            "heat": "high"
+          }
+        ],
+        "flow": [
+          "黄鱼去鳞、鳃和内脏后洗净，擦干表面并在鱼身两侧轻划刀",
+          "锅烧热后放油，将黄鱼煎至两面定型微黄，减少后续烧制时破损",
+          "鱼推至锅边，下葱、姜、蒜以中小火煸出香味",
+          "沿锅边烹入料酒，加入生抽、糖和适量热水，汤汁约至鱼身一半",
+          "煮沸后转中小火烧至鱼肉熟透，途中将汤汁反复淋在鱼身上",
+          "按咸淡补盐并转大火收汁，汤汁浓而不过干时完整盛出"
+        ],
+        "time_minutes": 27,
+        "difficulty": "medium",
+        "flavor_profile": [
+          "鲜",
+          "咸鲜"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "confidence": 1.0,
+          "version": "2026-08-19.web-research-maintenance.v2",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://www.xiachufang.com/recipe/107275867/",
+            "https://www.jucanw.com/jccp/14274.html"
+          ],
+          "source_record_ids": [
+            "189745",
+            "1263365"
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.8,
+          "maintenance": {
+            "maintained_at": "2026-08-19T01:59:08.428665+00:00",
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "evidence_tier": "direct_cross_checked",
+            "ingredient_consensus_records": 2,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+          }
+        }
+      },
+      "merged_records_before": [
+        {
+          "name": "家常烧黄鱼",
+          "ingredients": {
+            "core": [
+              "黄鱼"
+            ],
+            "important": [
+              "姜",
+              "葱",
+              "蒜"
+            ],
+            "seasoning": [
+              "盐",
+              "生抽",
+              "料酒",
+              "豆瓣酱"
+            ],
+            "oil": [
+              "食用油"
+            ],
+            "substitutable": {}
+          },
+          "methods": [
+            "将黄鱼洗净切块，肉类或水产擦干并按需焯水",
+            "锅中放油，炒香姜、葱、蒜",
+            "下入黄鱼煎炒至表面上色",
+            "加入盐、生抽、料酒、豆瓣酱翻匀，再加入适量液体",
+            "转中小火焖至黄鱼熟透入味，途中适当翻动",
+            "开大火收浓包裹黄鱼的汤汁，立即关火出锅"
+          ],
+          "actions": [
+            {
+              "name": "将黄鱼洗净切块，肉类或水产擦干并按需焯水",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "锅中放油，炒香姜、葱、蒜",
+              "time_seconds": 240,
+              "heat": "medium"
+            },
+            {
+              "name": "下入黄鱼煎炒至表面上色",
+              "time_seconds": 240,
+              "heat": "medium"
+            },
+            {
+              "name": "加入盐、生抽、料酒、豆瓣酱翻匀，再加入适量液体",
+              "time_seconds": 120,
+              "heat": "none"
+            },
+            {
+              "name": "转中小火焖至黄鱼熟透入味，途中适当翻动",
+              "time_seconds": 480,
+              "heat": "low"
+            },
+            {
+              "name": "开大火收浓包裹黄鱼的汤汁，立即关火出锅",
+              "time_seconds": 180,
+              "heat": "high"
+            }
+          ],
+          "flow": [
+            "将黄鱼洗净切块，肉类或水产擦干并按需焯水",
+            "锅中放油，炒香姜、葱、蒜",
+            "下入黄鱼煎炒至表面上色",
+            "加入盐、生抽、料酒、豆瓣酱翻匀，再加入适量液体",
+            "转中小火焖至黄鱼熟透入味，途中适当翻动",
+            "开大火收浓包裹黄鱼的汤汁，立即关火出锅"
+          ],
+          "time_minutes": 23,
+          "difficulty": "medium",
+          "flavor_profile": [],
+          "cuisines": [
+            "家常菜"
+          ],
+          "categories": [
+            "烧菜",
+            "荤菜"
+          ],
+          "source": {
+            "type": "web_research_maintained",
+            "origin": "backend/recipes_200_production_cleaned.json",
+            "version": "2026-08-19.web-research-maintenance.v1",
+            "references": [
+              "https://gitcode.com/Universal-Tool/b95dc"
+            ],
+            "source_record_ids": [
+              "225510"
+            ]
+          },
+          "quality": {
+            "verified": false,
+            "confidence": 0.72,
+            "maintenance": {
+              "maintained_at": "2026-08-18T17:28:59.564773+00:00",
+              "version": "2026-08-19.web-research-maintenance.v1",
+              "evidence_tier": "community_alias",
+              "ingredient_consensus_records": 1,
+              "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied."
+            }
+          },
+          "ingredient_ontology": {
+            "黄鱼": {
+              "category": "水产",
+              "aliases": [
+                "黄花鱼"
+              ],
+              "substitutes": [
+                "鲈鱼",
+                "带鱼"
+              ],
+              "flavor_profile": [
+                "鲜",
+                "海味"
+              ]
+            },
+            "姜": {
+              "category": "芳香基础",
+              "aliases": [
+                "生姜"
+              ],
+              "substitutes": [],
+              "flavor_profile": [
+                "辛香",
+                "去腥"
+              ]
+            },
+            "葱": {
+              "category": "芳香基础",
+              "aliases": [
+                "大葱"
+              ],
+              "substitutes": [
+                "小葱",
+                "洋葱"
+              ],
+              "flavor_profile": [
+                "葱香",
+                "辛香"
+              ]
+            },
+            "盐": {
+              "category": "基础调味",
+              "aliases": [],
+              "substitutes": [],
+              "flavor_profile": [
+                "咸"
+              ]
+            },
+            "生抽": {
+              "category": "液体调味",
+              "aliases": [],
+              "substitutes": [
+                "酱油"
+              ],
+              "flavor_profile": [
+                "咸鲜",
+                "酱香"
+              ]
+            },
+            "料酒": {
+              "category": "液体调味",
+              "aliases": [
+                "黄酒"
+              ],
+              "substitutes": [
+                "黄酒"
+              ],
+              "flavor_profile": [
+                "酒香",
+                "去腥"
+              ]
+            },
+            "食用油": {
+              "category": "油脂",
+              "aliases": [],
+              "substitutes": [
+                "花生油",
+                "菜籽油",
+                "玉米油"
+              ],
+              "flavor_profile": [
+                "油润"
+              ]
+            }
+          }
+        }
+      ],
+      "canonical_after": {
+        "name": "家烧黄鱼",
+        "cuisines": [
+          "江浙菜"
+        ],
+        "categories": [
+          "江浙菜",
+          "海鲜",
+          "红烧"
+        ],
+        "ingredients": {
+          "core": [
+            "黄鱼"
+          ],
+          "important": [
+            "葱",
+            "姜",
+            "蒜"
+          ],
+          "substitutable": {
+            "黄鱼": [
+              "鲈鱼",
+              "带鱼"
+            ]
+          },
+          "seasoning": [
+            "生抽",
+            "料酒",
+            "糖",
+            "盐"
+          ],
+          "oil": [
+            "食用油"
+          ]
+        },
+        "methods": [
+          "黄鱼去鳞、鳃和内脏后洗净，擦干表面并在鱼身两侧轻划刀",
+          "锅烧热后放油，将黄鱼煎至两面定型微黄，减少后续烧制时破损",
+          "鱼推至锅边，下葱、姜、蒜以中小火煸出香味",
+          "沿锅边烹入料酒，加入生抽、糖和适量热水，汤汁约至鱼身一半",
+          "煮沸后转中小火烧至鱼肉熟透，途中将汤汁反复淋在鱼身上",
+          "按咸淡补盐并转大火收汁，汤汁浓而不过干时完整盛出"
+        ],
+        "actions": [
+          {
+            "name": "黄鱼去鳞、鳃和内脏后洗净，擦干表面并在鱼身两侧轻划刀",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "锅烧热后放油，将黄鱼煎至两面定型微黄，减少后续烧制时破损",
+            "time_seconds": 240,
+            "heat": "medium"
+          },
+          {
+            "name": "鱼推至锅边，下葱、姜、蒜以中小火煸出香味",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "沿锅边烹入料酒，加入生抽、糖和适量热水，汤汁约至鱼身一半",
+            "time_seconds": 120,
+            "heat": "none"
+          },
+          {
+            "name": "煮沸后转中小火烧至鱼肉熟透，途中将汤汁反复淋在鱼身上",
+            "time_seconds": 480,
+            "heat": "low"
+          },
+          {
+            "name": "按咸淡补盐并转大火收汁，汤汁浓而不过干时完整盛出",
+            "time_seconds": 180,
+            "heat": "high"
+          }
+        ],
+        "flow": [
+          "黄鱼去鳞、鳃和内脏后洗净，擦干表面并在鱼身两侧轻划刀",
+          "锅烧热后放油，将黄鱼煎至两面定型微黄，减少后续烧制时破损",
+          "鱼推至锅边，下葱、姜、蒜以中小火煸出香味",
+          "沿锅边烹入料酒，加入生抽、糖和适量热水，汤汁约至鱼身一半",
+          "煮沸后转中小火烧至鱼肉熟透，途中将汤汁反复淋在鱼身上",
+          "按咸淡补盐并转大火收汁，汤汁浓而不过干时完整盛出"
+        ],
+        "time_minutes": 27,
+        "difficulty": "medium",
+        "flavor_profile": [
+          "鲜",
+          "咸鲜"
+        ],
+        "source": {
+          "type": "web_research_maintained",
+          "confidence": 1.0,
+          "version": "2026-08-19.web-research-maintenance.v2",
+          "references": [
+            "https://gitcode.com/Universal-Tool/b95dc",
+            "https://www.jucanw.com/jccp/14274.html",
+            "https://www.xiachufang.com/recipe/107275867/"
+          ],
+          "source_record_ids": [
+            "189745",
+            "1263365"
+          ],
+          "merged_title_records": [
+            {
+              "name": "家常烧黄鱼",
+              "source_type": "web_research_maintained",
+              "confidence": 0.72,
+              "references": [
+                "https://gitcode.com/Universal-Tool/b95dc"
+              ]
+            }
+          ]
+        },
+        "quality": {
+          "verified": false,
+          "confidence": 0.8,
+          "maintenance": {
+            "maintained_at": "2026-08-19T01:59:08.428665+00:00",
+            "version": "2026-08-19.web-research-maintenance.v2",
+            "evidence_tier": "direct_cross_checked",
+            "ingredient_consensus_records": 2,
+            "procedure": "Paraphrased from ingredient consensus and dish-specific cooking technique; source wording is not copied.",
+            "title_merge": {
+              "version": "2026-08-19.title-synonyms.v1",
+              "merged_at": "2026-08-19T02:31:17.938559+00:00",
+              "reason": "家烧与家常烧是同义命名，主料和红烧流程一致。",
+              "merged_names": [
+                "家常烧黄鱼"
+              ],
+              "content_policy": "canonical record retained; merged records preserved in the merge report"
+            }
+          }
+        },
+        "aliases": [
+          "家常烧黄鱼"
+        ]
+      }
+    }
+  ],
+  "manual_review": [
+    {
+      "names": [
+        "咕咾肉",
+        "菠萝咕咾肉"
+      ],
+      "reason": "当前数据高度相似，但菠萝既可能是传统组成，也可能是特指变体，保留独立记录。"
+    },
+    {
+      "names": [
+        "青椒炒肉",
+        "辣椒炒肉"
+      ],
+      "reason": "标题接近且当前主料重合，但辣椒品种、辣度和地域做法可能不同，不能自动视为同菜。"
+    }
+  ],
+  "traceability": {
+    "database_backup": "/Users/tangsitong/Documents/ChatGPT/recipe/backend/reports/kitchen_before_title_merge.sqlite",
+    "original_records_embedded_in_report": true
+  }
+}

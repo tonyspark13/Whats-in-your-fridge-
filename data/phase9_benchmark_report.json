@@ -1,0 +1,117 @@
+{
+  "run_id": "phase9-production-benchmark",
+  "timestamp": "2026-08-18T11:35:35.039544+00:00",
+  "parameters": {
+    "request_timeout": 180,
+    "batch_size_for_batch_runs": 2,
+    "dry_run": true
+  },
+  "benchmarks": {
+    "single_recipe": {
+      "label": "single",
+      "status": "complete",
+      "success_count": 1,
+      "failure_count": 0,
+      "timeout_count": 0,
+      "retry_count": 0,
+      "avg_latency_seconds_per_llm_call": 55.228,
+      "avg_latency_seconds_per_recipe": 110.456,
+      "total_latency_seconds": 110.456,
+      "token_usage": 2376,
+      "validation_warnings": 6,
+      "ontology_match_rate": 0.8333,
+      "failure_classes": {
+        "TIMEOUT": 0,
+        "SCHEMA": 0,
+        "VALIDATION": 0,
+        "ONTOLOGY": 0,
+        "STORAGE": 0
+      },
+      "ontology_gaps": [
+        "葱花"
+      ]
+    },
+    "five_recipes": {
+      "label": "five",
+      "status": "complete",
+      "success_count": 2,
+      "failure_count": 3,
+      "timeout_count": 1,
+      "retry_count": 2,
+      "avg_latency_seconds_per_llm_call": 35.688,
+      "avg_latency_seconds_per_recipe": 21.413,
+      "total_latency_seconds": 107.064,
+      "token_usage": 4795,
+      "validation_warnings": 12,
+      "ontology_match_rate": 1.0,
+      "failure_classes": {
+        "TIMEOUT": 1,
+        "SCHEMA": 2,
+        "VALIDATION": 0,
+        "ONTOLOGY": 0,
+        "STORAGE": 0
+      },
+      "ontology_gaps": []
+    },
+    "twenty_recipes": {
+      "label": "twenty",
+      "status": "incomplete",
+      "reason": "Interrupted during batch 10 after a long provider wait; no complete report/metrics were written.",
+      "observed_until_batch": 9,
+      "observed_success_count": 11,
+      "observed_failure_count": 5,
+      "observed_unaccounted_or_interrupted": 4,
+      "timeout_count": 1,
+      "retry_count": null,
+      "avg_latency_seconds_per_llm_call": null,
+      "avg_latency_seconds_per_recipe": null,
+      "token_usage": null,
+      "validation_warnings": null,
+      "ontology_match_rate": null,
+      "failure_classes": {
+        "TIMEOUT": 2,
+        "SCHEMA": 4,
+        "VALIDATION": 3,
+        "ONTOLOGY": 0,
+        "STORAGE": 0
+      },
+      "notes": [
+        "Batch 10 was interrupted while waiting for skeleton response for 糖醋里脊/葱油拌面.",
+        "Observed schema incompatibilities included top-level data/items and single-object enrichment for a two-recipe batch.",
+        "Observed validation failures included missing enrichment for some requested recipes and flow/action consistency corrections not covering omitted recipes."
+      ]
+    }
+  },
+  "phase7_vs_phase9": {
+    "phase7": {
+      "status": "incomplete",
+      "notes": "Phase7 real network run hit HTTP 524 on first batch and was interrupted during fallback; sandbox run had DNS URLError.",
+      "complete_metrics": null
+    },
+    "phase9_single": {
+      "success_rate": 1.0,
+      "timeout_count": 0
+    },
+    "phase9_five": {
+      "success_rate": 0.4,
+      "timeout_count": 1
+    },
+    "phase9_twenty": {
+      "status": "incomplete",
+      "observed_success_rate": 0.55
+    }
+  },
+  "determination": {
+    "is_timeout_solved": false,
+    "is_batch_size_2_stable": false,
+    "is_fallback_still_needed": true,
+    "remaining_ontology_gaps": [
+      "葱花"
+    ],
+    "primary_blockers": [
+      "TIMEOUT",
+      "SCHEMA",
+      "VALIDATION"
+    ]
+  }
+}

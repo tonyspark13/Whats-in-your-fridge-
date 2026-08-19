@@ -1,0 +1,8334 @@
+{
+  "schema_version": "2026-08-18.action-ontology.v2",
+  "ontology": [
+    "cut",
+    "wash",
+    "marinate",
+    "boil",
+    "steam",
+    "stew",
+    "braise",
+    "deep_fry",
+    "pan_fry",
+    "stir_fry",
+    "simmer",
+    "mix",
+    "season"
+  ],
+  "total_method_steps": 595,
+  "unique_method_texts": 29,
+  "raw_method_repeated_instances": 589,
+  "raw_method_repetition_ratio": 0.9899,
+  "raw_method_duplicate_excess": 566,
+  "raw_method_duplicate_excess_ratio": 0.9513,
+  "structured_action_mapping": {
+    "matched_steps": 595,
+    "unmatched_steps": 0,
+    "coverage_percentage": 100.0
+  },
+  "action_type_coverage": {
+    "covered_types": [
+      "boil",
+      "braise",
+      "cut",
+      "deep_fry",
+      "marinate",
+      "mix",
+      "pan_fry",
+      "season",
+      "simmer",
+      "steam",
+      "stew",
+      "stir_fry",
+      "wash"
+    ],
+    "covered_count": 13,
+    "ontology_count": 13,
+    "coverage_percentage": 100.0
+  },
+  "primary_action_distribution": [
+    {
+      "action_type": "marinate",
+      "count": 144
+    },
+    {
+      "action_type": "pan_fry",
+      "count": 133
+    },
+    {
+      "action_type": "braise",
+      "count": 131
+    },
+    {
+      "action_type": "stir_fry",
+      "count": 52
+    },
+    {
+      "action_type": "cut",
+      "count": 40
+    },
+    {
+      "action_type": "stew",
+      "count": 33
+    },
+    {
+      "action_type": "season",
+      "count": 32
+    },
+    {
+      "action_type": "steam",
+      "count": 14
+    },
+    {
+      "action_type": "wash",
+      "count": 7
+    },
+    {
+      "action_type": "deep_fry",
+      "count": 5
+    },
+    {
+      "action_type": "boil",
+      "count": 2
+    },
+    {
+      "action_type": "mix",
+      "count": 2
+    }
+  ],
+  "action_type_distribution": [
+    {
+      "action_type": "season",
+      "count": 213
+    },
+    {
+      "action_type": "stir_fry",
+      "count": 181
+    },
+    {
+      "action_type": "cut",
+      "count": 179
+    },
+    {
+      "action_type": "braise",
+      "count": 164
+    },
+    {
+      "action_type": "marinate",
+      "count": 145
+    },
+    {
+      "action_type": "pan_fry",
+      "count": 133
+    },
+    {
+      "action_type": "stew",
+      "count": 33
+    },
+    {
+      "action_type": "boil",
+      "count": 17
+    },
+    {
+      "action_type": "steam",
+      "count": 14
+    },
+    {
+      "action_type": "mix",
+      "count": 13
+    },
+    {
+      "action_type": "wash",
+      "count": 11
+    },
+    {
+      "action_type": "deep_fry",
+      "count": 5
+    },
+    {
+      "action_type": "simmer",
+      "count": 1
+    }
+  ],
+  "action_diversity": {
+    "distinct_primary_action_types": 12,
+    "distinct_action_signatures": 22,
+    "normalized_primary_action_entropy": 0.7817
+  },
+  "high_frequency_method_texts": [
+    {
+      "action": "处理主料并完成切配、腌制或预处理",
+      "count": 129,
+      "ratio": 0.2168
+    },
+    {
+      "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+      "count": 129,
+      "ratio": 0.2168
+    },
+    {
+      "action": "加入调味料调整风味，完成收汁或出锅",
+      "count": 129,
+      "ratio": 0.2168
+    },
+    {
+      "action": "主料切配并完成预处理",
+      "count": 33,
+      "ratio": 0.0555
+    },
+    {
+      "action": "锅中爆香葱姜并煸炒主料",
+      "count": 33,
+      "ratio": 0.0555
+    },
+    {
+      "action": "加入调味料和适量水炖煮收汁",
+      "count": 33,
+      "ratio": 0.0555
+    },
+    {
+      "action": "处理主料并完成基础调味",
+      "count": 14,
+      "ratio": 0.0235
+    },
+    {
+      "action": "水开后入锅蒸至熟透",
+      "count": 14,
+      "ratio": 0.0235
+    },
+    {
+      "action": "出锅后淋汁或撒葱花",
+      "count": 14,
+      "ratio": 0.0235
+    },
+    {
+      "action": "准备隔夜米饭并切配配料",
+      "count": 6,
+      "ratio": 0.0101
+    },
+    {
+      "action": "先炒香鸡蛋和配料",
+      "count": 6,
+      "ratio": 0.0101
+    },
+    {
+      "action": "加入米饭快速翻炒并调味",
+      "count": 6,
+      "ratio": 0.0101
+    },
+    {
+      "action": "主料切配、腌制并挂浆",
+      "count": 5,
+      "ratio": 0.0084
+    },
+    {
+      "action": "油温合适时炸至定型酥脆",
+      "count": 5,
+      "ratio": 0.0084
+    },
+    {
+      "action": "另起锅调汁并快速翻匀",
+      "count": 5,
+      "ratio": 0.0084
+    },
+    {
+      "action": "清洗并切配主要食材",
+      "count": 5,
+      "ratio": 0.0084
+    },
+    {
+      "action": "加入调味料拌匀，静置入味",
+      "count": 5,
+      "ratio": 0.0084
+    },
+    {
+      "action": "主料处理并擦干或腌制",
+      "count": 4,
+      "ratio": 0.0067
+    },
+    {
+      "action": "平底锅两面煎至金黄熟透",
+      "count": 4,
+      "ratio": 0.0067
+    },
+    {
+      "action": "补充调味后装盘",
+      "count": 4,
+      "ratio": 0.0067
+    }
+  ],
+  "unmatched_method_steps": [],
+  "recipes": [
+    {
+      "name": "番茄炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "鸡蛋打散加盐调匀，番茄切块",
+          "primary_action": "cut",
+          "action_types": [
+            "cut",
+            "mix"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "炒鸡蛋至嫩熟后盛出备用",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 3
+        },
+        {
+          "step": 3,
+          "action": "炒番茄出汁，加入鸡蛋翻炒调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 7
+        }
+      ]
+    },
+    {
+      "name": "青椒炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "黄瓜炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "韭菜炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "洋葱炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "木耳炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "虾仁炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "香椿炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "苦瓜炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "丝瓜炒蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒸水蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "肉末蒸蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "蛤蜊蒸蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "虎皮鸡蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "卤鸡蛋",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料预煮并准备卤汁",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "boil"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 10
+        },
+        {
+          "step": 2,
+          "action": "放入卤汁中小火卤至入味",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "simmer",
+            "marinate"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 25
+        },
+        {
+          "step": 3,
+          "action": "关火浸泡后取出",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "荷包蛋焖面",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 27
+        }
+      ]
+    },
+    {
+      "name": "鸡蛋炒米粉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蛋炒饭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "准备隔夜米饭并切配配料",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "先炒香鸡蛋和配料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "加入米饭快速翻炒并调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 6
+        }
+      ]
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "番茄蛋花汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "青椒肉丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "鱼香肉丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "京酱肉丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "木须肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜苔炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "芹菜炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "洋葱炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "土豆片炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "四季豆炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "豆角炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "回锅肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "盐煎肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料处理并擦干或腌制",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "wash"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "平底锅两面煎至金黄熟透",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "补充调味后装盘",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 3
+        }
+      ]
+    },
+    {
+      "name": "农家小炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "辣椒炒肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "红烧肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 42
+        }
+      ]
+    },
+    {
+      "name": "土豆烧肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "鹌鹑蛋红烧肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 42
+        }
+      ]
+    },
+    {
+      "name": "梅干菜烧肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "腐乳烧肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "板栗烧肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "糖醋里脊",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配、腌制并挂浆",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 12
+        },
+        {
+          "step": 2,
+          "action": "油温合适时炸至定型酥脆",
+          "primary_action": "deep_fry",
+          "action_types": [
+            "deep_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 10
+        },
+        {
+          "step": 3,
+          "action": "另起锅调汁并快速翻匀",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "锅包肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配、腌制并挂浆",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 12
+        },
+        {
+          "step": 2,
+          "action": "油温合适时炸至定型酥脆",
+          "primary_action": "deep_fry",
+          "action_types": [
+            "deep_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 10
+        },
+        {
+          "step": 3,
+          "action": "另起锅调汁并快速翻匀",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "咕咾肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配、腌制并挂浆",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 12
+        },
+        {
+          "step": 2,
+          "action": "油温合适时炸至定型酥脆",
+          "primary_action": "deep_fry",
+          "action_types": [
+            "deep_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 10
+        },
+        {
+          "step": 3,
+          "action": "另起锅调汁并快速翻匀",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "菠萝咕咾肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配、腌制并挂浆",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 12
+        },
+        {
+          "step": 2,
+          "action": "油温合适时炸至定型酥脆",
+          "primary_action": "deep_fry",
+          "action_types": [
+            "deep_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 10
+        },
+        {
+          "step": 3,
+          "action": "另起锅调汁并快速翻匀",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜香排骨",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "红烧排骨",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 42
+        }
+      ]
+    },
+    {
+      "name": "糖醋排骨",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "豆豉蒸排骨",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "粉蒸排骨",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "冬瓜烧排骨",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 42
+        }
+      ]
+    },
+    {
+      "name": "排骨炖豆角",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 57
+        }
+      ]
+    },
+    {
+      "name": "莲藕排骨汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "玉米排骨汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "海带排骨汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "萝卜排骨汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "肉末茄子",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "肉末豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "肉末粉丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蚂蚁上树",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "榨菜肉丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "宫保鸡丁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "辣子鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "口水鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "白切鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 30
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "葱油鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "香菇蒸鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "土豆烧鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "板栗烧鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "三杯鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "黄焖鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 27
+        }
+      ]
+    },
+    {
+      "name": "可乐鸡翅",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "红烧鸡翅",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "蒜香鸡翅",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "盐焗鸡翅",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蜜汁鸡翅",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "咖喱鸡",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "孜然鸡丁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "黑椒鸡丁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "青椒鸡丁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "腰果鸡丁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "小鸡炖蘑菇",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 27
+        }
+      ]
+    },
+    {
+      "name": "鸡肉炖土豆",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 27
+        }
+      ]
+    },
+    {
+      "name": "香菇鸡汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "山药鸡汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "冬瓜鸡汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "啤酒鸭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "土豆焖鸭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 57
+        }
+      ]
+    },
+    {
+      "name": "子姜鸭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "酸萝卜老鸭汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "冬瓜薏米鸭汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "小炒黄牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "青椒牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "芹菜牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "洋葱牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "黑椒牛柳",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "番茄炖牛腩",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 57
+        }
+      ]
+    },
+    {
+      "name": "土豆炖牛腩",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 57
+        }
+      ]
+    },
+    {
+      "name": "萝卜炖牛腩",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 57
+        }
+      ]
+    },
+    {
+      "name": "红烧牛腩",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 42
+        }
+      ]
+    },
+    {
+      "name": "咖喱牛腩",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "水煮牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "孜然牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "葱爆牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜薹炒牛肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "牛肉炒河粉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "葱爆羊肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "孜然羊肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "红烧羊肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 42
+        }
+      ]
+    },
+    {
+      "name": "萝卜炖羊肉",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 57
+        }
+      ]
+    },
+    {
+      "name": "羊肉白菜汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "红烧鲫鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "红烧带鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "糖醋带鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "香煎带鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料处理并擦干或腌制",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "wash"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "平底锅两面煎至金黄熟透",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "补充调味后装盘",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 3
+        }
+      ]
+    },
+    {
+      "name": "家常烧黄鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "清蒸黄鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "葱油黄鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "豆瓣鲫鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "鲫鱼豆腐汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "酸菜鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "水煮鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "剁椒鱼头",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "豆豉蒸鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "啤酒鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "干烧鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "番茄鱼片",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "滑炒鱼片",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "鱼香鱼片",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "香煎鲳鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料处理并擦干或腌制",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "wash"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "平底锅两面煎至金黄熟透",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "补充调味后装盘",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 3
+        }
+      ]
+    },
+    {
+      "name": "油焖大虾",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 27
+        }
+      ]
+    },
+    {
+      "name": "白灼虾",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理并清洗主料",
+          "primary_action": "wash",
+          "action_types": [
+            "wash"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "水沸后快速汆熟",
+          "primary_action": "boil",
+          "action_types": [
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "搭配蘸汁装盘",
+          "primary_action": "mix",
+          "action_types": [
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 3
+        }
+      ]
+    },
+    {
+      "name": "蒜蓉粉丝蒸虾",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "椒盐虾",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配、腌制并挂浆",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 12
+        },
+        {
+          "step": 2,
+          "action": "油温合适时炸至定型酥脆",
+          "primary_action": "deep_fry",
+          "action_types": [
+            "deep_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 10
+        },
+        {
+          "step": 3,
+          "action": "另起锅调汁并快速翻匀",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "茄汁大虾",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "韭菜炒虾仁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "西兰花炒虾仁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "冬瓜炒虾仁",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "虾仁豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "虾仁玉米",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "清蒸扇贝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "蒜蓉粉丝蒸扇贝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "辣炒花蛤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "丝瓜炒蛤蜊",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蛤蜊豆腐汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "葱姜炒蟹",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "清蒸螃蟹",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成基础调味",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "水开后入锅蒸至熟透",
+          "primary_action": "steam",
+          "action_types": [
+            "steam",
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 17
+        },
+        {
+          "step": 3,
+          "action": "出锅后淋汁或撒葱花",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "香辣蟹",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "鱿鱼炒韭菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "青椒炒鱿鱼",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "麻婆豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "家常豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "红烧豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "葱烧豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "香煎豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料处理并擦干或腌制",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "wash"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "平底锅两面煎至金黄熟透",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 12
+        },
+        {
+          "step": 3,
+          "action": "补充调味后装盘",
+          "primary_action": "season",
+          "action_types": [
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 3
+        }
+      ]
+    },
+    {
+      "name": "白菜炖豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 27
+        }
+      ]
+    },
+    {
+      "name": "番茄烧豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "虾皮豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "香菇豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "青菜豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "地三鲜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "红烧茄子",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "主料切配并完成预处理",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "锅中爆香葱姜并煸炒主料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 8
+        },
+        {
+          "step": 3,
+          "action": "加入调味料和适量水炖煮收汁",
+          "primary_action": "stew",
+          "action_types": [
+            "stew",
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 17
+        }
+      ]
+    },
+    {
+      "name": "鱼香茄子",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜泥茄子",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "虎皮青椒",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "青椒土豆丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "酸辣土豆丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "醋溜土豆丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "干煸四季豆",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜蓉四季豆",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "清炒西兰花",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蚝油西兰花",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "上汤西兰花",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "白灼生菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理并清洗主料",
+          "primary_action": "wash",
+          "action_types": [
+            "wash"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "水沸后快速汆熟",
+          "primary_action": "boil",
+          "action_types": [
+            "boil"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "搭配蘸汁装盘",
+          "primary_action": "mix",
+          "action_types": [
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 3
+        }
+      ]
+    },
+    {
+      "name": "蚝油生菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜蓉生菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "清炒油麦菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "蒜蓉油麦菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "香菇青菜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 7
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "冬瓜丸子汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "番茄牛肉汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "萝卜牛肉汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "小火",
+          "duration_minutes": 60
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "酸辣汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "菌菇汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "青菜豆腐汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "丝瓜蛤蜊汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "紫菜虾皮汤",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "玉米蛋花羹",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "西湖牛肉羹",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "处理主料并完成切配、腌制或预处理",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "根据菜品特点进行煎炒、爆香或加热烹调",
+          "primary_action": "pan_fry",
+          "action_types": [
+            "pan_fry",
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中火",
+          "duration_minutes": 15
+        },
+        {
+          "step": 3,
+          "action": "加入调味料调整风味，完成收汁或出锅",
+          "primary_action": "braise",
+          "action_types": [
+            "braise",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 2
+        }
+      ]
+    },
+    {
+      "name": "凉拌黄瓜",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "清洗并切配主要食材",
+          "primary_action": "wash",
+          "action_types": [
+            "wash",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "加入调味料拌匀，静置入味",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "凉拌木耳",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "清洗并切配主要食材",
+          "primary_action": "wash",
+          "action_types": [
+            "wash",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "加入调味料拌匀，静置入味",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "凉拌海带丝",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "清洗并切配主要食材",
+          "primary_action": "wash",
+          "action_types": [
+            "wash",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "加入调味料拌匀，静置入味",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "凉拌腐竹",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "清洗并切配主要食材",
+          "primary_action": "wash",
+          "action_types": [
+            "wash",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "加入调味料拌匀，静置入味",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "皮蛋豆腐",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "清洗并切配主要食材",
+          "primary_action": "wash",
+          "action_types": [
+            "wash",
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 8
+        },
+        {
+          "step": 2,
+          "action": "加入调味料拌匀，静置入味",
+          "primary_action": "marinate",
+          "action_types": [
+            "marinate",
+            "mix",
+            "season"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "name": "扬州炒饭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "准备隔夜米饭并切配配料",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "先炒香鸡蛋和配料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "加入米饭快速翻炒并调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 6
+        }
+      ]
+    },
+    {
+      "name": "酱油炒饭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "准备隔夜米饭并切配配料",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "先炒香鸡蛋和配料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "加入米饭快速翻炒并调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 6
+        }
+      ]
+    },
+    {
+      "name": "腊肠炒饭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "准备隔夜米饭并切配配料",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "先炒香鸡蛋和配料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "加入米饭快速翻炒并调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 6
+        }
+      ]
+    },
+    {
+      "name": "咖喱炒饭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "准备隔夜米饭并切配配料",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "先炒香鸡蛋和配料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "加入米饭快速翻炒并调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 6
+        }
+      ]
+    },
+    {
+      "name": "什锦炒饭",
+      "structured_actions": [
+        {
+          "step": 1,
+          "action": "准备隔夜米饭并切配配料",
+          "primary_action": "cut",
+          "action_types": [
+            "cut"
+          ],
+          "matched": true,
+          "heat": null,
+          "duration_minutes": 5
+        },
+        {
+          "step": 2,
+          "action": "先炒香鸡蛋和配料",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry"
+          ],
+          "matched": true,
+          "heat": "中大火",
+          "duration_minutes": 4
+        },
+        {
+          "step": 3,
+          "action": "加入米饭快速翻炒并调味",
+          "primary_action": "stir_fry",
+          "action_types": [
+            "stir_fry",
+            "season"
+          ],
+          "matched": true,
+          "heat": "大火",
+          "duration_minutes": 6
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "before": {
+      "raw_method_repetition_percentage": 98.99
+    },
+    "after": {
+      "raw_method_repetition_percentage": 98.99,
+      "structured_action_mapping_coverage_percentage": 100.0,
+      "action_type_coverage_percentage": 100.0,
+      "normalized_primary_action_entropy": 0.7817
+    },
+    "note": "Raw text repetition is unchanged because the production recipe JSON was not rewritten."
+  }
+}
