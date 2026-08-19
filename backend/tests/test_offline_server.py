@@ -6,7 +6,9 @@ import threading
 import unittest
 import urllib.request
 from pathlib import Path
+from unittest.mock import patch
 
+import offline_server
 from offline_server import KitchenServer, initialize_database
 
 
@@ -17,7 +19,8 @@ class OfflineServerTests(unittest.TestCase):
         web = root / "web"
         web.mkdir()
         (web / "index.html").write_text("<!doctype html><title>Kitchen</title>", encoding="utf-8")
-        database = initialize_database(root / "data")
+        with patch.object(offline_server, "DEFAULT_BUNDLED_DB", root / "missing-bundled.db"):
+            database = initialize_database(root / "data")
         self.server = KitchenServer(("127.0.0.1", 0), web, database)
         self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.thread.start()
@@ -44,7 +47,8 @@ class OfflineServerTests(unittest.TestCase):
         self.assertEqual(status, 200)
         self.assertEqual(health, {"status": "ok", "mode": "offline"})
         _, recipes = self.request("/recipes")
-        self.assertGreaterEqual(len(recipes["recipes"]), 300)
+        seed = json.loads(offline_server.DEFAULT_SEED.read_text(encoding="utf-8"))
+        self.assertEqual(len(recipes["recipes"]), len(seed["recipes"]))
 
     def test_recommendation_timer_and_session_round_trip(self) -> None:
         _, recommendations = self.request("/recommendations", {"pantry": ["番茄", "鸡蛋"], "limit": 3})
